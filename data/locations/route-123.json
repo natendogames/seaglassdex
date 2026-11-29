@@ -295,7 +295,7 @@
   {
    "id": "item-berry-master-s-house-spelon-berry",
    "name": "Spelon Berry",
-   "from": "Old woman",
+   "from": "Berry Master's wife (tell her one of the secret phrases)",
    "where": "Berry Master's House",
    "map": true,
    "mo": [
@@ -307,7 +307,7 @@
   {
    "id": "item-berry-master-s-house-pamtre-berry",
    "name": "Pamtre Berry",
-   "from": "Old woman",
+   "from": "Berry Master's wife (tell her one of the secret phrases)",
    "where": "Berry Master's House",
    "map": true,
    "mo": [
@@ -319,7 +319,7 @@
   {
    "id": "item-berry-master-s-house-watmel-berry",
    "name": "Watmel Berry",
-   "from": "Old woman",
+   "from": "Berry Master's wife (tell her one of the secret phrases)",
    "where": "Berry Master's House",
    "map": true,
    "mo": [
@@ -331,7 +331,7 @@
   {
    "id": "item-berry-master-s-house-durin-berry",
    "name": "Durin Berry",
-   "from": "Old woman",
+   "from": "Berry Master's wife (tell her one of the secret phrases)",
    "where": "Berry Master's House",
    "map": true,
    "mo": [
@@ -343,7 +343,7 @@
   {
    "id": "item-berry-master-s-house-belue-berry",
    "name": "Belue Berry",
-   "from": "Old woman",
+   "from": "Berry Master's wife (tell her one of the secret phrases)",
    "where": "Berry Master's House",
    "map": true,
    "mo": [

@@ -86,7 +86,8 @@
    "id": "mon-outside-starter-pok-mon-treecko-torchic-or-mudkip",
    "name": "Starter Pokémon (Treecko, Torchic or Mudkip)",
    "from": "Professor Birch's bag",
-   "where": "Outside"
+   "where": "Outside",
+   "forced": "story"
   }
  ],
  "trainers": [],

@@ -123,6 +123,7 @@
    "name": "Exp. Share",
    "from": "Scott",
    "where": "Outside",
+   "forced": "scene",
    "map": true,
    "mo": [
     0,
@@ -170,7 +171,8 @@
    "later": true,
    "need": "After you beat Norman (Wally's father thanks you for Wally)",
    "after": "lavaridge-town",
-   "stage": 30.5
+   "stage": 30.5,
+   "forced": "scene"
   }
  ],
  "trainers": [

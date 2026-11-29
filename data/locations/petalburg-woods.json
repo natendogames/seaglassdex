@@ -214,6 +214,7 @@
    "name": "Great Ball",
    "from": "Devon researcher (after you beat the Aqua Grunt)",
    "where": "Outside",
+   "forced": "scene",
    "map": true,
    "mo": [
     0,

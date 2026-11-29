@@ -582,6 +582,7 @@
    "name": "Magma Emblem",
    "from": "Old couple at the summit (after Team Aqua leaves)",
    "where": "Summit",
+   "forced": "scene",
    "map": true,
    "mo": [
     7,

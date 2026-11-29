@@ -112,6 +112,7 @@
    "name": "Great Ball",
    "from": "Devon employee (return the Devon Goods)",
    "where": "Outside",
+   "forced": "scene",
    "map": true,
    "mo": [
     0,
@@ -179,7 +180,8 @@
    "id": "item-devon-corp-3f-letter",
    "name": "Letter",
    "from": "Mr. Stone",
-   "where": "Devon Corp 3F"
+   "where": "Devon Corp 3F",
+   "forced": "scene"
   },
   {
    "id": "item-devon-corp-3f-z-power-ring",
@@ -249,7 +251,8 @@
    "id": "item-devon-corp-3f-pok-nav",
    "name": "PokéNav",
    "from": "Mr. Stone (return the Devon Goods)",
-   "where": "Devon Corp 3F"
+   "where": "Devon Corp 3F",
+   "forced": "story"
   }
  ],
  "trainers": [

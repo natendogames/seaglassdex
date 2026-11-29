@@ -417,6 +417,7 @@
    "name": "HM02",
    "from": "Your rival (after battling)",
    "where": "Outside",
+   "forced": "scene",
    "map": true,
    "mo": [
     0,

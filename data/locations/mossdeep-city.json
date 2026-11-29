@@ -323,7 +323,8 @@
    "id": "item-steven-s-house-hm08",
    "name": "HM08",
    "from": "Steven",
-   "where": "Steven's House"
+   "where": "Steven's House",
+   "forced": "scene"
   },
   {
    "id": "mon-steven-s-house-beldum-lv-5",
