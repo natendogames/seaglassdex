@@ -20,6 +20,7 @@ jobs:
       - run: node tests/generation.js
       - run: node tests/item_reach.js
       - run: node tests/later_hidden.js
+      - run: node tests/missables.js
       - run: node tests/high_value.js
       - run: node tests/grind.js
       - run: node tests/autoteam.js

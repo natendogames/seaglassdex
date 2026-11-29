@@ -93,7 +93,8 @@
    "later": true,
    "need": "Rock Smash, to break the rock in the tunnel so Wanda and her boyfriend meet",
    "after": "mauville-city",
-   "stage": 17.5
+   "stage": 17.5,
+   "forced": "scene"
   },
   {
    "id": "item-outside-devon-parts",

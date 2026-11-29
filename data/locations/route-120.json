@@ -295,6 +295,7 @@
    "name": "Devon Scope",
    "from": "Steven (after the Kecleon on the bridge)",
    "where": "Outside",
+   "forced": "story",
    "map": true,
    "mo": [
     0,

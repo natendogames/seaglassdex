@@ -472,19 +472,22 @@
    "id": "item-outside-big-pearl",
    "name": "Big Pearl",
    "from": "Scuba Safari (first place)",
-   "where": "Outside"
+   "where": "Outside",
+   "forced": "scene"
   },
   {
    "id": "item-outside-heart-scale-5",
    "name": "Heart Scale ×5",
    "from": "Scuba Safari (each new high score after that, plus a random rare item)",
-   "where": "Outside"
+   "where": "Outside",
+   "forced": "scene"
   },
   {
    "id": "item-outside-hm07",
    "name": "HM07",
    "from": "Scuba Safari (your first high score)",
-   "where": "Outside"
+   "where": "Outside",
+   "forced": "scene"
   },
   {
    "id": "item-house-2-tm27",

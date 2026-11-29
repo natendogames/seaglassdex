@@ -197,7 +197,7 @@
   {
    "id": "item-pok-mon-fan-club-red-scarf",
    "name": "Red Scarf",
-   "from": "Gentleman",
+   "from": "Fan Club chairman (lead Pokémon with high Cool)",
    "where": "Pokémon Fan Club",
    "map": true,
    "mo": [
@@ -209,7 +209,7 @@
   {
    "id": "item-pok-mon-fan-club-blue-scarf",
    "name": "Blue Scarf",
-   "from": "Gentleman",
+   "from": "Fan Club chairman (lead Pokémon with high Beauty)",
    "where": "Pokémon Fan Club",
    "map": true,
    "mo": [
@@ -221,7 +221,7 @@
   {
    "id": "item-pok-mon-fan-club-pink-scarf",
    "name": "Pink Scarf",
-   "from": "Gentleman",
+   "from": "Fan Club chairman (lead Pokémon with high Cute)",
    "where": "Pokémon Fan Club",
    "map": true,
    "mo": [
@@ -233,7 +233,7 @@
   {
    "id": "item-pok-mon-fan-club-green-scarf",
    "name": "Green Scarf",
-   "from": "Gentleman",
+   "from": "Fan Club chairman (lead Pokémon with high Smart)",
    "where": "Pokémon Fan Club",
    "map": true,
    "mo": [
@@ -245,7 +245,7 @@
   {
    "id": "item-pok-mon-fan-club-yellow-scarf",
    "name": "Yellow Scarf",
-   "from": "Gentleman",
+   "from": "Fan Club chairman (lead Pokémon with high Tough)",
    "where": "Pokémon Fan Club",
    "map": true,
    "mo": [

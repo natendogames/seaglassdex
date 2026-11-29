@@ -30,7 +30,8 @@
    "id": "item-outside-go-goggles",
    "name": "Go-Goggles",
    "from": "Your rival",
-   "where": "Outside"
+   "where": "Outside",
+   "forced": "scene"
   },
   {
    "id": "mon-outside-wynaut-egg",

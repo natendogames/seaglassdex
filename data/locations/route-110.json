@@ -419,6 +419,7 @@
    "name": "Itemfinder",
    "from": "Your rival",
    "where": "Outside",
+   "forced": "scene",
    "map": true,
    "mo": [
     0,
