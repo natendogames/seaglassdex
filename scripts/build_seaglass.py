@@ -1416,7 +1416,10 @@ print('item maps', mapdraw.write(world, item_pos, locs, OUT, _place_maps, _tpos,
 # hatch what you can't reach on the first visit (with what it needs), and the route line through each map
 def _zone_need(lid, st, why):
     if lid not in locs or st <= first_visit_until(lid): return None
-    return describe(locs[lid], st, *why)[0]
+    txt = describe(locs[lid], st, *why)[0]
+    if txt.startswith('Come in from'):  # a part you can only walk to from another place: say when that opens
+        return 'From ' + txt[len('Come in from '):], f"{txt}: you can only walk to this part from there, which the story gets you to later"
+    return txt
 print('map zones, route lines', mapdraw.overlays(world, OUT, _place_maps, _zone_need))
 for loc in locs.values():
     loc.setdefault('trainers', [])
