@@ -511,7 +511,7 @@ STATIC_AFTER = {('route-119', 'KECLEON'): ('route-120', 'Invisible until you hav
                **{sp: ('sky-pillar', SAILOR) for sp in ('CELEBI', 'MEWTWO')},
                **{sp: ('sky-pillar', SAILOR + ' Only one of Articuno, Zapdos and Moltres comes each time.') for sp in ('ARTICUNO', 'ZAPDOS', 'MOLTRES')},
                **{sp: ('sky-pillar', SAILOR + ' Only one of Raikou, Entei and Suicune comes each time.') for sp in ('RAIKOU', 'ENTEI', 'SUICUNE')},
-               'JIRACHI': (None, 'Place a Wishing Star at the white rock (the girl in Rustboro gives you some). If it faints or you run, it comes back after you beat the Elite Four again.'),
+               'JIRACHI': (None, 'Place a Wishing Star at the white rock (given in Rustboro City, Verdanturf Town and Granite Cave B1F, so you have them before you get here). If it faints or you run, it comes back after you beat the Elite Four again.'),
                'LATIAS': (None, 'Latias or Latios: one of the two waits here, at random each time you come in (Eon Ticket from the old sailor in Mossdeep). After the Hall of Fame you can come back for the other.'),
                'LATIOS': (None, 'Latias or Latios: one of the two waits here, at random each time you come in (Eon Ticket from the old sailor in Mossdeep). After the Hall of Fame you can come back for the other.'),
                'LUGIA': (None, 'Mystic Ticket from the old sailor in Mossdeep (show him an Octillery). Comes back after you beat the Elite Four again if it faints or you run.'),
@@ -1448,7 +1448,10 @@ for name in sorted(maps):
         at = {p[:2] for p in ps}
         mine = [p for p in ps if p[3] == 'object_events' and any(looks(o) for o in objs if (o['x'], o['y']) == p[:2])]
         sprite = [(o['x'], o['y'], o.get('elevation') or 0, 'object_events', None) for o in objs if looks(o) and not o.get('graphics_id', '').endswith('_BALL')]
-        if mm.group(1) == 'KECLEON' and not mine: continue  # (only a Kecleon you can battle where it stands)
+        if mm.group(1) == 'KECLEON' and not mine:  # (only a Kecleon you can battle where it stands, or Steven's, on the Route 120 bridge)
+            bridge = [(o['x'], o['y'], o.get('elevation') or 0, 'object_events', o.get('flag')) for o in objs if o.get('graphics_id') == 'OBJ_EVENT_GFX_KECLEON' and 'BRIDGE' in (o.get('flag') or '')]
+            if 'StevenBattleKecleon' not in l or not bridge: continue
+            mine = bridge
         spots = mine or sprite[:1] or [p for p in ps if p[3] == 'object_events'] or ps
         if not mine and mm.group(1) in done: continue  # a second script for the same legendary (one marker each)
         done.add(mm.group(1))
@@ -1458,7 +1461,8 @@ for name in sorted(maps):
         lid = map_loc(name)
         for x, y, *rest in spots:
             add_special(name, [(x, y, *rest)], {'k': 'mon', 'name': f"{sp['name']} (Lv {lvl})", 'dex': sp['dex'],
-                        'note': ('Looks like an item ball: it attacks when you check it. ' if ball else 'One-off battle. ') + 'Save first.'},
+                        'note': ('Looks like an item ball: it attacks when you check it. ' if ball else
+                             ('Steven uses the Devon Scope on it in the bridge scene, then it attacks. One-off battle. ' if 'StevenBattleKecleon' in l else 'Invisible: use the Devon Scope on it, then it attacks. One-off battle. ') if mm.group(1) == 'KECLEON' else 'One-off battle. ') + 'Save first.'},
                         row, SPECIAL_LATER.get((lid, mm.group(1))))
     for o in objs:
         p = (o['x'], o['y'], o.get('elevation') or 0, 'object_events', o.get('flag'))

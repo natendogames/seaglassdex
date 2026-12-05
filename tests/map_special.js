@@ -65,6 +65,12 @@ const fails = [], fail = m => fails.push(m);
   if (byMap.FortreeCity && byMap.FortreeCity.special.some(s => /Kecleon/.test(s.name))) fail('Fortree City: the Kecleon there flees; it must not be marked as a battle');
   if (state.locations['fortree-city'] && state.locations['fortree-city'].encounters.some(e => e.name === 'Kecleon' && e.method === 'static')) fail('Fortree City: Kecleon listed as a static encounter');
   if (byMap.BattleFrontier_OutsideEast && !byMap.BattleFrontier_OutsideEast.special.some(s => /Sudowoodo/.test(s.name))) fail('Battle Frontier: Sudowoodo is not marked');
+  // Seaglass: Steven's Kecleon on the Route 120 bridge exists in the ROM scripts and is marked; Kecleon notes mention the Devon Scope
+  if (byMap.Route120 && fs.existsSync(path.join(dir, 'route-120.json'))) {
+    const k = byMap.Route120.special.filter(s => /Kecleon/.test(s.name));
+    if (k.length && !k.some(s => s.x === 12 && s.y === 16)) fail('Route 120: the bridge Kecleon (12,16) is not marked');
+    if (k.some(s => !/Devon Scope/.test(s.note))) fail('Route 120: a Kecleon note does not mention the Devon Scope');
+  }
   console.log(`${battles} one-off battles, ${berries} berry trees, ${zones} special-ground strips; ${later} come back later`);
   if (fails.length) { console.log(fails.slice(0, 40).join('\n')); console.log(`${fails.length} failures`); process.exit(1); }
   console.log('special spots are marked on the maps');
