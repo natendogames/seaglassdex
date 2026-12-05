@@ -156,9 +156,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    6
    ],
-   "lbl": "1"
+   "lbl": "7"
   },
   {
    "id": "deck-metal-coat",
@@ -167,7 +167,7 @@
    "where": "Deck",
    "map": true,
    "mo": [
-    3,
+    0,
     0
    ],
    "lbl": "1"
@@ -183,10 +183,10 @@
    "stage": 52.5,
    "map": true,
    "mo": [
-    4,
-    3
+    0,
+    13
    ],
-   "lbl": "4"
+   "lbl": "14"
   },
   {
    "id": "hidden-floor-rooms-scanner",
@@ -199,10 +199,10 @@
    "stage": 52.5,
    "map": true,
    "mo": [
-    4,
-    5
+    0,
+    9
    ],
-   "lbl": "6"
+   "lbl": "10"
   },
   {
    "id": "hidden-floor-rooms-tm18",
@@ -215,10 +215,10 @@
    "stage": 52.5,
    "map": true,
    "mo": [
-    4,
-    0
+    0,
+    7
    ],
-   "lbl": "1"
+   "lbl": "8"
   },
   {
    "id": "hidden-floor-rooms-water-stone",
@@ -231,10 +231,10 @@
    "stage": 52.5,
    "map": true,
    "mo": [
-    4,
-    7
+    0,
+    11
    ],
-   "lbl": "8"
+   "lbl": "12"
   },
   {
    "id": "hidden-hidden-floor-rooms-key-to-room-1",
@@ -247,10 +247,10 @@
    "stage": 52.5,
    "map": true,
    "mo": [
-    4,
-    6
+    0,
+    12
    ],
-   "lbl": "7"
+   "lbl": "13"
   },
   {
    "id": "hidden-hidden-floor-rooms-key-to-room-2",
@@ -263,10 +263,10 @@
    "stage": 52.5,
    "map": true,
    "mo": [
-    4,
-    4
+    0,
+    14
    ],
-   "lbl": "5"
+   "lbl": "15"
   },
   {
    "id": "hidden-hidden-floor-rooms-key-to-room-4",
@@ -279,10 +279,10 @@
    "stage": 52.5,
    "map": true,
    "mo": [
-    4,
-    1
+    0,
+    8
    ],
-   "lbl": "2"
+   "lbl": "9"
   },
   {
    "id": "hidden-hidden-floor-rooms-key-to-room-6",
@@ -295,10 +295,10 @@
    "stage": 52.5,
    "map": true,
    "mo": [
-    4,
-    2
+    0,
+    10
    ],
-   "lbl": "3"
+   "lbl": "11"
   },
   {
    "id": "room-b1f-tm13",
@@ -307,10 +307,10 @@
    "where": "Room B1F",
    "map": true,
    "mo": [
-    5,
-    0
+    0,
+    3
    ],
-   "lbl": "1"
+   "lbl": "4"
   },
   {
    "id": "rooms-2-1f-revive",
@@ -319,10 +319,10 @@
    "where": "Rooms 2 1F",
    "map": true,
    "mo": [
-    7,
-    0
+    0,
+    5
    ],
-   "lbl": "1"
+   "lbl": "6"
   },
   {
    "id": "rooms-2-b1f-dive-ball",
@@ -331,10 +331,10 @@
    "where": "Rooms 2 B1F",
    "map": true,
    "mo": [
-    8,
-    0
+    0,
+    2
    ],
-   "lbl": "1"
+   "lbl": "3"
   },
   {
    "id": "rooms-1f-harbor-mail",
@@ -343,10 +343,10 @@
    "where": "Rooms 1F",
    "map": true,
    "mo": [
-    6,
-    0
+    0,
+    1
    ],
-   "lbl": "1"
+   "lbl": "2"
   },
   {
    "id": "rooms-b1f-escape-rope",
@@ -355,10 +355,10 @@
    "where": "Rooms B1F",
    "map": true,
    "mo": [
-    9,
-    0
+    0,
+    4
    ],
-   "lbl": "1"
+   "lbl": "5"
   }
  ],
  "gifts": [],
@@ -404,10 +404,10 @@
    "area": "Corridors 1F",
    "map": true,
    "mo": [
-    1,
-    0
+    0,
+    3
    ],
-   "lbl": "A"
+   "lbl": "D"
   },
   {
    "class": "Sailor",
@@ -481,10 +481,10 @@
    "area": "Corridors B1F",
    "map": true,
    "mo": [
-    2,
-    0
+    0,
+    2
    ],
-   "lbl": "A"
+   "lbl": "C"
   },
   {
    "class": "Beauty",
@@ -558,10 +558,10 @@
    "area": "Rooms 1F",
    "map": true,
    "mo": [
-    6,
-    1
+    0,
+    0
    ],
-   "lbl": "B"
+   "lbl": "A"
   },
   {
    "class": "Youngster",
@@ -637,10 +637,10 @@
    "area": "Rooms 1F",
    "map": true,
    "mo": [
-    6,
-    0
+    0,
+    1
    ],
-   "lbl": "A"
+   "lbl": "B"
   },
   {
    "class": "Young Couple",
@@ -713,10 +713,10 @@
    "area": "Rooms 2 1F",
    "map": true,
    "mo": [
-    7,
-    2
+    0,
+    6
    ],
-   "lbl": "C"
+   "lbl": "G"
   },
   {
    "class": "Ruin Maniac",
@@ -758,10 +758,10 @@
    "area": "Rooms 2 1F",
    "map": true,
    "mo": [
-    7,
-    1
+    0,
+    4
    ],
-   "lbl": "B"
+   "lbl": "E"
   },
   {
    "class": "Tuber",
@@ -805,10 +805,10 @@
    "area": "Rooms 2 1F",
    "map": true,
    "mo": [
-    7,
-    0
+    0,
+    5
    ],
-   "lbl": "A"
+   "lbl": "F"
   }
  ],
  "mapCount": 10,

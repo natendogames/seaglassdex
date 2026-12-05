@@ -286,9 +286,9 @@
    "map": true,
    "mo": [
     0,
-    12
+    14
    ],
-   "lbl": "13"
+   "lbl": "15"
   },
   {
    "id": "outside-hyper-potion",
@@ -322,9 +322,9 @@
    "map": true,
    "mo": [
     0,
-    11
+    15
    ],
-   "lbl": "12"
+   "lbl": "16"
   },
   {
    "id": "outside-elixir",
@@ -382,9 +382,9 @@
    "map": true,
    "mo": [
     0,
-    10
+    13
    ],
-   "lbl": "11"
+   "lbl": "14"
   },
   {
    "id": "weather-institute-1f-upgrade",
@@ -393,10 +393,10 @@
    "where": "Weather Institute 1F",
    "map": true,
    "mo": [
-    1,
-    0
+    0,
+    10
    ],
-   "lbl": "1"
+   "lbl": "11"
   },
   {
    "id": "weather-institute-2f-linking-cord",
@@ -405,10 +405,10 @@
    "where": "Weather Institute 2F",
    "map": true,
    "mo": [
-    2,
-    1
+    0,
+    12
    ],
-   "lbl": "2"
+   "lbl": "13"
   }
  ],
  "gifts": [
@@ -421,9 +421,9 @@
    "map": true,
    "mo": [
     0,
-    13
+    16
    ],
-   "lbl": "14"
+   "lbl": "17"
   },
   {
    "id": "mon-weather-institute-2f-castform-lv-25",
@@ -432,10 +432,10 @@
    "where": "Weather Institute 2F",
    "map": true,
    "mo": [
-    2,
-    0
+    0,
+    11
    ],
-   "lbl": "1"
+   "lbl": "12"
   }
  ],
  "trainers": [
@@ -1503,9 +1503,9 @@
    "map": true,
    "mo": [
     0,
-    15
+    17
    ],
-   "lbl": "P"
+   "lbl": "R"
   },
   {
    "class": "Guitarist",
@@ -1548,9 +1548,9 @@
    "map": true,
    "mo": [
     0,
-    14
+    16
    ],
-   "lbl": "O"
+   "lbl": "Q"
   },
   {
    "class": "Ninja Boy",
@@ -1624,9 +1624,9 @@
    "map": true,
    "mo": [
     0,
-    16
+    18
    ],
-   "lbl": "Q"
+   "lbl": "S"
   },
   {
    "class": "Rival",
@@ -2288,10 +2288,10 @@
    "area": "Weather Institute 1F",
    "map": true,
    "mo": [
-    1,
-    0
+    0,
+    14
    ],
-   "lbl": "A"
+   "lbl": "O"
   },
   {
    "class": "Aqua Admin",
@@ -2364,10 +2364,10 @@
    "area": "Weather Institute 2F",
    "map": true,
    "mo": [
-    2,
-    0
+    0,
+    15
    ],
-   "lbl": "A"
+   "lbl": "P"
   }
  ],
  "mapCount": 3,

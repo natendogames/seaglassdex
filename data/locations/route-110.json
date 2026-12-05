@@ -180,9 +180,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    3
    ],
-   "lbl": "1"
+   "lbl": "4"
   },
   {
    "id": "outside-rare-candy",
@@ -196,9 +196,9 @@
    "map": true,
    "mo": [
     0,
-    7
+    14
    ],
-   "lbl": "8"
+   "lbl": "15"
   },
   {
    "id": "outside-elixir",
@@ -208,9 +208,9 @@
    "map": true,
    "mo": [
     0,
-    5
+    8
    ],
-   "lbl": "6"
+   "lbl": "9"
   },
   {
    "id": "hidden-outside-revive",
@@ -220,24 +220,12 @@
    "map": true,
    "mo": [
     0,
-    4
+    7
    ],
-   "lbl": "5"
+   "lbl": "8"
   },
   {
    "id": "hidden-outside-wishing-star",
-   "name": "Wishing Star",
-   "hidden": true,
-   "where": "Outside",
-   "map": true,
-   "mo": [
-    0,
-    3
-   ],
-   "lbl": "4"
-  },
-  {
-   "id": "hidden-outside-wishing-star-2",
    "name": "Wishing Star",
    "hidden": true,
    "where": "Outside",
@@ -249,6 +237,18 @@
    "lbl": "7"
   },
   {
+   "id": "hidden-outside-wishing-star-2",
+   "name": "Wishing Star",
+   "hidden": true,
+   "where": "Outside",
+   "map": true,
+   "mo": [
+    0,
+    9
+   ],
+   "lbl": "10"
+  },
+  {
    "id": "hidden-outside-full-heal",
    "name": "Full Heal",
    "hidden": true,
@@ -256,9 +256,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    4
    ],
-   "lbl": "2"
+   "lbl": "5"
   },
   {
    "id": "hidden-trick-house-end-nugget",
@@ -267,10 +267,10 @@
    "where": "Trick House End",
    "map": true,
    "mo": [
-    1,
-    0
+    0,
+    1
    ],
-   "lbl": "1"
+   "lbl": "2"
   },
   {
    "id": "trick-house-puzzle-1-orange-mail",
@@ -279,7 +279,7 @@
    "where": "Trick House Puzzle 1",
    "map": true,
    "mo": [
-    2,
+    0,
     0
    ],
    "lbl": "1"
@@ -295,10 +295,10 @@
    "stage": 17.5,
    "map": true,
    "mo": [
-    3,
-    0
+    0,
+    10
    ],
-   "lbl": "1"
+   "lbl": "11"
   },
   {
    "id": "trick-house-puzzle-2-harbor-mail",
@@ -311,10 +311,10 @@
    "stage": 17.5,
    "map": true,
    "mo": [
-    3,
-    1
+    0,
+    11
    ],
-   "lbl": "2"
+   "lbl": "12"
   },
   {
    "id": "trick-house-puzzle-3-wood-mail",
@@ -327,10 +327,10 @@
    "stage": 30.5,
    "map": true,
    "mo": [
-    4,
-    1
+    0,
+    15
    ],
-   "lbl": "2"
+   "lbl": "16"
   },
   {
    "id": "trick-house-puzzle-3-shadow-mail",
@@ -343,10 +343,10 @@
    "stage": 30.5,
    "map": true,
    "mo": [
-    4,
-    0
+    0,
+    12
    ],
-   "lbl": "1"
+   "lbl": "13"
   },
   {
    "id": "trick-house-puzzle-4-mech-mail",
@@ -359,10 +359,10 @@
    "stage": 30.5,
    "map": true,
    "mo": [
-    5,
-    0
+    0,
+    13
    ],
-   "lbl": "1"
+   "lbl": "14"
   },
   {
    "id": "trick-house-puzzle-6-glitter-mail",
@@ -375,10 +375,10 @@
    "stage": 52.5,
    "map": true,
    "mo": [
-    6,
-    0
+    0,
+    16
    ],
-   "lbl": "1"
+   "lbl": "17"
   },
   {
    "id": "trick-house-puzzle-7-tropic-mail",
@@ -391,10 +391,10 @@
    "stage": 64.5,
    "map": true,
    "mo": [
-    7,
-    0
+    0,
+    17
    ],
-   "lbl": "1"
+   "lbl": "18"
   },
   {
    "id": "trick-house-puzzle-8-bead-mail",
@@ -407,10 +407,10 @@
    "stage": 64.5,
    "map": true,
    "mo": [
-    8,
-    0
+    0,
+    18
    ],
-   "lbl": "1"
+   "lbl": "19"
   }
  ],
  "gifts": [
@@ -423,9 +423,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    5
    ],
-   "lbl": "3"
+   "lbl": "6"
   },
   {
    "id": "item-trick-house-end-rare-candy",
@@ -434,10 +434,10 @@
    "where": "Trick House End",
    "map": true,
    "mo": [
-    1,
-    1
+    0,
+    2
    ],
-   "lbl": "2"
+   "lbl": "3"
   },
   {
    "id": "item-trick-house-end-timer-ball",
@@ -446,10 +446,10 @@
    "where": "Trick House End",
    "map": true,
    "mo": [
-    1,
-    1
+    0,
+    2
    ],
-   "lbl": "2"
+   "lbl": "3"
   },
   {
    "id": "item-trick-house-end-hard-stone",
@@ -458,10 +458,10 @@
    "where": "Trick House End",
    "map": true,
    "mo": [
-    1,
-    1
+    0,
+    2
    ],
-   "lbl": "2"
+   "lbl": "3"
   },
   {
    "id": "item-trick-house-end-smoke-ball",
@@ -470,10 +470,10 @@
    "where": "Trick House End",
    "map": true,
    "mo": [
-    1,
-    1
+    0,
+    2
    ],
-   "lbl": "2"
+   "lbl": "3"
   },
   {
    "id": "item-trick-house-end-tm12",
@@ -482,10 +482,10 @@
    "where": "Trick House End",
    "map": true,
    "mo": [
-    1,
-    1
+    0,
+    2
    ],
-   "lbl": "2"
+   "lbl": "3"
   },
   {
    "id": "item-trick-house-end-magnet",
@@ -494,10 +494,10 @@
    "where": "Trick House End",
    "map": true,
    "mo": [
-    1,
-    1
+    0,
+    2
    ],
-   "lbl": "2"
+   "lbl": "3"
   },
   {
    "id": "item-trick-house-end-pp-max",
@@ -506,10 +506,10 @@
    "where": "Trick House End",
    "map": true,
    "mo": [
-    1,
-    1
+    0,
+    2
    ],
-   "lbl": "2"
+   "lbl": "3"
   }
  ],
  "trainers": [
@@ -737,9 +737,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    5
    ],
-   "lbl": "C"
+   "lbl": "F"
   },
   {
    "class": "Collector",
@@ -812,9 +812,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    6
    ],
-   "lbl": "D"
+   "lbl": "G"
   },
   {
    "class": "Guitarist",
@@ -886,9 +886,9 @@
    "map": true,
    "mo": [
     0,
-    4
+    7
    ],
-   "lbl": "E"
+   "lbl": "H"
   },
   {
    "class": "Triathlete",
@@ -931,9 +931,9 @@
    "map": true,
    "mo": [
     0,
-    5
+    8
    ],
-   "lbl": "F"
+   "lbl": "I"
   },
   {
    "class": "Psychic",
@@ -960,9 +960,9 @@
    "map": true,
    "mo": [
     0,
-    6
+    9
    ],
-   "lbl": "G"
+   "lbl": "J"
   },
   {
    "class": "Fisherman",
@@ -1091,9 +1091,9 @@
    "map": true,
    "mo": [
     0,
-    7
+    10
    ],
-   "lbl": "H"
+   "lbl": "K"
   },
   {
    "class": "Rival",
@@ -1709,10 +1709,10 @@
    "area": "Trick House Puzzle 1",
    "map": true,
    "mo": [
-    2,
-    0
+    0,
+    2
    ],
-   "lbl": "A"
+   "lbl": "C"
   },
   {
    "class": "Youngster",
@@ -1784,10 +1784,10 @@
    "area": "Trick House Puzzle 1",
    "map": true,
    "mo": [
-    2,
-    2
+    0,
+    3
    ],
-   "lbl": "C"
+   "lbl": "D"
   },
   {
    "class": "Lass",
@@ -1888,10 +1888,10 @@
    "area": "Trick House Puzzle 1",
    "map": true,
    "mo": [
-    2,
-    1
+    0,
+    4
    ],
-   "lbl": "B"
+   "lbl": "E"
   },
   {
    "class": "School Kid",
@@ -1936,10 +1936,10 @@
    "reach": "the Dynamo Badge (the Trick Master sets this puzzle once you have it)",
    "map": true,
    "mo": [
-    3,
-    2
+    0,
+    13
    ],
-   "lbl": "C"
+   "lbl": "N"
   },
   {
    "class": "School Kid",
@@ -2008,10 +2008,10 @@
    "reach": "the Dynamo Badge (the Trick Master sets this puzzle once you have it)",
    "map": true,
    "mo": [
-    3,
-    1
+    0,
+    12
    ],
-   "lbl": "B"
+   "lbl": "M"
   },
   {
    "class": "School Kid",
@@ -2118,10 +2118,10 @@
    "reach": "the Dynamo Badge (the Trick Master sets this puzzle once you have it)",
    "map": true,
    "mo": [
-    3,
-    0
+    0,
+    11
    ],
-   "lbl": "A"
+   "lbl": "L"
   },
   {
    "class": "Camper",
@@ -2168,10 +2168,10 @@
    "reach": "the Heat Badge (the Trick Master sets this puzzle once you have it)",
    "map": true,
    "mo": [
-    4,
-    0
+    0,
+    14
    ],
-   "lbl": "A"
+   "lbl": "O"
   },
   {
    "class": "Hiker",
@@ -2280,10 +2280,10 @@
    "reach": "the Heat Badge (the Trick Master sets this puzzle once you have it)",
    "map": true,
    "mo": [
-    4,
-    1
+    0,
+    15
    ],
-   "lbl": "B"
+   "lbl": "P"
   },
   {
    "class": "Picnicker",
@@ -2356,10 +2356,10 @@
    "reach": "the Heat Badge (the Trick Master sets this puzzle once you have it)",
    "map": true,
    "mo": [
-    4,
-    2
+    0,
+    16
    ],
-   "lbl": "C"
+   "lbl": "Q"
   },
   {
    "class": "Battle Girl",
@@ -2404,10 +2404,10 @@
    "reach": "the Balance Badge (the Trick Master sets this puzzle once you have it)",
    "map": true,
    "mo": [
-    5,
-    0
+    0,
+    18
    ],
-   "lbl": "A"
+   "lbl": "S"
   },
   {
    "class": "Battle Girl",
@@ -2454,10 +2454,10 @@
    "reach": "the Balance Badge (the Trick Master sets this puzzle once you have it)",
    "map": true,
    "mo": [
-    5,
-    2
+    0,
+    19
    ],
-   "lbl": "C"
+   "lbl": "T"
   },
   {
    "class": "Black Belt",
@@ -2535,10 +2535,10 @@
    "reach": "the Balance Badge (the Trick Master sets this puzzle once you have it)",
    "map": true,
    "mo": [
-    5,
-    1
+    0,
+    17
    ],
-   "lbl": "B"
+   "lbl": "R"
   },
   {
    "class": "Pokémon Ranger",
@@ -2587,10 +2587,10 @@
    "reach": "the Mind Badge (the Trick Master sets this puzzle once you have it)",
    "map": true,
    "mo": [
-    6,
-    0
+    0,
+    20
    ],
-   "lbl": "A"
+   "lbl": "U"
   },
   {
    "class": "Pokémon Ranger",
@@ -2669,10 +2669,10 @@
    "reach": "the Mind Badge (the Trick Master sets this puzzle once you have it)",
    "map": true,
    "mo": [
-    6,
-    1
+    0,
+    21
    ],
-   "lbl": "B"
+   "lbl": "V"
   },
   {
    "class": "Bird Keeper",
@@ -2778,10 +2778,10 @@
    "reach": "the Mind Badge (the Trick Master sets this puzzle once you have it)",
    "map": true,
    "mo": [
-    6,
-    2
+    0,
+    22
    ],
-   "lbl": "C"
+   "lbl": "W"
   },
   {
    "class": "Psychic",
@@ -2827,10 +2827,10 @@
    "reach": "the Rain Badge (the Trick Master sets this puzzle once you have it)",
    "map": true,
    "mo": [
-    7,
-    5
+    0,
+    26
    ],
-   "lbl": "F"
+   "lbl": "AA"
   },
   {
    "class": "Gentleman",
@@ -2875,10 +2875,10 @@
    "reach": "the Rain Badge (the Trick Master sets this puzzle once you have it)",
    "map": true,
    "mo": [
-    7,
-    4
+    0,
+    25
    ],
-   "lbl": "E"
+   "lbl": "Z"
   },
   {
    "class": "Psychic",
@@ -2955,10 +2955,10 @@
    "reach": "the Rain Badge (the Trick Master sets this puzzle once you have it)",
    "map": true,
    "mo": [
-    7,
-    2
+    0,
+    27
    ],
-   "lbl": "C"
+   "lbl": "AB"
   },
   {
    "class": "Psychic",
@@ -3033,10 +3033,10 @@
    "reach": "the Rain Badge (the Trick Master sets this puzzle once you have it)",
    "map": true,
    "mo": [
-    7,
-    3
+    0,
+    28
    ],
-   "lbl": "D"
+   "lbl": "AC"
   },
   {
    "class": "Psychic",
@@ -3111,10 +3111,10 @@
    "reach": "the Rain Badge (the Trick Master sets this puzzle once you have it)",
    "map": true,
    "mo": [
-    7,
-    1
+    0,
+    24
    ],
-   "lbl": "B"
+   "lbl": "Y"
   },
   {
    "class": "Hex Maniac",
@@ -3222,10 +3222,10 @@
    "reach": "the Rain Badge (the Trick Master sets this puzzle once you have it)",
    "map": true,
    "mo": [
-    7,
-    0
+    0,
+    23
    ],
-   "lbl": "A"
+   "lbl": "X"
   },
   {
    "class": "Cool Trainer",
@@ -3305,10 +3305,10 @@
    "reach": "the Rain Badge (the Trick Master sets this puzzle once you have it)",
    "map": true,
    "mo": [
-    8,
-    0
+    0,
+    29
    ],
-   "lbl": "A"
+   "lbl": "AD"
   },
   {
    "class": "Cool Trainer",
@@ -3420,10 +3420,10 @@
    "reach": "the Rain Badge (the Trick Master sets this puzzle once you have it)",
    "map": true,
    "mo": [
-    8,
-    1
+    0,
+    30
    ],
-   "lbl": "B"
+   "lbl": "AE"
   },
   {
    "class": "Cool Trainer",
@@ -3501,10 +3501,10 @@
    "reach": "the Rain Badge (the Trick Master sets this puzzle once you have it)",
    "map": true,
    "mo": [
-    8,
-    2
+    0,
+    31
    ],
-   "lbl": "C"
+   "lbl": "AF"
   }
  ],
  "mapCount": 9,

@@ -374,9 +374,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    3
    ],
-   "lbl": "A"
+   "lbl": "D"
   },
   {
    "class": "Elite Four",
@@ -548,10 +548,10 @@
    "area": "Glacia's Room",
    "map": true,
    "mo": [
-    1,
-    0
+    0,
+    2
    ],
-   "lbl": "A"
+   "lbl": "C"
   },
   {
    "class": "Elite Four",
@@ -723,10 +723,10 @@
    "area": "Phoebe's Room",
    "map": true,
    "mo": [
-    2,
-    0
+    0,
+    1
    ],
-   "lbl": "A"
+   "lbl": "B"
   },
   {
    "class": "Elite Four",
@@ -895,7 +895,7 @@
    "area": "Sidney's Room",
    "map": true,
    "mo": [
-    3,
+    0,
     0
    ],
    "lbl": "A"
