@@ -1411,7 +1411,8 @@ _tpos = {k: (v[0], [p[:2] for l in v[1] for p in scripts_at.positions(v[0], labe
 # the person who gives it, or else the tile or sign that starts the scene
 _gp = lambda ps: [p[:2] for p in ps if p[3] == 'object_events'] or [p[:2] for p in ps]
 _gpos = {k: (v[0], _gp(scripts_at.positions(v[0], label=v[1]))) for k, v in gift_pos.items()}
-print('item maps', mapdraw.write(world, item_pos, locs, OUT, {n: (map_loc(n), area_name(n)) for n in maps if not map_skipped(n)}, _tpos, _gpos))
+_place_maps = {n: (map_loc(n), area_name(n)) for n in maps if not map_skipped(n)}
+print('item maps', mapdraw.write(world, item_pos, locs, OUT, _place_maps, _tpos, _gpos))
 for loc in locs.values():
     loc.setdefault('trainers', [])
     loc['verified'] = True
@@ -1429,6 +1430,9 @@ json.dump({'shops': shops, 'tutors': tutors, 'rematches': rematches, 'unown': {}
 json.dump({'flags': flag_map, 'species': species_index, 'moves': move_list, 'badges': badges},
           open(os.path.join(OUT, 'save-map.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
 json.dump(region_maps, open(os.path.join(OUT, 'region-map.json'), 'w'), separators=(',', ':'))
+# The whole region joined into one map (data/worldmap.json) for the World map page
+import worldmap
+print('world map', worldmap.write(world, _place_maps, locs, OUT, region_maps))
 print(len(locs), 'locations;', sum(len(l['items']) for l in locs.values()), 'items;', sum(len(l['gifts']) for l in locs.values()), 'gifts;',
       sum(len(l['encounters']) for l in locs.values()), 'encounter rows;', sum(len(l['trainers']) for l in locs.values()), 'trainers')
 print('shops', sum(len(v) for v in shops.values()), 'tutors', len(tutors), 'rematch trainers', sum(len(v) for v in rematches.values()))
