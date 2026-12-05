@@ -1412,7 +1412,7 @@ for f in glob.glob(os.path.join(OUT, 'locations', '*.json')): os.remove(f)
 BERRY_INIT = {}  # (the ROM dump has no berry-tree table, so a tree is marked without saying which berry)
 special_pos = {}
 # waits on a story point that comes after this place's own first trip in the story order
-SPECIAL_LATER = {}
+SPECIAL_LATER = {('sky-pillar', 'RAYQUAZA'): 'After it calms Groudon and Kyogre in Sootopolis: it goes back to the top of Sky Pillar'}  # (SkyPillar_Top scripts: shown once VAR_SKY_PILLAR_STATE >= 2)
 KECLEON_INC = set(re.findall(r'^(\w+)::', open(os.path.join(SRC, 'data/scripts/kecleon.inc'), encoding='utf-8').read(), re.M)) if os.path.exists(os.path.join(SRC, 'data/scripts/kecleon.inc')) else set()
 alnum = lambda t: re.sub(r'[^A-Z0-9]', '', t.upper())
 def add_special(name, ps, spot, row=None, need=None):
@@ -1464,8 +1464,7 @@ for name in sorted(maps):
         p = (o['x'], o['y'], o.get('elevation') or 0, 'object_events', o.get('flag'))
         if o.get('graphics_id') == 'OBJ_EVENT_GFX_BERRY_TREE':
             b = BERRY_INIT.get(o.get('trainer_sight_or_berry_tree_id'))
-            add_special(name, [p], {'k': 'berry', 'name': b or 'Empty soft soil', 'note': 'Berry tree: pick it, then plant a Berry to grow more.'
-                                    if b else 'Soft soil: plant a Berry here and come back to pick more.'})
+            add_special(name, [p], {'k': 'berry', 'name': b or 'Berry tree', 'note': 'Berry tree: pick its Berries, then plant a Berry here to grow more.'})  # (which berry grows where isn't in the ROM dump)
 print('special spots:', sum(1 for v in special_pos.values() for s in v if s['k'] == 'mon'), 'one-off battles,',
       sum(1 for v in special_pos.values() for s in v if s['k'] == 'berry'), 'berry trees')
 import mapdraw
