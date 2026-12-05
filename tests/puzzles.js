@@ -34,6 +34,8 @@ const ARROW = { '→': 'R', '←': 'L', '↑': 'U', '↓': 'D' };
           // each jump: you stand on a warp tile and the next point is another warp tile; every other step is one open tile
           const J = new Set(p.jumps || []), isDoor = (q) => m.doors.some(([a, b]) => a === q[0] && b === q[1]);
           if (!J.size) fail(`${tag}: no jumps`);
+          // colour switches shift the statues, which are drawn where they start: a route may not step on one
+          for (const [sx, sy] of p.switches || []) if (P.some(q => q[0] === sx && q[1] === sy)) fail(`${tag}: steps on the statue switch at ${sx},${sy}`);
           for (let k = 1; k < P.length; k++) {
             const a = P[k - 1], b = P[k];
             if (J.has(k - 1)) { if (!isDoor(a) || !isDoor(b)) fail(`${tag}: jump ${k} isn't between two warp tiles`); continue; }
