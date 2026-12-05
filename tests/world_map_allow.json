@@ -1,0 +1,54 @@
+{
+  "edges": [
+    {
+      "maps": [
+        "PetalburgCity",
+        "Route104"
+      ],
+      "why": "Seaglass resized maps without re-aligning every neighbour: its connection offsets around loops through Petalburg and Route 104 don't close (2 rows off)"
+    },
+    {
+      "maps": [
+        "Route105",
+        "Route106"
+      ],
+      "why": "the same: a loop of Seaglass's connections is 5 tiles off"
+    },
+    {
+      "maps": [
+        "Route115",
+        "RustboroCity"
+      ],
+      "why": "the same: the Rustboro - Route 116 - Route 117 - Route 115 loop is 24 tiles off in Seaglass's data"
+    },
+    {
+      "maps": [
+        "Route122",
+        "Route123"
+      ],
+      "why": "the same: 6 tiles off"
+    },
+    {
+      "maps": [
+        "PacifidlogTown",
+        "Route131"
+      ],
+      "why": "Route 131 swaps to a Sky Pillar layout on entry in the ROM that the dump doesn't hold, so it is drawn with its plain layout, 14 tiles narrower"
+    }
+  ],
+  "overlaps": [
+    {
+      "maps": [
+        "PacifidlogTown",
+        "Route131"
+      ],
+      "why": "the same 14 tiles: Route 131 drawn with its plain layout is 14 tiles wider than the gap its neighbours leave"
+    }
+  ],
+  "notOnMap": [
+    {
+      "loc": "ss-tidal",
+      "why": "a ship between Slateport and Lilycove, hosted on Slateport on the Town map; its decks aren't outdoors"
+    }
+  ]
+}
