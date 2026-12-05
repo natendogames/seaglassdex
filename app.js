@@ -246,6 +246,13 @@ async function loadData() {
   for (const p of dex) { if (p.legendary || EVENT_NAMES.has(p.name)) LEGENDARY.add(p.dex); if (EVENT_NAMES.has(p.name)) EVENT_ONLY.add(p.dex); }
   await Promise.all(state.index.map(async l => { state.locations[l.id] = await getJSON('data/' + l.file); }));
   state.stage = Object.fromEntries(state.index.map((l, i) => [l.id, i]));
+  buildFound();
+  if (typeof applyProgress === 'function') applyProgress();
+  prepareHardMode();
+}
+// Where each Pokémon can be found, and from which story point (rebuilt when your game progress opens a rod, HM or story point)
+function buildFound() {
+  state.found = {};
   // no Poké Balls until after the first rival battle on Route 103, so nothing is caught before it
   const firstBalls = stageOf('route-103') + 0.25;
   for (const l of state.index) for (const e of state.locations[l.id].encounters) {
@@ -253,7 +260,6 @@ async function loadData() {
       stage: e.method === 'gift' ? encStage(l.id, e) : Math.max(firstBalls, encStage(l.id, e)), later: encStage(l.id, e) > stageOf(l.id), need: needName(e) });
   }
   for (const list of Object.values(state.found)) list.sort((a, b) => a.stage - b.stage);
-  prepareHardMode();
 }
 
 // ---------- Hard Mode ----------
@@ -318,7 +324,7 @@ const stageOf = id => state.stage[id] ?? 0;
 // HMs handed over after a gym battle (Surf after Norman, who you fight after Lavaridge) open half a step later.
 const unlockStage = m => stageOf(UNLOCK[m].at) + (UNLOCK[m].plus || 0);
 // An encounter row can also name the place that opens it (`after`): the desert after the Go-Goggles, post-game areas...
-const encStage = (locId, e) => Math.max(stageOf(locId), UNLOCK[e.method] ? unlockStage(e.method) : -1, e.after ? stageOf(e.after) + 0.5 : -1);
+const encStage = (locId, e) => (typeof encOpen === 'function' && encOpen(locId, e)) ? stageOf(locId) : Math.max(stageOf(locId), UNLOCK[e.method] ? unlockStage(e.method) : -1, e.after ? stageOf(e.after) + 0.5 : -1);
 const needName = e => e.after && (!UNLOCK[e.method] || stageOf(e.after) + 0.5 >= unlockStage(e.method)) ? (e.after === 'pokemon-league' ? 'the Hall of Fame' : state.locations[e.after]?.name || e.after)
   : UNLOCK[e.method] ? state.index[stageOf(UNLOCK[e.method].at)].name : '';
 const needText = e => e.notes && e.after ? '' : UNLOCK[e.method] && !(e.after && stageOf(e.after) + 0.5 >= unlockStage(e.method)) ? `Needs ${UNLOCK[e.method].need}` : e.after ? `After ${needName(e)}` : '';
@@ -414,7 +420,7 @@ function renderHome() {
   const stat = (label, [a, b]) => `<div class="stat"><b>${a}/${b}</b><span>${label}</span>${bar(a, b)}</div>`;
   let html = `<a class="card stats linkcard" href="#/progress">${stat('Hoenn Dex', g.dex)}${stat('Items', g.items)}${stat('NPC gifts', g.gifts)}${stat('Trainers', g.trainers)}</a>`;
   html += hardCard();
-  html += `<div class="chips" style="margin-bottom:4px"><a class="chip" href="#/world">World map</a><a class="chip" href="#/map">Town map</a><a class="chip" href="#/missing">Still missing</a><a class="chip" href="#/progress">Progress</a>${typeof nuzOn === 'function' && nuzOn() ? '<a class="chip" href="#/nuzlocke">Nuzlocke</a>' : ''}</div>`;
+  html += `<div class="chips" style="margin-bottom:4px"><a class="chip" href="#/world">World map</a><a class="chip" href="#/map">Town map</a><a class="chip" href="#/missing">Still missing</a><a class="chip" href="#/progress">Progress</a><a class="chip" href="#/game">Game progress</a>${typeof nuzOn === 'function' && nuzOn() ? '<a class="chip" href="#/nuzlocke">Nuzlocke</a>' : ''}</div>`;
   let region = '';
   for (const l of state.index) {
     const loc = state.locations[l.id];
@@ -559,6 +565,7 @@ function renderLocation(id) {
       state.walk._checked?.[id] ? '' : '<p class="note"><span class="tag">Draft</span> Not yet checked against a second source.</p>'}</div>`;
     if (laterSteps.length) html += `<details class="later" data-sect><summary><h2>Walkthrough: come back later (${laterSteps.length})</h2></summary><div class="card">${ol(laterSteps)}</div></details>`;
   }
+  if (typeof storyEventCard === 'function') html += storyEventCard(loc);
   html += beforeYouLeave(loc);
 
   const v = locView(loc);
@@ -1530,6 +1537,7 @@ function applyVersion() {
 }
 function route(keepScroll) {
   const y = window.scrollY;
+  if (typeof applyProgress === 'function') applyProgress();
   const [, page, id, arg] = location.hash.split('/');
   if (page === 'loc') renderLocation(id);
   else if (page === 'dex') renderDex();
@@ -1562,11 +1570,13 @@ function showUndo(key, was, label) {
     t.hidden = true; save(); route(true);
   };
 }
+let progBefore = '';
 view.addEventListener('change', e => {
   if (e.target.dataset?.pick) return setPick(e.target.dataset.pick, e.target.value);
   const key = e.target.dataset?.key;
   if (!key) return;
   const s = cur();
+  if (typeof progSig === 'function') progBefore = progSig();
   const was = key.startsWith('dex:') ? s.caught[key.slice(4)] : s.checks[key];
   try {
     const box = e.target.closest('.row, .trainer, .chip');
@@ -1585,6 +1595,8 @@ view.addEventListener('change', e => {
     view.querySelectorAll(`[data-key="dex:${d}"]`).forEach(x => { x.checked = e.target.checked; x.closest('.row')?.classList.toggle('checked', e.target.checked); updateLegCount(x); });
   } else if (e.target.checked) s.checks[key] = true; else delete s.checks[key];
   save();
+  // ticking a badge, HM or anything past a story point can open things that were waiting: redraw the page
+  if (typeof progSig === 'function' && progSig() !== progBefore) { progBefore = progSig(); route(true); return; }
   e.target.closest('.row, .trainer')?.classList.toggle('checked', e.target.checked);
   // a trainer you tick off folds away once the undo has gone (beaten trainers draw folded too)
   const card = e.target.closest('details.trainer');
