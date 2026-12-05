@@ -96,8 +96,10 @@ const ARROW = { '→': 'R', '←': 'L', '↑': 'U', '↓': 'D' };
             const walked = [];
             for (;;) {
               const [ex, ey] = DIR[d], nx = x + ex, ny = y + ey;
-              if (!open(nx, ny)) break;
+              const intoDoor = p.goal === 'exit' && nx === p.to[0] && ny === p.to[1] && m.doors.some(([a, b]) => a === nx && b === ny);  // a doorway you can't stand on: stepping in leaves
+              if (!open(nx, ny) && !intoDoor) break;
               [x, y] = [nx, ny]; n++; walked.push([x, y]);
+              if (intoDoor) break;
               if (door(x, y)) break;
               const t = T(x, y);
               if (t === 'i') continue;
