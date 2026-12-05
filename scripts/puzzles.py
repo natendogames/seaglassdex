@@ -58,6 +58,11 @@ class Floor:
             if wanders(ev): continue  # they move off
             self.block.add((ev['x'], ev['y']))
         self.surf = world.surfable | world.waterfall
+        # Mossdeep Gym and Trick House room 7: stepping on a colour switch (a coord trigger) shifts the statues along their
+        # arrows (src/rotating_tile_puzzle.c). The statues are drawn where they start, so routes keep off every switch
+        self.switches = set()
+        if any('TRICK_HOUSE_STATUE' in str(ev.get('graphics_id')) for ev in m.get('object_events') or []):
+            self.switches = {(e['x'], e['y']) for e in m.get('coord_events') or [] if isinstance(e.get('x'), int)}
 
     def inside(self, x, y): return 0 <= x < self.w and 0 <= y < self.h
     def kind(self, x, y):
@@ -443,7 +448,7 @@ def pad_puzzles(world, name, f, starts, goals):
             p = q.popleft()
             for dx, dy in DIRS.values():
                 n = (p[0] + dx, p[1] + dy)
-                if not f.open(*n) or f.kind(*n) in ('thin', 'crackedice', 'ice', 'spin') or (n in f.allwarps and n not in f.pads):
+                if not f.open(*n) or n in f.switches or f.kind(*n) in ('thin', 'crackedice', 'ice', 'spin') or (n in f.allwarps and n not in f.pads):
                     continue
                 land = f.pads.get(n)
                 dest = land if land else n
@@ -474,5 +479,7 @@ def pad_puzzles(world, name, f, starts, goals):
                 else: run.append(path[k])
             if len(run) > 1: steps.append('Walk ' + ', '.join(w.lower() for w in walk_runs(run)))
             out.append({'kind': 'warp', 'from': list(s), 'to': list(pos), 'goal': gk, 'name': label if gk != 'exit' else None,
-                        'path': path, 'jumps': jumps, 'steps': steps})
+                        'path': path, 'jumps': jumps,
+                        'steps': (['Keep off the coloured switch tiles: each press moves the statues, and this route is drawn for the statues where they start'] if f.switches else []) + steps,
+                        **({'switches': sorted(list(t) for t in f.switches)} if f.switches else {})})
     return out[:12]
