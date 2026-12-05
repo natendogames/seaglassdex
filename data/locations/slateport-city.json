@@ -133,10 +133,10 @@
    "where": "Battle Tent Lobby",
    "map": true,
    "mo": [
-    1,
-    0
+    0,
+    6
    ],
-   "lbl": "1"
+   "lbl": "7"
   },
   {
    "id": "item-harbor-deep-sea-tooth",
@@ -149,10 +149,10 @@
    "stage": 49,
    "map": true,
    "mo": [
-    2,
-    0
+    0,
+    7
    ],
-   "lbl": "1"
+   "lbl": "8"
   },
   {
    "id": "item-harbor-deep-sea-scale",
@@ -165,10 +165,10 @@
    "stage": 49,
    "map": true,
    "mo": [
-    2,
-    0
+    0,
+    7
    ],
-   "lbl": "1"
+   "lbl": "8"
   },
   {
    "id": "item-oceanic-museum-1f-tm46",
@@ -177,10 +177,10 @@
    "where": "Oceanic Museum 1F",
    "map": true,
    "mo": [
-    3,
-    0
+    0,
+    2
    ],
-   "lbl": "1"
+   "lbl": "3"
   },
   {
    "id": "item-pok-mon-center-1f-pok-mon-box-link",
@@ -189,10 +189,10 @@
    "where": "Pokémon Center 1F",
    "map": true,
    "mo": [
-    5,
-    0
+    0,
+    5
    ],
-   "lbl": "1"
+   "lbl": "6"
   },
   {
    "id": "item-pok-mon-fan-club-red-scarf",
@@ -201,10 +201,10 @@
    "where": "Pokémon Fan Club",
    "map": true,
    "mo": [
-    6,
-    0
+    0,
+    3
    ],
-   "lbl": "1"
+   "lbl": "4"
   },
   {
    "id": "item-pok-mon-fan-club-blue-scarf",
@@ -213,10 +213,10 @@
    "where": "Pokémon Fan Club",
    "map": true,
    "mo": [
-    6,
-    0
+    0,
+    3
    ],
-   "lbl": "1"
+   "lbl": "4"
   },
   {
    "id": "item-pok-mon-fan-club-pink-scarf",
@@ -225,10 +225,10 @@
    "where": "Pokémon Fan Club",
    "map": true,
    "mo": [
-    6,
-    0
+    0,
+    3
    ],
-   "lbl": "1"
+   "lbl": "4"
   },
   {
    "id": "item-pok-mon-fan-club-green-scarf",
@@ -237,10 +237,10 @@
    "where": "Pokémon Fan Club",
    "map": true,
    "mo": [
-    6,
-    0
+    0,
+    3
    ],
-   "lbl": "1"
+   "lbl": "4"
   },
   {
    "id": "item-pok-mon-fan-club-yellow-scarf",
@@ -249,10 +249,10 @@
    "where": "Pokémon Fan Club",
    "map": true,
    "mo": [
-    6,
-    0
+    0,
+    3
    ],
-   "lbl": "1"
+   "lbl": "4"
   },
   {
    "id": "item-pok-mon-fan-club-soothe-bell",
@@ -261,10 +261,10 @@
    "where": "Pokémon Fan Club",
    "map": true,
    "mo": [
-    6,
-    1
+    0,
+    4
    ],
-   "lbl": "2"
+   "lbl": "5"
   }
  ],
  "trainers": [
@@ -309,7 +309,7 @@
    "area": "Oceanic Museum 2F",
    "map": true,
    "mo": [
-    4,
+    0,
     0
    ],
    "lbl": "A"

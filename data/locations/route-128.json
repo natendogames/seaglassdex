@@ -215,10 +215,10 @@
    "where": "Underwater",
    "map": true,
    "mo": [
-    1,
-    1
+    0,
+    3
    ],
-   "lbl": "2"
+   "lbl": "4"
   },
   {
    "id": "hidden-underwater-pearl",
@@ -227,10 +227,10 @@
    "where": "Underwater",
    "map": true,
    "mo": [
-    1,
-    0
+    0,
+    4
    ],
-   "lbl": "1"
+   "lbl": "5"
   }
  ],
  "gifts": [],

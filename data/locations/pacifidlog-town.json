@@ -496,10 +496,10 @@
    "where": "House 2",
    "map": true,
    "mo": [
-    1,
-    0
+    0,
+    1
    ],
-   "lbl": "1"
+   "lbl": "2"
   },
   {
    "id": "item-house-2-tm21",
@@ -508,10 +508,10 @@
    "where": "House 2",
    "map": true,
    "mo": [
-    1,
-    0
+    0,
+    1
    ],
-   "lbl": "1"
+   "lbl": "2"
   },
   {
    "id": "trade-house-3-trade-give-bagon-get-horsea-seasor",
@@ -520,7 +520,7 @@
    "where": "House 3",
    "map": true,
    "mo": [
-    2,
+    0,
     0
    ],
    "lbl": "1"

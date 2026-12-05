@@ -84,9 +84,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    1
    ],
-   "lbl": "1"
+   "lbl": "2"
   }
  ],
  "gifts": [
@@ -102,9 +102,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    5
    ],
-   "lbl": "2"
+   "lbl": "6"
   },
   {
    "id": "item-outside-tm24",
@@ -118,9 +118,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    5
    ],
-   "lbl": "2"
+   "lbl": "6"
   },
   {
    "id": "item-bike-shop-mach-bike",
@@ -129,10 +129,10 @@
    "where": "Bike Shop",
    "map": true,
    "mo": [
-    1,
-    0
+    0,
+    3
    ],
-   "lbl": "1"
+   "lbl": "4"
   },
   {
    "id": "item-bike-shop-acro-bike",
@@ -141,10 +141,10 @@
    "where": "Bike Shop",
    "map": true,
    "mo": [
-    1,
-    0
+    0,
+    3
    ],
-   "lbl": "1"
+   "lbl": "4"
   },
   {
    "id": "item-gym-tm34",
@@ -153,10 +153,10 @@
    "where": "Gym",
    "map": true,
    "mo": [
-    2,
-    0
+    0,
+    4
    ],
-   "lbl": "1"
+   "lbl": "5"
   },
   {
    "id": "item-house-1-hm06",
@@ -165,10 +165,10 @@
    "where": "House 1",
    "map": true,
    "mo": [
-    3,
-    0
+    0,
+    2
    ],
-   "lbl": "1"
+   "lbl": "3"
   },
   {
    "id": "item-house-2-coin-case",
@@ -177,7 +177,7 @@
    "where": "House 2",
    "map": true,
    "mo": [
-    4,
+    0,
     0
    ],
    "lbl": "1"
@@ -305,10 +305,10 @@
    "area": "Gym",
    "map": true,
    "mo": [
-    2,
-    0
+    0,
+    1
    ],
-   "lbl": "A"
+   "lbl": "B"
   },
   {
    "class": "Guitarist",
@@ -375,10 +375,10 @@
    "area": "Gym",
    "map": true,
    "mo": [
-    2,
-    1
+    0,
+    2
    ],
-   "lbl": "B"
+   "lbl": "C"
   },
   {
    "class": "Youngster",
@@ -450,10 +450,10 @@
    "area": "Gym",
    "map": true,
    "mo": [
-    2,
-    2
+    0,
+    3
    ],
-   "lbl": "C"
+   "lbl": "D"
   },
   {
    "class": "Bug Maniac",
@@ -515,10 +515,10 @@
    "area": "Gym",
    "map": true,
    "mo": [
-    2,
-    3
+    0,
+    4
    ],
-   "lbl": "D"
+   "lbl": "E"
   },
   {
    "class": "Guitarist",
@@ -592,10 +592,10 @@
    "area": "Gym",
    "map": true,
    "mo": [
-    2,
-    4
+    0,
+    5
    ],
-   "lbl": "E"
+   "lbl": "F"
   },
   {
    "class": "Leader",
@@ -736,10 +736,10 @@
    "area": "Gym",
    "map": true,
    "mo": [
-    2,
-    5
+    0,
+    6
    ],
-   "lbl": "F"
+   "lbl": "G"
   }
  ],
  "mapCount": 5,

@@ -200,9 +200,9 @@
    "map": true,
    "mo": [
     0,
-    9
+    8
    ],
-   "lbl": "10"
+   "lbl": "9"
   },
   {
    "id": "outside-wide-lens",
@@ -272,9 +272,9 @@
    "map": true,
    "mo": [
     0,
-    8
+    9
    ],
-   "lbl": "9"
+   "lbl": "10"
   },
   {
    "id": "hidden-outside-zinc",
@@ -892,9 +892,9 @@
    "map": true,
    "mo": [
     0,
-    9
+    8
    ],
-   "lbl": "J"
+   "lbl": "I"
   },
   {
    "class": "Pokémon Ranger",
@@ -1002,9 +1002,9 @@
    "map": true,
    "mo": [
     0,
-    8
+    9
    ],
-   "lbl": "I"
+   "lbl": "J"
   },
   {
    "class": "Ruin Maniac",
@@ -1109,9 +1109,9 @@
    "map": true,
    "mo": [
     0,
-    10
+    12
    ],
-   "lbl": "K"
+   "lbl": "M"
   },
   {
    "class": "Ninja Boy",
@@ -1288,9 +1288,9 @@
    "map": true,
    "mo": [
     0,
-    12
+    10
    ],
-   "lbl": "M"
+   "lbl": "K"
   }
  ],
  "mapCount": 1,

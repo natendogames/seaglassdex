@@ -153,9 +153,9 @@
    "map": true,
    "mo": [
     0,
-    8
+    0
    ],
-   "lbl": "I"
+   "lbl": "A"
   },
   {
    "class": "Sr. and Jr.",
@@ -229,9 +229,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    7
    ],
-   "lbl": "B"
+   "lbl": "H"
   },
   {
    "class": "Sailor",
@@ -306,9 +306,9 @@
    "map": true,
    "mo": [
     0,
-    7
+    1
    ],
-   "lbl": "H"
+   "lbl": "B"
   },
   {
    "class": "Swimmer♀",
@@ -351,9 +351,9 @@
    "map": true,
    "mo": [
     0,
-    6
+    2
    ],
-   "lbl": "G"
+   "lbl": "C"
   },
   {
    "class": "Swimmer♀",
@@ -396,9 +396,9 @@
    "map": true,
    "mo": [
     0,
-    5
+    3
    ],
-   "lbl": "F"
+   "lbl": "D"
   },
   {
    "class": "Bird Keeper",
@@ -472,9 +472,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    4
    ],
-   "lbl": "D"
+   "lbl": "E"
   },
   {
    "class": "Swimmer♂",
@@ -548,9 +548,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    6
    ],
-   "lbl": "A"
+   "lbl": "G"
   },
   {
    "class": "Expert",
@@ -623,9 +623,9 @@
    "map": true,
    "mo": [
     0,
-    4
+    5
    ],
-   "lbl": "E"
+   "lbl": "F"
   }
  ],
  "mapCount": 1,

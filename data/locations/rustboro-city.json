@@ -101,9 +101,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    2
    ],
-   "lbl": "2"
+   "lbl": "3"
   }
  ],
  "gifts": [
@@ -116,9 +116,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    7
    ],
-   "lbl": "3"
+   "lbl": "8"
   },
   {
    "id": "item-outside-wishing-star-5",
@@ -128,9 +128,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    1
    ],
-   "lbl": "1"
+   "lbl": "2"
   },
   {
    "id": "item-cutter-s-house-hm01",
@@ -139,10 +139,10 @@
    "where": "Cutter's House",
    "map": true,
    "mo": [
-    1,
-    0
+    0,
+    3
    ],
-   "lbl": "1"
+   "lbl": "4"
   },
   {
    "id": "mon-devon-corp-2f-lileep-lv-20",
@@ -155,10 +155,10 @@
    "stage": 31.5,
    "map": true,
    "mo": [
-    2,
-    0
+    0,
+    9
    ],
-   "lbl": "1"
+   "lbl": "10"
   },
   {
    "id": "mon-devon-corp-2f-anorith-lv-20",
@@ -171,10 +171,10 @@
    "stage": 31.5,
    "map": true,
    "mo": [
-    2,
-    0
+    0,
+    9
    ],
-   "lbl": "1"
+   "lbl": "10"
   },
   {
    "id": "item-devon-corp-3f-letter",
@@ -194,10 +194,10 @@
    "stage": 12.5,
    "map": true,
    "mo": [
-    3,
-    0
+    0,
+    8
    ],
-   "lbl": "1"
+   "lbl": "9"
   },
   {
    "id": "item-flat-2-2f-premier-ball",
@@ -206,7 +206,7 @@
    "where": "Flat 2 2F",
    "map": true,
    "mo": [
-    4,
+    0,
     0
    ],
    "lbl": "1"
@@ -218,10 +218,10 @@
    "where": "Gym",
    "map": true,
    "mo": [
-    5,
-    0
+    0,
+    5
    ],
-   "lbl": "1"
+   "lbl": "6"
   },
   {
    "id": "trade-house-1-trade-give-ralts-get-seedot-dots",
@@ -230,10 +230,10 @@
    "where": "House 1",
    "map": true,
    "mo": [
-    6,
-    0
+    0,
+    6
    ],
-   "lbl": "1"
+   "lbl": "7"
   },
   {
    "id": "item-pok-mon-school-quick-claw",
@@ -242,10 +242,10 @@
    "where": "Pokémon School",
    "map": true,
    "mo": [
-    7,
-    0
+    0,
+    4
    ],
-   "lbl": "1"
+   "lbl": "5"
   },
   {
    "id": "item-devon-corp-3f-pok-nav",
@@ -680,10 +680,10 @@
    "area": "Gym",
    "map": true,
    "mo": [
-    5,
-    0
+    0,
+    1
    ],
-   "lbl": "A"
+   "lbl": "B"
   },
   {
    "class": "Youngster",
@@ -754,10 +754,10 @@
    "area": "Gym",
    "map": true,
    "mo": [
-    5,
-    1
+    0,
+    2
    ],
-   "lbl": "B"
+   "lbl": "C"
   },
   {
    "class": "Hiker",
@@ -829,10 +829,10 @@
    "area": "Gym",
    "map": true,
    "mo": [
-    5,
-    2
+    0,
+    3
    ],
-   "lbl": "C"
+   "lbl": "D"
   },
   {
    "class": "Leader",
@@ -944,10 +944,10 @@
    "area": "Gym",
    "map": true,
    "mo": [
-    5,
-    3
+    0,
+    4
    ],
-   "lbl": "D"
+   "lbl": "E"
   }
  ],
  "mapCount": 8,
