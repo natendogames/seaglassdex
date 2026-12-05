@@ -247,7 +247,10 @@ def solve_all(world, name, items, order_start=None, people=()):
     starts = ([order_start] if order_start else []) + [w for w in warps if w != order_start]
     goals = []  # (label, stand tiles, kind)
     for w in warps:
-        if w not in f.pads: goals.append(('the way out at', {w}, 'exit', w))  # (a pad is a way across, not a way out)
+        if w in f.pads: continue  # (a pad is a way across, not a way out)
+        # a doorway you can't stand on (the Trick House's end door): you stop beside it and step in
+        stand = {w} if f.open(*w) else {(w[0] + dx, w[1] + dy) for dx, dy in DIRS.values() if f.inside(w[0] + dx, w[1] + dy) and f.open(w[0] + dx, w[1] + dy)}
+        goals.append(('the way out at', stand, 'exit', w))
     for it in items:
         st = {(it['x'] + dx, it['y'] + dy) for dx, dy in DIRS.values()}
         goals.append((it['name'], {t for t in st if f.inside(*t) and f.open(*t)}, 'item', (it['x'], it['y'])))
@@ -272,7 +275,8 @@ def solve_all(world, name, items, order_start=None, people=()):
                     pts += [list(t) for t in tl]; stops.append(len(pts) - 1); dirs.append(d)
                     if len(tl) > 1: marks.append(len(pts) - 1)
                 out.append({'kind': kind, 'from': list(s), 'to': list(pos), 'goal': gk, 'name': label if gk != 'exit' else None,
-                            'path': pts, 'stops': stops, 'dirs': dirs, 'marks': marks + ([len(pts) - 1] if (len(pts) - 1) not in marks else []), 'steps': runs(seq)})
+                            'path': pts, 'stops': stops, 'dirs': dirs, 'marks': marks + ([len(pts) - 1] if (len(pts) - 1) not in marks else []),
+                            'steps': runs(seq) + ([f"Face {WORD[next(d for d, (dx, dy) in DIRS.items() if (pts[-1][0] + dx, pts[-1][1] + dy) == pos)]} and press A at the door"] if gk == 'exit' and tuple(pts[-1]) != pos else [])})
     if 'thin' in kinds and world.game == 'emerald' and name.startswith('SootopolisCity_Gym'):  # (FireRed's Icefall thin ice never breaks)
         out += thin_ice(world, name, f, starts)
     if 'cracked' in kinds:
