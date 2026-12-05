@@ -264,15 +264,14 @@ def solve_all(world, name, items, order_start=None, people=()):
                 if not hit: continue
                 end = min(hit, key=lambda t: len(route(prev, t)))
                 seq = route(prev, end)
-                if gk == 'exit' and end != pos:  # the last step goes into the doorway
-                    seq = seq + [(end, next(d for d, (dx, dy) in DIRS.items() if (end[0] + dx, end[1] + dy) == pos), [pos])]
                 if len(seq) < 3 or not uses_forced(f, [t for _, _, tl in seq for t in tl]): continue
                 pts, stops, dirs, marks = [list(s)], [0], [], []
                 for _, d, tl in seq:  # every tile crossed, with the legs' stops marked
                     pts += [list(t) for t in tl]; stops.append(len(pts) - 1); dirs.append(d)
                     if len(tl) > 1: marks.append(len(pts) - 1)
                 out.append({'kind': kind, 'from': list(s), 'to': list(pos), 'goal': gk, 'name': label if gk != 'exit' else None,
-                            'path': pts, 'stops': stops, 'dirs': dirs, 'marks': marks + ([len(pts) - 1] if (len(pts) - 1) not in marks else []), 'steps': runs(seq)})
+                            'path': pts, 'stops': stops, 'dirs': dirs, 'marks': marks + ([len(pts) - 1] if (len(pts) - 1) not in marks else []),
+                            'steps': runs(seq) + ([f"Face {WORD[next(d for d, (dx, dy) in DIRS.items() if (pts[-1][0] + dx, pts[-1][1] + dy) == pos)]} and press A at the door"] if gk == 'exit' and tuple(pts[-1]) != pos else [])})
     if 'thin' in kinds and world.game == 'emerald' and name.startswith('SootopolisCity_Gym'):  # (FireRed's Icefall thin ice never breaks)
         out += thin_ice(world, name, f, starts)
     if 'cracked' in kinds:
