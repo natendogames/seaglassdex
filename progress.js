@@ -12,12 +12,12 @@ const PROG_BADGES = [
   { id: 'norman', loc: 'petalburg-city', name: 'Balance Badge' }, { id: 'winona', loc: 'fortree-city', name: 'Feather Badge' },
   { id: 'tate-and-liza', loc: 'mossdeep-city', name: 'Mind Badge' }, { id: 'juan', loc: 'sootopolis-city', name: 'Rain Badge' }];
 const PROG_ABILITIES = {
-  cut: { name: 'Cut', gift: ['rustboro-city', 'item-cutter-s-house-hm01', 'HM01 Cut (Cutter\'s House, Rustboro City)'], badge: 'roxanne', re: /^Cut\b/ },
+  cut: { name: 'Cut', gift: ['rustboro-city', 'item-cutter-s-house-hm01', 'HM01 Cut (Cutter\'s House, Rustboro City)'], badge: 'roxanne', re: /^Cut\b/i },
   'rock-smash': { name: 'Rock Smash', gift: ['mauville-city', 'item-house-1-hm06', 'HM06 Rock Smash (Mauville City)'], badge: 'wattson', re: /^Rock Smash\b/ },
-  strength: { name: 'Strength', gift: ['rusturf-tunnel', 'item-outside-hm04', 'HM04 Strength (Rusturf Tunnel)'], badge: 'flannery', re: /^Strength\b/ },
-  surf: { name: 'Surf', gift: ['petalburg-city', 'item-wally-s-house-hm03', 'HM03 Surf (Wally\'s father, Petalburg City)'], badge: 'norman', re: /^Surf\b/ },
-  dive: { name: 'Dive', gift: ['mossdeep-city', 'item-steven-s-house-hm08', 'HM08 Dive (Steven, Mossdeep City)'], badge: 'tate-and-liza', re: /^Dive\b/ },
-  waterfall: { name: 'Waterfall', gift: ['pacifidlog-town', 'item-outside-hm07', 'HM07 Waterfall (Scuba Safari, Pacifidlog Town)'], allBadges: true, re: /^Waterfall\b/ },
+  strength: { name: 'Strength', gift: ['rusturf-tunnel', 'item-outside-hm04', 'HM04 Strength (Rusturf Tunnel)'], badge: 'flannery', re: /^Strength\b/i },
+  surf: { name: 'Surf', gift: ['petalburg-city', 'item-wally-s-house-hm03', 'HM03 Surf (Wally\'s father, Petalburg City)'], badge: 'norman', re: /^Surf\b/i },
+  dive: { name: 'Dive', gift: ['mossdeep-city', 'item-steven-s-house-hm08', 'HM08 Dive (Steven, Mossdeep City)'], badge: 'tate-and-liza', re: /^Dive\b/i },
+  waterfall: { name: 'Waterfall', gift: ['pacifidlog-town', 'item-outside-hm07', 'HM07 Waterfall (Scuba Safari, Pacifidlog Town)'], allBadges: true, re: /^Waterfall\b/i },
   'mach-bike': { name: 'Mach Bike', gift: ['mauville-city', 'item-bike-shop-mach-bike', 'Mach Bike (Rydel, Mauville City)'], alt: ['mauville-city', 'item-bike-shop-acro-bike'], re: /Mach Bike/ },
   'acro-bike': { name: 'Acro Bike', gift: ['mauville-city', 'item-bike-shop-acro-bike', 'Acro Bike (Rydel, Mauville City)'], alt: ['mauville-city', 'item-bike-shop-mach-bike'], re: /Acro Bike/ },
   'devon-scope': { name: 'Devon Scope', gift: ['route-120', 'item-outside-devon-scope', 'Devon Scope (Steven, Route 120)'], re: /Devon Scope/ },

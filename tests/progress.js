@@ -42,6 +42,15 @@ const fails = [], fail = m => fails.push(m);
   s.checks[K('lilycove-city', 'trainer', state.locations['lilycove-city'].trainers[0].id)] = true; apply();
   if (!g('storyDone')('rustboro-city')) fail('ticking at Lilycove did not count as past Rustboro');
   s.checks = {};
+  // every badge but no HM03 opens no Surf thing (the HM and its badge are a pair), and the map's Surf zones follow
+  s.checks = {}; for (const b of g('PROG_BADGES')) s.checks[K(b.loc, 'trainer', b.id)] = true; apply();
+  if (!laterOf('items').some(x => /^Surf/i.test(x.need)) || !laterOf('trainers').some(x => /^surf/i.test(x.need || x.reach || ''))) fail('all badges without the HM opened Surf things');
+  const surfMap = (() => { for (const f of fs.readdirSync(path.join(__dirname, '..', 'data', 'itemmaps'))) for (const m of JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'itemmaps', f), 'utf8')).maps) if ((m.zones?.n || []).some(n => /^Surf/.test(n[1]))) return m; })();
+  const rects = () => (g('spotZones')(surfMap, false).under.match(/spotzone/g) || []).length;
+  const shut = rects(); s.checks[K('petalburg-city', 'gift', 'item-wally-s-house-hm03')] = true; apply();
+  if (rects() >= shut) fail('Surf zones stayed hatched with the HM and the badge');
+  delete s.checks[K('petalburg-city', 'gift', 'item-wally-s-house-hm03')]; apply(); if (rects() !== shut) fail('Surf zones did not hatch again after unticking');
+  s.checks = {}; apply();
   // every story point that opens something and has no battle or gift has a checkbox on its place page
   for (const id of ['granite-cave', 'sky-pillar', 'mirage-tower', 'slateport-city']) {
     if (!g('storyEventCard')(state.locations[id]).includes(`data-key="story:${id}"`)) fail(`${id} has no story checkbox`);
