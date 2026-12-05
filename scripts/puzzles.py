@@ -475,6 +475,7 @@ def pad_puzzles(world, name, f, starts, goals):
                 else: run.append(path[k])
             if len(run) > 1: steps.append('Walk ' + ', '.join(w.lower() for w in walk_runs(run)))
             out.append({'kind': 'warp', 'from': list(s), 'to': list(pos), 'goal': gk, 'name': label if gk != 'exit' else None,
-                        'path': path, 'jumps': jumps, 'steps': steps,
+                        'path': path, 'jumps': jumps,
+                        'steps': (['Keep off the coloured switch tiles: each press moves the statues, and this route is drawn for the statues where they start'] if f.switches else []) + steps,
                         **({'switches': sorted(list(t) for t in f.switches)} if f.switches else {})})
     return out[:12]
