@@ -141,7 +141,13 @@
      ]
     }
    ],
-   "id": "kevin"
+   "id": "kevin",
+   "map": true,
+   "mo": [
+    0,
+    6
+   ],
+   "lbl": "G"
   },
   {
    "class": "Triathlete",
@@ -179,7 +185,13 @@
      ]
     }
    ],
-   "id": "talia"
+   "id": "talia",
+   "map": true,
+   "mo": [
+    0,
+    5
+   ],
+   "lbl": "F"
   },
   {
    "class": "Swimmer♂",
@@ -217,7 +229,13 @@
      ]
     }
    ],
-   "id": "richard"
+   "id": "richard",
+   "map": true,
+   "mo": [
+    0,
+    4
+   ],
+   "lbl": "E"
   },
   {
    "class": "Swimmer♀",
@@ -286,7 +304,13 @@
      ]
     }
    ],
-   "id": "kara"
+   "id": "kara",
+   "map": true,
+   "mo": [
+    0,
+    3
+   ],
+   "lbl": "D"
   },
   {
    "class": "Swimmer♀",
@@ -356,7 +380,13 @@
      ]
     }
    ],
-   "id": "susie"
+   "id": "susie",
+   "map": true,
+   "mo": [
+    0,
+    1
+   ],
+   "lbl": "B"
   },
   {
    "class": "Swimmer♂",
@@ -426,7 +456,13 @@
      ]
     }
    ],
-   "id": "herman"
+   "id": "herman",
+   "map": true,
+   "mo": [
+    0,
+    2
+   ],
+   "lbl": "C"
   },
   {
    "class": "Sis and Bro",
@@ -499,9 +535,16 @@
     }
    ],
    "double": true,
-   "id": "reli-and-ian"
+   "id": "reli-and-ian",
+   "map": true,
+   "mo": [
+    0,
+    0
+   ],
+   "lbl": "A"
   }
  ],
+ "mapCount": 1,
  "verified": true,
  "sources": [
   "https://mrwalkthroughs.com/pokemon-emerald-seaglass/"

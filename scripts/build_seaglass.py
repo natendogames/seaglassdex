@@ -511,7 +511,7 @@ STATIC_AFTER = {('route-119', 'KECLEON'): ('route-120', 'Invisible until you hav
                **{sp: ('sky-pillar', SAILOR) for sp in ('CELEBI', 'MEWTWO')},
                **{sp: ('sky-pillar', SAILOR + ' Only one of Articuno, Zapdos and Moltres comes each time.') for sp in ('ARTICUNO', 'ZAPDOS', 'MOLTRES')},
                **{sp: ('sky-pillar', SAILOR + ' Only one of Raikou, Entei and Suicune comes each time.') for sp in ('RAIKOU', 'ENTEI', 'SUICUNE')},
-               'JIRACHI': (None, 'Place a Wishing Star at the white rock (the girl in Rustboro gives you some). If it faints or you run, it comes back after you beat the Elite Four again.'),
+               'JIRACHI': (None, 'Place a Wishing Star at the white rock (given in Rustboro City, Verdanturf Town and Granite Cave B1F, so you have them before you get here). If it faints or you run, it comes back after you beat the Elite Four again.'),
                'LATIAS': (None, 'Latias or Latios: one of the two waits here, at random each time you come in (Eon Ticket from the old sailor in Mossdeep). After the Hall of Fame you can come back for the other.'),
                'LATIOS': (None, 'Latias or Latios: one of the two waits here, at random each time you come in (Eon Ticket from the old sailor in Mossdeep). After the Hall of Fame you can come back for the other.'),
                'LUGIA': (None, 'Mystic Ticket from the old sailor in Mossdeep (show him an Octillery). Comes back after you beat the Elite Four again if it faints or you run.'),
@@ -1412,7 +1412,7 @@ for f in glob.glob(os.path.join(OUT, 'locations', '*.json')): os.remove(f)
 BERRY_INIT = {}  # (the ROM dump has no berry-tree table, so a tree is marked without saying which berry)
 special_pos = {}
 # waits on a story point that comes after this place's own first trip in the story order
-SPECIAL_LATER = {}
+SPECIAL_LATER = {('sky-pillar', 'RAYQUAZA'): 'After it calms Groudon and Kyogre in Sootopolis: it goes back to the top of Sky Pillar'}  # (SkyPillar_Top scripts: shown once VAR_SKY_PILLAR_STATE >= 2)
 KECLEON_INC = set(re.findall(r'^(\w+)::', open(os.path.join(SRC, 'data/scripts/kecleon.inc'), encoding='utf-8').read(), re.M)) if os.path.exists(os.path.join(SRC, 'data/scripts/kecleon.inc')) else set()
 alnum = lambda t: re.sub(r'[^A-Z0-9]', '', t.upper())
 def add_special(name, ps, spot, row=None, need=None):
@@ -1448,7 +1448,10 @@ for name in sorted(maps):
         at = {p[:2] for p in ps}
         mine = [p for p in ps if p[3] == 'object_events' and any(looks(o) for o in objs if (o['x'], o['y']) == p[:2])]
         sprite = [(o['x'], o['y'], o.get('elevation') or 0, 'object_events', None) for o in objs if looks(o) and not o.get('graphics_id', '').endswith('_BALL')]
-        if mm.group(1) == 'KECLEON' and not mine: continue  # (only a Kecleon you can battle where it stands)
+        if mm.group(1) == 'KECLEON' and not mine:  # (only a Kecleon you can battle where it stands, or Steven's, on the Route 120 bridge)
+            bridge = [(o['x'], o['y'], o.get('elevation') or 0, 'object_events', o.get('flag')) for o in objs if o.get('graphics_id') == 'OBJ_EVENT_GFX_KECLEON' and 'BRIDGE' in (o.get('flag') or '')]
+            if 'StevenBattleKecleon' not in l or not bridge: continue
+            mine = bridge
         spots = mine or sprite[:1] or [p for p in ps if p[3] == 'object_events'] or ps
         if not mine and mm.group(1) in done: continue  # a second script for the same legendary (one marker each)
         done.add(mm.group(1))
@@ -1458,14 +1461,14 @@ for name in sorted(maps):
         lid = map_loc(name)
         for x, y, *rest in spots:
             add_special(name, [(x, y, *rest)], {'k': 'mon', 'name': f"{sp['name']} (Lv {lvl})", 'dex': sp['dex'],
-                        'note': ('Looks like an item ball: it attacks when you check it. ' if ball else 'One-off battle. ') + 'Save first.'},
+                        'note': ('Looks like an item ball: it attacks when you check it. ' if ball else
+                             ('Steven uses the Devon Scope on it in the bridge scene, then it attacks. One-off battle. ' if 'StevenBattleKecleon' in l else 'Invisible: use the Devon Scope on it, then it attacks. One-off battle. ') if mm.group(1) == 'KECLEON' else 'One-off battle. ') + 'Save first.'},
                         row, SPECIAL_LATER.get((lid, mm.group(1))))
     for o in objs:
         p = (o['x'], o['y'], o.get('elevation') or 0, 'object_events', o.get('flag'))
         if o.get('graphics_id') == 'OBJ_EVENT_GFX_BERRY_TREE':
             b = BERRY_INIT.get(o.get('trainer_sight_or_berry_tree_id'))
-            add_special(name, [p], {'k': 'berry', 'name': b or 'Empty soft soil', 'note': 'Berry tree: pick it, then plant a Berry to grow more.'
-                                    if b else 'Soft soil: plant a Berry here and come back to pick more.'})
+            add_special(name, [p], {'k': 'berry', 'name': b or 'Berry tree', 'note': 'Berry tree: pick its Berries, then plant a Berry here to grow more.'})  # (which berry grows where isn't in the ROM dump)
 print('special spots:', sum(1 for v in special_pos.values() for s in v if s['k'] == 'mon'), 'one-off battles,',
       sum(1 for v in special_pos.values() for s in v if s['k'] == 'berry'), 'berry trees')
 import mapdraw
