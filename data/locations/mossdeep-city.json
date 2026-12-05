@@ -189,9 +189,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    3
    ],
-   "lbl": "3"
+   "lbl": "4"
   }
  ],
  "gifts": [
@@ -203,9 +203,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    1
    ],
-   "lbl": "1"
+   "lbl": "2"
   },
   {
    "id": "item-outside-s-s-ticket",
@@ -215,9 +215,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    5
    ],
-   "lbl": "4"
+   "lbl": "6"
   },
   {
    "id": "item-outside-eon-ticket",
@@ -227,9 +227,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    5
    ],
-   "lbl": "4"
+   "lbl": "6"
   },
   {
    "id": "item-outside-old-sea-map",
@@ -239,9 +239,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    5
    ],
-   "lbl": "4"
+   "lbl": "6"
   },
   {
    "id": "item-outside-mystic-ticket",
@@ -251,9 +251,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    5
    ],
-   "lbl": "4"
+   "lbl": "6"
   },
   {
    "id": "item-outside-aurora-ticket",
@@ -267,9 +267,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    5
    ],
-   "lbl": "4"
+   "lbl": "6"
   },
   {
    "id": "item-game-corner-1f-lucky-egg",
@@ -279,9 +279,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    0
    ],
-   "lbl": "2"
+   "lbl": "1"
   },
   {
    "id": "item-gym-tm04",
@@ -291,9 +291,9 @@
    "map": true,
    "mo": [
     0,
-    4
+    2
    ],
-   "lbl": "5"
+   "lbl": "3"
   },
   {
    "id": "item-house-3-super-rod",
@@ -315,9 +315,9 @@
    "map": true,
    "mo": [
     0,
-    5
+    4
    ],
-   "lbl": "6"
+   "lbl": "5"
   },
   {
    "id": "item-steven-s-house-hm08",
@@ -1260,9 +1260,9 @@
    "map": true,
    "mo": [
     0,
-    14
+    13
    ],
-   "lbl": "O"
+   "lbl": "N"
   },
   {
    "class": "Magma Leader",
@@ -1463,9 +1463,9 @@
    "map": true,
    "mo": [
     0,
-    15
+    14
    ],
-   "lbl": "P"
+   "lbl": "O"
   }
  ],
  "mapCount": 7,

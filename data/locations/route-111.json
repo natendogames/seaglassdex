@@ -860,9 +860,9 @@
    "map": true,
    "mo": [
     0,
-    7
+    6
    ],
-   "lbl": "H"
+   "lbl": "G"
   },
   {
    "class": "Camper",
@@ -904,9 +904,9 @@
    "map": true,
    "mo": [
     0,
-    8
+    7
    ],
-   "lbl": "I"
+   "lbl": "H"
   },
   {
    "class": "Ruin Maniac",
@@ -952,9 +952,9 @@
    "map": true,
    "mo": [
     0,
-    16
+    15
    ],
-   "lbl": "Q"
+   "lbl": "P"
   },
   {
    "class": "Picnicker",
@@ -1030,9 +1030,9 @@
    "map": true,
    "mo": [
     0,
-    15
+    14
    ],
-   "lbl": "P"
+   "lbl": "O"
   },
   {
    "class": "Picnicker",
@@ -1109,9 +1109,9 @@
    "map": true,
    "mo": [
     0,
-    19
+    18
    ],
-   "lbl": "T"
+   "lbl": "S"
   },
   {
    "class": "Camper",
@@ -1220,9 +1220,9 @@
    "map": true,
    "mo": [
     0,
-    12
+    11
    ],
-   "lbl": "M"
+   "lbl": "L"
   },
   {
    "class": "Picnicker",
@@ -1300,9 +1300,9 @@
    "map": true,
    "mo": [
     0,
-    13
+    12
    ],
-   "lbl": "N"
+   "lbl": "M"
   },
   {
    "class": "Ruin Maniac",
@@ -1379,9 +1379,9 @@
    "map": true,
    "mo": [
     0,
-    17
+    16
    ],
-   "lbl": "R"
+   "lbl": "Q"
   },
   {
    "class": "Camper",
@@ -1458,9 +1458,9 @@
    "map": true,
    "mo": [
     0,
-    18
+    17
    ],
-   "lbl": "S"
+   "lbl": "R"
   },
   {
    "class": "Camper",
@@ -1505,9 +1505,9 @@
    "map": true,
    "mo": [
     0,
-    14
+    13
    ],
-   "lbl": "O"
+   "lbl": "N"
   },
   {
    "class": "Black Belt",
@@ -1551,9 +1551,9 @@
    "map": true,
    "mo": [
     0,
-    10
+    9
    ],
-   "lbl": "K"
+   "lbl": "J"
   },
   {
    "class": "Cool Trainer",
@@ -1662,9 +1662,9 @@
    "map": true,
    "mo": [
     0,
-    9
+    8
    ],
-   "lbl": "J"
+   "lbl": "I"
   },
   {
    "class": "Cool Trainer",
@@ -1770,9 +1770,9 @@
    "map": true,
    "mo": [
     0,
-    11
+    10
    ],
-   "lbl": "L"
+   "lbl": "K"
   }
  ],
  "mapCount": 2,
