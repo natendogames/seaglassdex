@@ -1406,13 +1406,75 @@ print('forced gifts:', sum(1 for l in locs.values() for g in l.get('gifts', []) 
 os.makedirs(os.path.join(OUT, 'locations'), exist_ok=True)
 for f in glob.glob(os.path.join(OUT, 'locations', '*.json')): os.remove(f)
 # Drawn maps with every item's spot (data/itemmaps) for the app's "Show on map" button; marks those items map: true
+# Special spots for the maps: one-off wild battles (a script's setwildbattle: legendaries, Sudowoodo, Electrode and
+# Voltorb pretending to be item balls, and the invisible Kecleon, whose script is shared) and berry trees (with the
+# berry a new game plants there, data/scripts/new_game.inc), each timed like everything else on the page.
+BERRY_INIT = {}  # (the ROM dump has no berry-tree table, so a tree is marked without saying which berry)
+special_pos = {}
+# waits on a story point that comes after this place's own first trip in the story order
+SPECIAL_LATER = {}
+KECLEON_INC = set(re.findall(r'^(\w+)::', open(os.path.join(SRC, 'data/scripts/kecleon.inc'), encoding='utf-8').read(), re.M)) if os.path.exists(os.path.join(SRC, 'data/scripts/kecleon.inc')) else set()
+alnum = lambda t: re.sub(r'[^A-Z0-9]', '', t.upper())
+def add_special(name, ps, spot, row=None, need=None):
+    lid = map_loc(name)
+    if lid not in locs or not ps: return
+    loc = locs[lid]
+    for x, y in sorted({p[:2] for p in ps}):
+        sp = {'x': x, 'y': y, **spot}
+        if need: sp.update({'later': True, 'need': need})
+        elif row and row.get('after') and order_pos[row['after']] > first_visit_until(lid):
+            # waits on a story point the map walk can't see (the Devon Scope for Kecleon)
+            sp.update({'later': True, 'need': row['notes'].split('. ')[0].rstrip('.')})
+        else:
+            tmp = {}
+            if mark_later(loc, tmp, time_thing(loc, name, [p for p in ps if p[:2] == (x, y)] or ps)): sp.update({'later': True, 'need': tmp['need']})
+        same = next((o for o in special_pos.get(name, []) if (o['x'], o['y']) == (x, y) and o['k'] == sp['k']), None)
+        if same: same['name'] = same['name'].replace(' (Lv', f" or {sp['name'].split(' (')[0]} (Lv", 1); continue  # Latios or Latias
+        special_pos.setdefault(name, []).append(sp)
+for name in sorted(maps):
+    if map_skipped(name) or map_loc(name) not in locs: continue
+    loc, objs = locs[map_loc(name)], [o for o in world.maps[name].get('object_events') or [] if isinstance(o.get('x'), int)]
+    done, fought = set(), set()
+    for l, body in scripts_at.bodies(name).items():
+        mm = re.search(r'(?:setwildbattle|seteventmon) SPECIES_(\w+), (\d+)', body)
+        if not mm:  # Seaglass's event legendaries: setvar VAR_0x8004 <species id>, VAR_0x8005 <level>, special CreateEnemyEventMon
+            em = re.search(r'setvar VAR_0x8004, (\d+)\s+setvar VAR_0x8005, (\d+)\s+(?:setvar VAR_0x8006, \d+\s+)?special CreateEnemyEventMon', body)
+            if em and int(em.group(1)) in SP_BY_ID: mm = re.match(r'(\w+) (\d+)', f'{SP_BY_ID[int(em.group(1))]} {em.group(2)}')
+        if not mm: continue
+        ps = scripts_at.positions(name, label=l)
+        if not ps: continue
+        # the marker goes on the Pokémon (or the fake item ball), not on a person in the scene or the tile that starts it
+        looks = lambda o: o.get('graphics_id', '').endswith('_BALL') or alnum(o.get('graphics_id', '').replace('OBJ_EVENT_GFX_', '')).startswith(alnum(mm.group(1)))
+        at = {p[:2] for p in ps}
+        mine = [p for p in ps if p[3] == 'object_events' and any(looks(o) for o in objs if (o['x'], o['y']) == p[:2])]
+        sprite = [(o['x'], o['y'], o.get('elevation') or 0, 'object_events', None) for o in objs if looks(o) and not o.get('graphics_id', '').endswith('_BALL')]
+        if mm.group(1) == 'KECLEON' and not mine: continue  # (only a Kecleon you can battle where it stands)
+        spots = mine or sprite[:1] or [p for p in ps if p[3] == 'object_events'] or ps
+        if not mine and mm.group(1) in done: continue  # a second script for the same legendary (one marker each)
+        done.add(mm.group(1))
+        sp, lvl = mon('SPECIES_' + mm.group(1)), mm.group(2)
+        row = next((e for e in loc['encounters'] if e['method'] == 'static' and e['dex'] == sp['dex']), None)
+        ball = any(o.get('graphics_id', '').endswith('_BALL') for o in objs if (o['x'], o['y']) in {p[:2] for p in spots})
+        lid = map_loc(name)
+        for x, y, *rest in spots:
+            add_special(name, [(x, y, *rest)], {'k': 'mon', 'name': f"{sp['name']} (Lv {lvl})", 'dex': sp['dex'],
+                        'note': ('Looks like an item ball: it attacks when you check it. ' if ball else 'One-off battle. ') + 'Save first.'},
+                        row, SPECIAL_LATER.get((lid, mm.group(1))))
+    for o in objs:
+        p = (o['x'], o['y'], o.get('elevation') or 0, 'object_events', o.get('flag'))
+        if o.get('graphics_id') == 'OBJ_EVENT_GFX_BERRY_TREE':
+            b = BERRY_INIT.get(o.get('trainer_sight_or_berry_tree_id'))
+            add_special(name, [p], {'k': 'berry', 'name': b or 'Empty soft soil', 'note': 'Berry tree: pick it, then plant a Berry to grow more.'
+                                    if b else 'Soft soil: plant a Berry here and come back to pick more.'})
+print('special spots:', sum(1 for v in special_pos.values() for s in v if s['k'] == 'mon'), 'one-off battles,',
+      sum(1 for v in special_pos.values() for s in v if s['k'] == 'berry'), 'berry trees')
 import mapdraw
 _tpos = {k: (v[0], [p[:2] for l in v[1] for p in scripts_at.positions(v[0], label=l) if p[3] == 'object_events']) for k, v in trainer_src.items()}
 # the person who gives it, or else the tile or sign that starts the scene
 _gp = lambda ps: [p[:2] for p in ps if p[3] == 'object_events'] or [p[:2] for p in ps]
 _gpos = {k: (v[0], _gp(scripts_at.positions(v[0], label=v[1]))) for k, v in gift_pos.items()}
 _place_maps = {n: (map_loc(n), area_name(n)) for n in maps if not map_skipped(n)}
-print('item maps', mapdraw.write(world, item_pos, locs, OUT, _place_maps, _tpos, _gpos))
+print('item maps', mapdraw.write(world, item_pos, locs, OUT, _place_maps, _tpos, _gpos, special_pos))
 # hatch what you can't reach on the first visit (with what it needs), and the route line through each map
 def _zone_need(lid, st, why):
     if lid not in locs or st <= first_visit_until(lid): return None
