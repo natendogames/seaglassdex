@@ -457,9 +457,9 @@
    "map": true,
    "mo": [
     0,
-    10
+    9
    ],
-   "lbl": "K"
+   "lbl": "J"
   },
   {
    "class": "Guitarist",
@@ -533,9 +533,9 @@
    "map": true,
    "mo": [
     0,
-    9
+    8
    ],
-   "lbl": "J"
+   "lbl": "I"
   },
   {
    "class": "Bird Keeper",
@@ -608,9 +608,9 @@
    "map": true,
    "mo": [
     0,
-    8
+    7
    ],
-   "lbl": "I"
+   "lbl": "H"
   },
   {
    "class": "Cool Trainer",
@@ -779,9 +779,9 @@
    "map": true,
    "mo": [
     0,
-    7
+    6
    ],
-   "lbl": "H"
+   "lbl": "G"
   },
   {
    "class": "Psychic",
@@ -853,9 +853,9 @@
    "map": true,
    "mo": [
     0,
-    6
+    5
    ],
-   "lbl": "G"
+   "lbl": "F"
   },
   {
    "class": "Expert",
@@ -930,9 +930,9 @@
    "map": true,
    "mo": [
     0,
-    5
+    4
    ],
-   "lbl": "F"
+   "lbl": "E"
   },
   {
    "class": "Twins",
@@ -1218,9 +1218,9 @@
    "map": true,
    "mo": [
     0,
-    15
+    14
    ],
-   "lbl": "P"
+   "lbl": "O"
   },
   {
    "class": "Ninja Boy",
@@ -1263,9 +1263,9 @@
    "map": true,
    "mo": [
     0,
-    14
+    13
    ],
-   "lbl": "O"
+   "lbl": "N"
   },
   {
    "class": "Psychic",
@@ -1307,9 +1307,9 @@
    "map": true,
    "mo": [
     0,
-    13
+    12
    ],
-   "lbl": "N"
+   "lbl": "M"
   },
   {
    "class": "Collector",
@@ -1383,9 +1383,9 @@
    "map": true,
    "mo": [
     0,
-    11
+    10
    ],
-   "lbl": "L"
+   "lbl": "K"
   },
   {
    "class": "Hex Maniac",
@@ -1459,9 +1459,9 @@
    "map": true,
    "mo": [
     0,
-    12
+    11
    ],
-   "lbl": "M"
+   "lbl": "L"
   }
  ],
  "mapCount": 2,

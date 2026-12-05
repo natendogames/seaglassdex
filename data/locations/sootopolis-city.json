@@ -303,9 +303,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    10
    ],
-   "lbl": "A"
+   "lbl": "K"
   },
   {
    "class": "Beauty",
@@ -349,9 +349,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    0
    ],
-   "lbl": "B"
+   "lbl": "A"
   },
   {
    "class": "Lass",
@@ -394,9 +394,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    1
    ],
-   "lbl": "C"
+   "lbl": "B"
   },
   {
    "class": "Pokéfan",
@@ -472,9 +472,9 @@
    "map": true,
    "mo": [
     0,
-    4
+    3
    ],
-   "lbl": "E"
+   "lbl": "D"
   },
   {
    "class": "Lady",
@@ -552,9 +552,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    2
    ],
-   "lbl": "D"
+   "lbl": "C"
   },
   {
    "class": "Pokéfan",
@@ -660,9 +660,9 @@
    "map": true,
    "mo": [
     0,
-    5
+    4
    ],
-   "lbl": "F"
+   "lbl": "E"
   },
   {
    "class": "Beauty",
@@ -705,9 +705,9 @@
    "map": true,
    "mo": [
     0,
-    7
+    6
    ],
-   "lbl": "H"
+   "lbl": "G"
   },
   {
    "class": "Beauty",
@@ -809,9 +809,9 @@
    "map": true,
    "mo": [
     0,
-    6
+    5
    ],
-   "lbl": "G"
+   "lbl": "F"
   },
   {
    "class": "Lass",
@@ -884,9 +884,9 @@
    "map": true,
    "mo": [
     0,
-    8
+    7
    ],
-   "lbl": "I"
+   "lbl": "H"
   },
   {
    "class": "Lady",
@@ -934,9 +934,9 @@
    "map": true,
    "mo": [
     0,
-    10
+    9
    ],
-   "lbl": "K"
+   "lbl": "J"
   },
   {
    "class": "Beauty",
@@ -1011,9 +1011,9 @@
    "map": true,
    "mo": [
     0,
-    9
+    8
    ],
-   "lbl": "J"
+   "lbl": "I"
   }
  ],
  "mapCount": 5,

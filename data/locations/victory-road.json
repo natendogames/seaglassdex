@@ -316,9 +316,9 @@
    "map": true,
    "mo": [
     0,
-    7
+    0
    ],
-   "lbl": "8"
+   "lbl": "1"
   },
   {
    "id": "1f-pp-up",
@@ -328,9 +328,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    5
    ],
-   "lbl": "2"
+   "lbl": "6"
   },
   {
    "id": "hidden-1f-ultra-ball",
@@ -340,9 +340,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    6
    ],
-   "lbl": "3"
+   "lbl": "7"
   },
   {
    "id": "b1f-tm29",
@@ -352,9 +352,9 @@
    "map": true,
    "mo": [
     0,
-    6
+    7
    ],
-   "lbl": "7"
+   "lbl": "8"
   },
   {
    "id": "b1f-full-restore",
@@ -364,9 +364,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    1
    ],
-   "lbl": "1"
+   "lbl": "2"
   },
   {
    "id": "b2f-full-heal",
@@ -376,9 +376,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    2
    ],
-   "lbl": "4"
+   "lbl": "3"
   },
   {
    "id": "hidden-b2f-elixir",
@@ -388,9 +388,9 @@
    "map": true,
    "mo": [
     0,
-    4
+    3
    ],
-   "lbl": "5"
+   "lbl": "4"
   },
   {
    "id": "hidden-b2f-max-repel",
@@ -400,9 +400,9 @@
    "map": true,
    "mo": [
     0,
-    5
+    4
    ],
-   "lbl": "6"
+   "lbl": "5"
   }
  ],
  "gifts": [],
@@ -773,9 +773,9 @@
    "map": true,
    "mo": [
     0,
-    15
+    4
    ],
-   "lbl": "P"
+   "lbl": "E"
   },
   {
    "class": "Cool Trainer",
@@ -854,9 +854,9 @@
    "map": true,
    "mo": [
     0,
-    13
+    2
    ],
-   "lbl": "N"
+   "lbl": "C"
   },
   {
    "class": "Cool Trainer",
@@ -932,9 +932,9 @@
    "map": true,
    "mo": [
     0,
-    14
+    3
    ],
-   "lbl": "O"
+   "lbl": "D"
   },
   {
    "class": "Cool Trainer",
@@ -980,9 +980,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    5
    ],
-   "lbl": "C"
+   "lbl": "F"
   },
   {
    "class": "Cool Trainer",
@@ -1089,9 +1089,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    6
    ],
-   "lbl": "D"
+   "lbl": "G"
   },
   {
    "class": "Cool Trainer",
@@ -1200,9 +1200,9 @@
    "map": true,
    "mo": [
     0,
-    6
+    9
    ],
-   "lbl": "G"
+   "lbl": "J"
   },
   {
    "class": "Cool Trainer",
@@ -1275,9 +1275,9 @@
    "map": true,
    "mo": [
     0,
-    5
+    8
    ],
-   "lbl": "F"
+   "lbl": "I"
   },
   {
    "class": "Cool Trainer",
@@ -1353,9 +1353,9 @@
    "map": true,
    "mo": [
     0,
-    4
+    7
    ],
-   "lbl": "E"
+   "lbl": "H"
   },
   {
    "class": "Cool Trainer",
@@ -1494,9 +1494,9 @@
    "map": true,
    "mo": [
     0,
-    10
+    13
    ],
-   "lbl": "K"
+   "lbl": "N"
   },
   {
    "class": "Cool Trainer",
@@ -1563,9 +1563,9 @@
    "map": true,
    "mo": [
     0,
-    8
+    11
    ],
-   "lbl": "I"
+   "lbl": "L"
   },
   {
    "class": "Cool Trainer",
@@ -1644,9 +1644,9 @@
    "map": true,
    "mo": [
     0,
-    9
+    12
    ],
-   "lbl": "J"
+   "lbl": "M"
   },
   {
    "class": "Cool Trainer",
@@ -1701,9 +1701,9 @@
    "map": true,
    "mo": [
     0,
-    7
+    10
    ],
-   "lbl": "H"
+   "lbl": "K"
   },
   {
    "class": "Cool Trainer",
@@ -1812,9 +1812,9 @@
    "map": true,
    "mo": [
     0,
-    11
+    14
    ],
-   "lbl": "L"
+   "lbl": "O"
   },
   {
    "class": "Cool Trainer",
@@ -1922,9 +1922,9 @@
    "map": true,
    "mo": [
     0,
-    12
+    15
    ],
-   "lbl": "M"
+   "lbl": "P"
   }
  ],
  "mapCount": 3,

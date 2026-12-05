@@ -305,9 +305,9 @@
    "map": true,
    "mo": [
     0,
-    16
+    15
    ],
-   "lbl": "Q"
+   "lbl": "P"
   },
   {
    "class": "Fisherman",
@@ -386,9 +386,9 @@
    "map": true,
    "mo": [
     0,
-    15
+    14
    ],
-   "lbl": "P"
+   "lbl": "O"
   },
   {
    "class": "Young Couple",
