@@ -61,9 +61,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    2
    ],
-   "lbl": "1"
+   "lbl": "3"
   },
   {
    "id": "item-outside-iapapa-berry",
@@ -73,9 +73,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    2
    ],
-   "lbl": "1"
+   "lbl": "3"
   },
   {
    "id": "item-outside-master-ball",
@@ -85,9 +85,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    4
    ],
-   "lbl": "2"
+   "lbl": "5"
   },
   {
    "id": "item-gym-1f-tm13",
@@ -96,10 +96,10 @@
    "where": "Gym 1F",
    "map": true,
    "mo": [
-    1,
-    0
+    0,
+    1
    ],
-   "lbl": "1"
+   "lbl": "2"
   },
   {
    "id": "item-house-1-tm31",
@@ -108,10 +108,10 @@
    "where": "House 1",
    "map": true,
    "mo": [
-    3,
-    0
+    0,
+    3
    ],
-   "lbl": "1"
+   "lbl": "4"
   },
   {
    "id": "item-lotad-and-seedot-house-elixir",
@@ -120,7 +120,7 @@
    "where": "Lotad And Seedot House",
    "map": true,
    "mo": [
-    4,
+    0,
     0
    ],
    "lbl": "1"
@@ -302,7 +302,7 @@
    "area": "Gym 1F",
    "map": true,
    "mo": [
-    1,
+    0,
     0
    ],
    "lbl": "A"
@@ -348,10 +348,10 @@
    "area": "Gym B1F",
    "map": true,
    "mo": [
-    2,
-    0
+    0,
+    1
    ],
-   "lbl": "A"
+   "lbl": "B"
   },
   {
    "class": "Lass",
@@ -393,10 +393,10 @@
    "area": "Gym B1F",
    "map": true,
    "mo": [
-    2,
-    1
+    0,
+    2
    ],
-   "lbl": "B"
+   "lbl": "C"
   },
   {
    "class": "Pokéfan",
@@ -471,10 +471,10 @@
    "area": "Gym B1F",
    "map": true,
    "mo": [
-    2,
-    3
+    0,
+    4
    ],
-   "lbl": "D"
+   "lbl": "E"
   },
   {
    "class": "Lady",
@@ -551,10 +551,10 @@
    "area": "Gym B1F",
    "map": true,
    "mo": [
-    2,
-    2
+    0,
+    3
    ],
-   "lbl": "C"
+   "lbl": "D"
   },
   {
    "class": "Pokéfan",
@@ -659,10 +659,10 @@
    "area": "Gym B1F",
    "map": true,
    "mo": [
-    2,
-    4
+    0,
+    5
    ],
-   "lbl": "E"
+   "lbl": "F"
   },
   {
    "class": "Beauty",
@@ -704,10 +704,10 @@
    "area": "Gym B1F",
    "map": true,
    "mo": [
-    2,
-    6
+    0,
+    7
    ],
-   "lbl": "G"
+   "lbl": "H"
   },
   {
    "class": "Beauty",
@@ -808,10 +808,10 @@
    "area": "Gym B1F",
    "map": true,
    "mo": [
-    2,
-    5
+    0,
+    6
    ],
-   "lbl": "F"
+   "lbl": "G"
   },
   {
    "class": "Lass",
@@ -883,10 +883,10 @@
    "area": "Gym B1F",
    "map": true,
    "mo": [
-    2,
-    7
+    0,
+    8
    ],
-   "lbl": "H"
+   "lbl": "I"
   },
   {
    "class": "Lady",
@@ -933,10 +933,10 @@
    "area": "Gym B1F",
    "map": true,
    "mo": [
-    2,
-    9
+    0,
+    10
    ],
-   "lbl": "J"
+   "lbl": "K"
   },
   {
    "class": "Beauty",
@@ -1010,10 +1010,10 @@
    "area": "Gym B1F",
    "map": true,
    "mo": [
-    2,
-    8
+    0,
+    9
    ],
-   "lbl": "I"
+   "lbl": "J"
   }
  ],
  "mapCount": 5,

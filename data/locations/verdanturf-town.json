@@ -23,10 +23,10 @@
    "where": "Contest Lobby",
    "map": true,
    "mo": [
-    1,
-    0
+    0,
+    1
    ],
-   "lbl": "1"
+   "lbl": "2"
   },
   {
    "id": "item-contest-lobby-pok-block-case",
@@ -35,10 +35,10 @@
    "where": "Contest Lobby",
    "map": true,
    "mo": [
-    1,
-    1
+    0,
+    2
    ],
-   "lbl": "2"
+   "lbl": "3"
   },
   {
    "id": "item-contest-lobby-luxury-ball",
@@ -47,10 +47,10 @@
    "where": "Contest Lobby",
    "map": true,
    "mo": [
-    1,
-    1
+    0,
+    2
    ],
-   "lbl": "2"
+   "lbl": "3"
   }
  ],
  "trainers": [],

@@ -438,10 +438,10 @@
    "where": "2F",
    "map": true,
    "mo": [
-    1,
-    0
+    0,
+    1
    ],
-   "lbl": "1"
+   "lbl": "2"
   },
   {
    "id": "3f-super-repel",
@@ -450,10 +450,10 @@
    "where": "3F",
    "map": true,
    "mo": [
-    2,
-    0
+    0,
+    2
    ],
-   "lbl": "1"
+   "lbl": "3"
   },
   {
    "id": "4f-sea-incense",
@@ -462,10 +462,10 @@
    "where": "4F",
    "map": true,
    "mo": [
-    3,
-    0
+    0,
+    8
    ],
-   "lbl": "1"
+   "lbl": "9"
   },
   {
    "id": "5f-lax-incense",
@@ -474,10 +474,10 @@
    "where": "5F",
    "map": true,
    "mo": [
-    4,
-    0
+    0,
+    3
    ],
-   "lbl": "1"
+   "lbl": "4"
   },
   {
    "id": "6f-tm30",
@@ -486,10 +486,10 @@
    "where": "6F",
    "map": true,
    "mo": [
-    5,
-    0
+    0,
+    9
    ],
-   "lbl": "1"
+   "lbl": "10"
   },
   {
    "id": "exterior-max-potion",
@@ -498,10 +498,10 @@
    "where": "Exterior",
    "map": true,
    "mo": [
-    6,
-    1
+    0,
+    5
    ],
-   "lbl": "2"
+   "lbl": "6"
   },
   {
    "id": "exterior-tm48",
@@ -510,10 +510,10 @@
    "where": "Exterior",
    "map": true,
    "mo": [
-    6,
-    0
+    0,
+    4
    ],
-   "lbl": "1"
+   "lbl": "5"
   },
   {
    "id": "hidden-exterior-ultra-ball",
@@ -522,10 +522,10 @@
    "where": "Exterior",
    "map": true,
    "mo": [
-    6,
-    3
+    0,
+    7
    ],
-   "lbl": "4"
+   "lbl": "8"
   },
   {
    "id": "hidden-exterior-max-ether",
@@ -534,10 +534,10 @@
    "where": "Exterior",
    "map": true,
    "mo": [
-    6,
-    2
+    0,
+    6
    ],
-   "lbl": "3"
+   "lbl": "7"
   },
   {
    "id": "hidden-summit-zinc",
@@ -546,10 +546,10 @@
    "where": "Summit",
    "map": true,
    "mo": [
-    7,
-    1
+    0,
+    11
    ],
-   "lbl": "2"
+   "lbl": "12"
   },
   {
    "id": "hidden-summit-rare-candy",
@@ -558,10 +558,10 @@
    "where": "Summit",
    "map": true,
    "mo": [
-    7,
-    2
+    0,
+    12
    ],
-   "lbl": "3"
+   "lbl": "13"
   }
  ],
  "gifts": [
@@ -585,10 +585,10 @@
    "forced": "scene",
    "map": true,
    "mo": [
-    7,
-    0
+    0,
+    10
    ],
-   "lbl": "1"
+   "lbl": "11"
   }
  ],
  "trainers": [
@@ -633,7 +633,7 @@
    "area": "2F",
    "map": true,
    "mo": [
-    1,
+    0,
     0
    ],
    "lbl": "A"
@@ -679,10 +679,10 @@
    "area": "2F",
    "map": true,
    "mo": [
-    1,
-    3
+    0,
+    1
    ],
-   "lbl": "D"
+   "lbl": "B"
   },
   {
    "class": "Young Couple",
@@ -758,10 +758,10 @@
    "area": "2F",
    "map": true,
    "mo": [
-    1,
-    1
+    0,
+    2
    ],
-   "lbl": "B"
+   "lbl": "C"
   },
   {
    "class": "Poké Maniac",
@@ -805,7 +805,7 @@
    "area": "2F",
    "map": true,
    "mo": [
-    1,
+    0,
     4
    ],
    "lbl": "E"
@@ -911,10 +911,10 @@
    "area": "3F",
    "map": true,
    "mo": [
-    2,
-    2
+    0,
+    7
    ],
-   "lbl": "C"
+   "lbl": "H"
   },
   {
    "class": "Pokémon Breeder",
@@ -1105,10 +1105,10 @@
    "area": "3F",
    "map": true,
    "mo": [
-    2,
-    1
+    0,
+    6
    ],
-   "lbl": "B"
+   "lbl": "G"
   },
   {
    "class": "Psychic",
@@ -1208,10 +1208,10 @@
    "area": "3F",
    "map": true,
    "mo": [
-    2,
-    0
+    0,
+    5
    ],
-   "lbl": "A"
+   "lbl": "F"
   },
   {
    "class": "Hex Maniac",
@@ -1253,10 +1253,10 @@
    "area": "4F",
    "map": true,
    "mo": [
-    3,
-    0
+    0,
+    8
    ],
-   "lbl": "A"
+   "lbl": "I"
   },
   {
    "class": "Black Belt",
@@ -1299,10 +1299,10 @@
    "area": "5F",
    "map": true,
    "mo": [
-    4,
-    0
+    0,
+    9
    ],
-   "lbl": "A"
+   "lbl": "J"
   },
   {
    "class": "Psychic",
@@ -1344,10 +1344,10 @@
    "area": "6F",
    "map": true,
    "mo": [
-    5,
-    0
+    0,
+    10
    ],
-   "lbl": "A"
+   "lbl": "K"
   },
   {
    "class": "Hex Maniac",
@@ -1390,10 +1390,10 @@
    "area": "6F",
    "map": true,
    "mo": [
-    5,
-    1
+    0,
+    11
    ],
-   "lbl": "B"
+   "lbl": "L"
   },
   {
    "class": "Team Aqua",
@@ -1435,10 +1435,10 @@
    "area": "Summit",
    "map": true,
    "mo": [
-    7,
-    0
+    0,
+    12
    ],
-   "lbl": "A"
+   "lbl": "M"
   }
  ],
  "mapCount": 8,

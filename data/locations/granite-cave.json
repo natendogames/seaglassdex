@@ -256,10 +256,10 @@
    "where": "B1F",
    "map": true,
    "mo": [
-    1,
-    0
+    0,
+    2
    ],
-   "lbl": "1"
+   "lbl": "3"
   },
   {
    "id": "b2f-repel",
@@ -272,10 +272,10 @@
    "stage": 17,
    "map": true,
    "mo": [
-    2,
-    2
+    0,
+    7
    ],
-   "lbl": "3"
+   "lbl": "8"
   },
   {
    "id": "b2f-rare-candy",
@@ -288,10 +288,10 @@
    "stage": 17,
    "map": true,
    "mo": [
-    2,
-    3
+    0,
+    8
    ],
-   "lbl": "4"
+   "lbl": "9"
   },
   {
    "id": "b2f-wishing-star",
@@ -300,10 +300,10 @@
    "where": "B2F",
    "map": true,
    "mo": [
-    2,
-    0
+    0,
+    6
    ],
-   "lbl": "1"
+   "lbl": "7"
   },
   {
    "id": "hidden-b2f-everstone",
@@ -316,10 +316,10 @@
    "stage": 17,
    "map": true,
    "mo": [
-    2,
-    4
+    0,
+    9
    ],
-   "lbl": "5"
+   "lbl": "10"
   },
   {
    "id": "hidden-b2f-everstone-2",
@@ -328,10 +328,10 @@
    "where": "B2F",
    "map": true,
    "mo": [
-    2,
-    1
+    0,
+    5
    ],
-   "lbl": "2"
+   "lbl": "6"
   }
  ],
  "gifts": [
@@ -354,10 +354,10 @@
    "where": "B1F",
    "map": true,
    "mo": [
-    1,
-    1
+    0,
+    4
    ],
-   "lbl": "2"
+   "lbl": "5"
   },
   {
    "id": "item-steven-s-room-tm47",
@@ -367,10 +367,10 @@
    "forced": "story",
    "map": true,
    "mo": [
-    3,
-    0
+    0,
+    3
    ],
-   "lbl": "1"
+   "lbl": "4"
   }
  ],
  "trainers": [],

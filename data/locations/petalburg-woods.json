@@ -123,9 +123,9 @@
    "map": true,
    "mo": [
     0,
-    8
+    9
    ],
-   "lbl": "9"
+   "lbl": "10"
   },
   {
    "id": "outside-ether",
@@ -175,9 +175,9 @@
    "map": true,
    "mo": [
     0,
-    6
+    5
    ],
-   "lbl": "7"
+   "lbl": "6"
   },
   {
    "id": "hidden-outside-tiny-mushroom-2",
@@ -191,9 +191,9 @@
    "map": true,
    "mo": [
     0,
-    9
+    8
    ],
-   "lbl": "10"
+   "lbl": "9"
   },
   {
    "id": "hidden-outside-pok-ball",
@@ -234,9 +234,9 @@
    "map": true,
    "mo": [
     0,
-    5
+    6
    ],
-   "lbl": "6"
+   "lbl": "7"
   }
  ],
  "trainers": [

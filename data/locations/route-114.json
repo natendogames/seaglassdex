@@ -170,37 +170,13 @@
    "map": true,
    "mo": [
     0,
-    6
+    8
    ],
-   "lbl": "7"
+   "lbl": "9"
   },
   {
    "id": "outside-protein",
    "name": "Protein",
-   "hidden": false,
-   "where": "Outside",
-   "map": true,
-   "mo": [
-    0,
-    3
-   ],
-   "lbl": "4"
-  },
-  {
-   "id": "outside-energy-powder",
-   "name": "Energy Powder",
-   "hidden": false,
-   "where": "Outside",
-   "map": true,
-   "mo": [
-    0,
-    1
-   ],
-   "lbl": "2"
-  },
-  {
-   "id": "outside-wishing-star",
-   "name": "Wishing Star",
    "hidden": false,
    "where": "Outside",
    "map": true,
@@ -211,21 +187,9 @@
    "lbl": "5"
   },
   {
-   "id": "hidden-outside-carbos",
-   "name": "Carbos",
-   "hidden": true,
-   "where": "Outside",
-   "map": true,
-   "mo": [
-    0,
-    5
-   ],
-   "lbl": "6"
-  },
-  {
-   "id": "hidden-outside-revive",
-   "name": "Revive",
-   "hidden": true,
+   "id": "outside-energy-powder",
+   "name": "Energy Powder",
+   "hidden": false,
    "where": "Outside",
    "map": true,
    "mo": [
@@ -235,16 +199,52 @@
    "lbl": "3"
   },
   {
+   "id": "outside-wishing-star",
+   "name": "Wishing Star",
+   "hidden": false,
+   "where": "Outside",
+   "map": true,
+   "mo": [
+    0,
+    6
+   ],
+   "lbl": "7"
+  },
+  {
+   "id": "hidden-outside-carbos",
+   "name": "Carbos",
+   "hidden": true,
+   "where": "Outside",
+   "map": true,
+   "mo": [
+    0,
+    7
+   ],
+   "lbl": "8"
+  },
+  {
+   "id": "hidden-outside-revive",
+   "name": "Revive",
+   "hidden": true,
+   "where": "Outside",
+   "map": true,
+   "mo": [
+    0,
+    3
+   ],
+   "lbl": "4"
+  },
+  {
    "id": "lanette-s-house-linking-cord",
    "name": "Linking Cord",
    "hidden": false,
    "where": "Lanette's House",
    "map": true,
    "mo": [
-    2,
-    0
+    0,
+    5
    ],
-   "lbl": "1"
+   "lbl": "6"
   }
  ],
  "gifts": [
@@ -256,9 +256,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    1
    ],
-   "lbl": "1"
+   "lbl": "2"
   },
   {
    "id": "item-fossil-maniac-s-house-tm28",
@@ -267,7 +267,7 @@
    "where": "Fossil Maniac's House",
    "map": true,
    "mo": [
-    1,
+    0,
     0
    ],
    "lbl": "1"

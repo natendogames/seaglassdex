@@ -316,9 +316,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    7
    ],
-   "lbl": "1"
+   "lbl": "8"
   },
   {
    "id": "1f-pp-up",
@@ -328,9 +328,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    1
    ],
-   "lbl": "3"
+   "lbl": "2"
   },
   {
    "id": "hidden-1f-ultra-ball",
@@ -340,9 +340,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    2
    ],
-   "lbl": "2"
+   "lbl": "3"
   },
   {
    "id": "b1f-tm29",
@@ -351,10 +351,10 @@
    "where": "B1F",
    "map": true,
    "mo": [
-    1,
-    1
+    0,
+    6
    ],
-   "lbl": "2"
+   "lbl": "7"
   },
   {
    "id": "b1f-full-restore",
@@ -363,7 +363,7 @@
    "where": "B1F",
    "map": true,
    "mo": [
-    1,
+    0,
     0
    ],
    "lbl": "1"
@@ -375,10 +375,10 @@
    "where": "B2F",
    "map": true,
    "mo": [
-    2,
-    0
+    0,
+    3
    ],
-   "lbl": "1"
+   "lbl": "4"
   },
   {
    "id": "hidden-b2f-elixir",
@@ -387,10 +387,10 @@
    "where": "B2F",
    "map": true,
    "mo": [
-    2,
-    1
+    0,
+    4
    ],
-   "lbl": "2"
+   "lbl": "5"
   },
   {
    "id": "hidden-b2f-max-repel",
@@ -399,10 +399,10 @@
    "where": "B2F",
    "map": true,
    "mo": [
-    2,
-    2
+    0,
+    5
    ],
-   "lbl": "3"
+   "lbl": "6"
   }
  ],
  "gifts": [],
@@ -773,9 +773,9 @@
    "map": true,
    "mo": [
     0,
-    4
+    15
    ],
-   "lbl": "E"
+   "lbl": "P"
   },
   {
    "class": "Cool Trainer",
@@ -854,9 +854,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    13
    ],
-   "lbl": "C"
+   "lbl": "N"
   },
   {
    "class": "Cool Trainer",
@@ -932,9 +932,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    14
    ],
-   "lbl": "D"
+   "lbl": "O"
   },
   {
    "class": "Cool Trainer",
@@ -979,10 +979,10 @@
    "area": "B1F",
    "map": true,
    "mo": [
-    1,
-    4
+    0,
+    2
    ],
-   "lbl": "E"
+   "lbl": "C"
   },
   {
    "class": "Cool Trainer",
@@ -1088,7 +1088,7 @@
    "area": "B1F",
    "map": true,
    "mo": [
-    1,
+    0,
     3
    ],
    "lbl": "D"
@@ -1199,10 +1199,10 @@
    "area": "B1F",
    "map": true,
    "mo": [
-    1,
-    2
+    0,
+    6
    ],
-   "lbl": "C"
+   "lbl": "G"
   },
   {
    "class": "Cool Trainer",
@@ -1274,10 +1274,10 @@
    "area": "B1F",
    "map": true,
    "mo": [
-    1,
-    1
+    0,
+    5
    ],
-   "lbl": "B"
+   "lbl": "F"
   },
   {
    "class": "Cool Trainer",
@@ -1352,10 +1352,10 @@
    "area": "B1F",
    "map": true,
    "mo": [
-    1,
-    0
+    0,
+    4
    ],
-   "lbl": "A"
+   "lbl": "E"
   },
   {
    "class": "Cool Trainer",
@@ -1493,10 +1493,10 @@
    "area": "B2F",
    "map": true,
    "mo": [
-    2,
-    0
+    0,
+    10
    ],
-   "lbl": "A"
+   "lbl": "K"
   },
   {
    "class": "Cool Trainer",
@@ -1562,10 +1562,10 @@
    "area": "B2F",
    "map": true,
    "mo": [
-    2,
-    3
+    0,
+    8
    ],
-   "lbl": "D"
+   "lbl": "I"
   },
   {
    "class": "Cool Trainer",
@@ -1643,10 +1643,10 @@
    "area": "B2F",
    "map": true,
    "mo": [
-    2,
-    1
+    0,
+    9
    ],
-   "lbl": "B"
+   "lbl": "J"
   },
   {
    "class": "Cool Trainer",
@@ -1700,10 +1700,10 @@
    "area": "B2F",
    "map": true,
    "mo": [
-    2,
-    2
+    0,
+    7
    ],
-   "lbl": "C"
+   "lbl": "H"
   },
   {
    "class": "Cool Trainer",
@@ -1811,10 +1811,10 @@
    "area": "B2F",
    "map": true,
    "mo": [
-    2,
-    4
+    0,
+    11
    ],
-   "lbl": "E"
+   "lbl": "L"
   },
   {
    "class": "Cool Trainer",
@@ -1921,10 +1921,10 @@
    "area": "B2F",
    "map": true,
    "mo": [
-    2,
-    5
+    0,
+    12
    ],
-   "lbl": "F"
+   "lbl": "M"
   }
  ],
  "mapCount": 3,
