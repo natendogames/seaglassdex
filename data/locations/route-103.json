@@ -149,9 +149,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    1
    ],
-   "lbl": "1"
+   "lbl": "2"
   },
   {
    "id": "outside-pp-up",
@@ -165,9 +165,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    0
    ],
-   "lbl": "2"
+   "lbl": "1"
   }
  ],
  "gifts": [],
@@ -261,9 +261,9 @@
    "map": true,
    "mo": [
     0,
-    9
+    6
    ],
-   "lbl": "J"
+   "lbl": "G"
   },
   {
    "class": "Twins",
@@ -336,9 +336,9 @@
    "map": true,
    "mo": [
     0,
-    6
+    4
    ],
-   "lbl": "G"
+   "lbl": "E"
   },
   {
    "class": "Aroma Lady",
@@ -411,9 +411,9 @@
    "map": true,
    "mo": [
     0,
-    5
+    1
    ],
-   "lbl": "F"
+   "lbl": "B"
   },
   {
    "class": "Guitarist",
@@ -457,9 +457,9 @@
    "map": true,
    "mo": [
     0,
-    4
+    2
    ],
-   "lbl": "E"
+   "lbl": "C"
   },
   {
    "class": "Fisherman",
@@ -534,9 +534,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    7
    ],
-   "lbl": "D"
+   "lbl": "H"
   },
   {
    "class": "Swimmer♀",
@@ -582,9 +582,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    9
    ],
-   "lbl": "C"
+   "lbl": "J"
   },
   {
    "class": "Black Belt",
@@ -629,9 +629,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    3
    ],
-   "lbl": "B"
+   "lbl": "D"
   },
   {
    "class": "Rival",

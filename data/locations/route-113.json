@@ -96,9 +96,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    3
    ],
-   "lbl": "2"
+   "lbl": "4"
   },
   {
    "id": "outside-super-repel",
@@ -108,9 +108,9 @@
    "map": true,
    "mo": [
     0,
-    5
+    0
    ],
-   "lbl": "6"
+   "lbl": "1"
   },
   {
    "id": "outside-hyper-potion",
@@ -120,25 +120,13 @@
    "map": true,
    "mo": [
     0,
-    3
+    6
    ],
-   "lbl": "4"
+   "lbl": "7"
   },
   {
    "id": "hidden-outside-wishing-star",
    "name": "Wishing Star",
-   "hidden": true,
-   "where": "Outside",
-   "map": true,
-   "mo": [
-    0,
-    0
-   ],
-   "lbl": "1"
-  },
-  {
-   "id": "hidden-outside-tm32",
-   "name": "TM32",
    "hidden": true,
    "where": "Outside",
    "map": true,
@@ -149,6 +137,18 @@
    "lbl": "3"
   },
   {
+   "id": "hidden-outside-tm32",
+   "name": "TM32",
+   "hidden": true,
+   "where": "Outside",
+   "map": true,
+   "mo": [
+    0,
+    5
+   ],
+   "lbl": "6"
+  },
+  {
    "id": "hidden-outside-nugget",
    "name": "Nugget",
    "hidden": true,
@@ -156,9 +156,9 @@
    "map": true,
    "mo": [
     0,
-    4
+    1
    ],
-   "lbl": "5"
+   "lbl": "2"
   }
  ],
  "gifts": [
@@ -169,10 +169,10 @@
    "where": "Glass Workshop",
    "map": true,
    "mo": [
-    1,
-    0
+    0,
+    4
    ],
-   "lbl": "1"
+   "lbl": "5"
   }
  ],
  "trainers": [
@@ -248,9 +248,9 @@
    "map": true,
    "mo": [
     0,
-    9
+    0
    ],
-   "lbl": "J"
+   "lbl": "A"
   },
   {
    "class": "Ninja Boy",
@@ -324,9 +324,9 @@
    "map": true,
    "mo": [
     0,
-    8
+    1
    ],
-   "lbl": "I"
+   "lbl": "B"
   },
   {
    "class": "Camper",
@@ -400,9 +400,9 @@
    "map": true,
    "mo": [
     0,
-    10
+    2
    ],
-   "lbl": "K"
+   "lbl": "C"
   },
   {
    "class": "Youngster",
@@ -446,9 +446,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    3
    ],
-   "lbl": "A"
+   "lbl": "D"
   },
   {
    "class": "Parasol Lady",
@@ -491,9 +491,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    4
    ],
-   "lbl": "B"
+   "lbl": "E"
   },
   {
    "class": "Twins",
@@ -566,9 +566,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    5
    ],
-   "lbl": "C"
+   "lbl": "F"
   },
   {
    "class": "Ninja Boy",
@@ -672,9 +672,9 @@
    "map": true,
    "mo": [
     0,
-    4
+    7
    ],
-   "lbl": "E"
+   "lbl": "H"
   },
   {
    "class": "Youngster",
@@ -716,9 +716,9 @@
    "map": true,
    "mo": [
     0,
-    5
+    8
    ],
-   "lbl": "F"
+   "lbl": "I"
   },
   {
    "class": "Bird Keeper",
@@ -792,9 +792,9 @@
    "map": true,
    "mo": [
     0,
-    7
+    9
    ],
-   "lbl": "H"
+   "lbl": "J"
   },
   {
    "class": "Picnicker",
@@ -867,9 +867,9 @@
    "map": true,
    "mo": [
     0,
-    6
+    10
    ],
-   "lbl": "G"
+   "lbl": "K"
   }
  ],
  "mapCount": 2,

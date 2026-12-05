@@ -135,9 +135,9 @@
    "map": true,
    "mo": [
     0,
-    8
+    10
    ],
-   "lbl": "9"
+   "lbl": "11"
   },
   {
    "id": "outside-stardust",
@@ -151,9 +151,9 @@
    "map": true,
    "mo": [
     0,
-    4
+    6
    ],
-   "lbl": "5"
+   "lbl": "7"
   },
   {
    "id": "outside-hp-up",
@@ -167,9 +167,9 @@
    "map": true,
    "mo": [
     0,
-    9
+    5
    ],
-   "lbl": "10"
+   "lbl": "6"
   },
   {
    "id": "outside-elixir",
@@ -191,13 +191,29 @@
    "map": true,
    "mo": [
     0,
-    1
+    2
    ],
-   "lbl": "2"
+   "lbl": "3"
   },
   {
    "id": "hidden-outside-stardust",
    "name": "Stardust",
+   "hidden": true,
+   "where": "Outside",
+   "later": true,
+   "need": "the Go-Goggles from your rival in Lavaridge Town",
+   "after": "lavaridge-town",
+   "stage": 30.5,
+   "map": true,
+   "mo": [
+    0,
+    9
+   ],
+   "lbl": "10"
+  },
+  {
+   "id": "hidden-outside-protein",
+   "name": "Protein",
    "hidden": true,
    "where": "Outside",
    "later": true,
@@ -212,22 +228,6 @@
    "lbl": "8"
   },
   {
-   "id": "hidden-outside-protein",
-   "name": "Protein",
-   "hidden": true,
-   "where": "Outside",
-   "later": true,
-   "need": "the Go-Goggles from your rival in Lavaridge Town",
-   "after": "lavaridge-town",
-   "stage": 30.5,
-   "map": true,
-   "mo": [
-    0,
-    5
-   ],
-   "lbl": "6"
-  },
-  {
    "id": "hidden-outside-rare-candy",
    "name": "Rare Candy",
    "hidden": true,
@@ -239,9 +239,9 @@
    "map": true,
    "mo": [
     0,
-    6
+    8
    ],
-   "lbl": "7"
+   "lbl": "9"
   }
  ],
  "gifts": [
@@ -253,9 +253,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    4
    ],
-   "lbl": "3"
+   "lbl": "5"
   },
   {
    "id": "item-outside-tm43",
@@ -276,10 +276,10 @@
    "where": "Winstrate Family's House",
    "map": true,
    "mo": [
-    1,
-    0
+    0,
+    1
    ],
-   "lbl": "1"
+   "lbl": "2"
   }
  ],
  "trainers": [
@@ -1109,9 +1109,9 @@
    "map": true,
    "mo": [
     0,
-    17
+    19
    ],
-   "lbl": "R"
+   "lbl": "T"
   },
   {
    "class": "Camper",
@@ -1220,9 +1220,9 @@
    "map": true,
    "mo": [
     0,
-    13
+    12
    ],
-   "lbl": "N"
+   "lbl": "M"
   },
   {
    "class": "Picnicker",
@@ -1300,9 +1300,9 @@
    "map": true,
    "mo": [
     0,
-    14
+    13
    ],
-   "lbl": "O"
+   "lbl": "N"
   },
   {
    "class": "Ruin Maniac",
@@ -1379,9 +1379,9 @@
    "map": true,
    "mo": [
     0,
-    18
+    17
    ],
-   "lbl": "S"
+   "lbl": "R"
   },
   {
    "class": "Camper",
@@ -1458,9 +1458,9 @@
    "map": true,
    "mo": [
     0,
-    19
+    18
    ],
-   "lbl": "T"
+   "lbl": "S"
   },
   {
    "class": "Camper",
@@ -1505,9 +1505,9 @@
    "map": true,
    "mo": [
     0,
-    12
+    14
    ],
-   "lbl": "M"
+   "lbl": "O"
   },
   {
    "class": "Black Belt",
@@ -1551,9 +1551,9 @@
    "map": true,
    "mo": [
     0,
-    11
+    10
    ],
-   "lbl": "L"
+   "lbl": "K"
   },
   {
    "class": "Cool Trainer",
@@ -1662,9 +1662,9 @@
    "map": true,
    "mo": [
     0,
-    10
+    9
    ],
-   "lbl": "K"
+   "lbl": "J"
   },
   {
    "class": "Cool Trainer",
@@ -1770,9 +1770,9 @@
    "map": true,
    "mo": [
     0,
-    9
+    11
    ],
-   "lbl": "J"
+   "lbl": "L"
   }
  ],
  "mapCount": 2,

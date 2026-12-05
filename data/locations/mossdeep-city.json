@@ -189,9 +189,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    2
    ],
-   "lbl": "2"
+   "lbl": "3"
   }
  ],
  "gifts": [
@@ -215,9 +215,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    3
    ],
-   "lbl": "3"
+   "lbl": "4"
   },
   {
    "id": "item-outside-eon-ticket",
@@ -227,9 +227,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    3
    ],
-   "lbl": "3"
+   "lbl": "4"
   },
   {
    "id": "item-outside-old-sea-map",
@@ -239,9 +239,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    3
    ],
-   "lbl": "3"
+   "lbl": "4"
   },
   {
    "id": "item-outside-mystic-ticket",
@@ -251,9 +251,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    3
    ],
-   "lbl": "3"
+   "lbl": "4"
   },
   {
    "id": "item-outside-aurora-ticket",
@@ -267,9 +267,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    3
    ],
-   "lbl": "3"
+   "lbl": "4"
   },
   {
    "id": "item-game-corner-1f-lucky-egg",
@@ -278,10 +278,10 @@
    "where": "Game Corner 1F",
    "map": true,
    "mo": [
-    1,
-    0
+    0,
+    1
    ],
-   "lbl": "1"
+   "lbl": "2"
   },
   {
    "id": "item-gym-tm04",
@@ -290,10 +290,10 @@
    "where": "Gym",
    "map": true,
    "mo": [
-    2,
-    0
+    0,
+    4
    ],
-   "lbl": "1"
+   "lbl": "5"
   },
   {
    "id": "item-house-3-super-rod",
@@ -302,10 +302,10 @@
    "where": "House 3",
    "map": true,
    "mo": [
-    3,
-    0
+    0,
+    6
    ],
-   "lbl": "1"
+   "lbl": "7"
   },
   {
    "id": "item-space-center-1f-sun-stone",
@@ -314,10 +314,10 @@
    "where": "Space Center 1F",
    "map": true,
    "mo": [
-    4,
-    0
+    0,
+    5
    ],
-   "lbl": "1"
+   "lbl": "6"
   },
   {
    "id": "item-steven-s-house-hm08",
@@ -337,10 +337,10 @@
    "stage": 70,
    "map": true,
    "mo": [
-    6,
-    0
+    0,
+    7
    ],
-   "lbl": "1"
+   "lbl": "8"
   }
  ],
  "trainers": [
@@ -416,10 +416,10 @@
    "area": "Gym",
    "map": true,
    "mo": [
-    2,
-    12
+    0,
+    3
    ],
-   "lbl": "M"
+   "lbl": "D"
   },
   {
    "class": "Psychic",
@@ -491,10 +491,10 @@
    "area": "Gym",
    "map": true,
    "mo": [
-    2,
-    13
+    0,
+    6
    ],
-   "lbl": "N"
+   "lbl": "G"
   },
   {
    "class": "Psychic",
@@ -535,10 +535,10 @@
    "area": "Gym",
    "map": true,
    "mo": [
-    2,
-    10
+    0,
+    4
    ],
-   "lbl": "K"
+   "lbl": "E"
   },
   {
    "class": "Hex Maniac",
@@ -610,10 +610,10 @@
    "area": "Gym",
    "map": true,
    "mo": [
-    2,
-    11
+    0,
+    2
    ],
-   "lbl": "L"
+   "lbl": "C"
   },
   {
    "class": "Psychic",
@@ -684,10 +684,10 @@
    "area": "Gym",
    "map": true,
    "mo": [
-    2,
-    9
+    0,
+    7
    ],
-   "lbl": "J"
+   "lbl": "H"
   },
   {
    "class": "Psychic",
@@ -730,10 +730,10 @@
    "area": "Gym",
    "map": true,
    "mo": [
-    2,
-    8
+    0,
+    5
    ],
-   "lbl": "I"
+   "lbl": "F"
   },
   {
    "class": "Psychic",
@@ -807,10 +807,10 @@
    "area": "Gym",
    "map": true,
    "mo": [
-    2,
-    7
+    0,
+    9
    ],
-   "lbl": "H"
+   "lbl": "J"
   },
   {
    "class": "Gentleman",
@@ -882,10 +882,10 @@
    "area": "Gym",
    "map": true,
    "mo": [
-    2,
-    6
+    0,
+    8
    ],
-   "lbl": "G"
+   "lbl": "I"
   },
   {
    "class": "Hex Maniac",
@@ -929,10 +929,10 @@
    "area": "Gym",
    "map": true,
    "mo": [
-    2,
-    3
+    0,
+    10
    ],
-   "lbl": "D"
+   "lbl": "K"
   },
   {
    "class": "Psychic",
@@ -974,10 +974,10 @@
    "area": "Gym",
    "map": true,
    "mo": [
-    2,
-    2
+    0,
+    11
    ],
-   "lbl": "C"
+   "lbl": "L"
   },
   {
    "class": "Psychic",
@@ -1021,7 +1021,7 @@
    "area": "Gym",
    "map": true,
    "mo": [
-    2,
+    0,
     0
    ],
    "lbl": "A"
@@ -1065,7 +1065,7 @@
    "area": "Gym",
    "map": true,
    "mo": [
-    2,
+    0,
     1
    ],
    "lbl": "B"
@@ -1212,10 +1212,10 @@
    "area": "Gym",
    "map": true,
    "mo": [
-    2,
-    4
+    0,
+    12
    ],
-   "lbl": "E"
+   "lbl": "M"
   },
   {
    "class": "Team Magma",
@@ -1259,10 +1259,10 @@
    "area": "Space Center 1F",
    "map": true,
    "mo": [
-    4,
-    0
+    0,
+    14
    ],
-   "lbl": "A"
+   "lbl": "O"
   },
   {
    "class": "Magma Leader",
@@ -1462,10 +1462,10 @@
    "area": "Space Center 2F",
    "map": true,
    "mo": [
-    5,
-    0
+    0,
+    15
    ],
-   "lbl": "A"
+   "lbl": "P"
   }
  ],
  "mapCount": 7,

@@ -173,9 +173,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    1
    ],
-   "lbl": "1"
+   "lbl": "2"
   },
   {
    "id": "outside-tm01",
@@ -189,9 +189,9 @@
    "map": true,
    "mo": [
     0,
-    5
+    6
    ],
-   "lbl": "6"
+   "lbl": "7"
   },
   {
    "id": "outside-iron",
@@ -217,9 +217,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    2
    ],
-   "lbl": "4"
+   "lbl": "3"
   },
   {
    "id": "outside-pp-up",
@@ -229,9 +229,9 @@
    "map": true,
    "mo": [
     0,
-    4
+    0
    ],
-   "lbl": "5"
+   "lbl": "1"
   },
   {
    "id": "outside-heal-powder",
@@ -245,9 +245,9 @@
    "map": true,
    "mo": [
     0,
-    6
+    5
    ],
-   "lbl": "7"
+   "lbl": "6"
   },
   {
    "id": "hidden-outside-heart-scale",
@@ -257,9 +257,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    4
    ],
-   "lbl": "3"
+   "lbl": "5"
   }
  ],
  "gifts": [
@@ -271,9 +271,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    3
    ],
-   "lbl": "2"
+   "lbl": "4"
   }
  ],
  "trainers": [
@@ -349,9 +349,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    1
    ],
-   "lbl": "C"
+   "lbl": "B"
   },
   {
    "class": "Psychic",
@@ -423,9 +423,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    0
    ],
-   "lbl": "D"
+   "lbl": "A"
   },
   {
    "class": "Black Belt",
@@ -468,9 +468,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    2
    ],
-   "lbl": "B"
+   "lbl": "C"
   },
   {
    "class": "Battle Girl",
@@ -543,9 +543,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    3
    ],
-   "lbl": "A"
+   "lbl": "D"
   },
   {
    "class": "Expert",
@@ -590,9 +590,9 @@
    "map": true,
    "mo": [
     0,
-    7
+    5
    ],
-   "lbl": "H"
+   "lbl": "F"
   },
   {
    "class": "Triathlete",
@@ -671,9 +671,9 @@
    "map": true,
    "mo": [
     0,
-    8
+    4
    ],
-   "lbl": "I"
+   "lbl": "E"
   },
   {
    "class": "Black Belt",
@@ -903,9 +903,9 @@
    "map": true,
    "mo": [
     0,
-    4
+    8
    ],
-   "lbl": "E"
+   "lbl": "I"
   },
   {
    "class": "Battle Girl",
@@ -984,9 +984,9 @@
    "map": true,
    "mo": [
     0,
-    5
+    7
    ],
-   "lbl": "F"
+   "lbl": "H"
   }
  ],
  "mapCount": 1,
