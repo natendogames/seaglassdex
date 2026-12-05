@@ -114,7 +114,11 @@ const ARROW = { '→': 'R', '←': 'L', '↑': 'U', '↓': 'D' };
           // the last stop is next to the item, or on the way out
           const e = P[P.length - 1];
           if (p.goal !== 'exit') { if (Math.abs(e[0] - p.to[0]) + Math.abs(e[1] - p.to[1]) !== 1) fail(`${tag}: doesn't finish next to the item`); }
-          else if (e[0] !== p.to[0] || e[1] !== p.to[1]) fail(`${tag}: doesn't finish at the way out`);
+          else if (e[0] !== p.to[0] || e[1] !== p.to[1]) {
+            // a doorway you can't stand on (the Trick House's end door, opened with A): the route ends beside it and says so
+            const beside = !open(p.to[0], p.to[1]) && Math.abs(e[0] - p.to[0]) + Math.abs(e[1] - p.to[1]) === 1;
+            if (!beside || !/^Face (up|down|left|right) and press A at the door$/.test(p.steps[p.steps.length - 1])) fail(`${tag}: doesn't finish at the way out`);
+          }
           if (p.kind === 'ice' && !P.some(q => T(q[0], q[1]) === 'i')) fail(`${tag}: no ice on the route`);
           if (p.kind === 'spin' && !P.some(q => ARROW[T(q[0], q[1])])) fail(`${tag}: no spin tile on the route`);
         } else {
