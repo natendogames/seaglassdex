@@ -117,9 +117,9 @@
    "map": true,
    "mo": [
     0,
-    6
+    5
    ],
-   "lbl": "G"
+   "lbl": "F"
   },
   {
    "class": "Kindler",
@@ -192,9 +192,9 @@
    "map": true,
    "mo": [
     0,
-    5
+    4
    ],
-   "lbl": "F"
+   "lbl": "E"
   },
   {
    "class": "Kindler",
@@ -238,9 +238,9 @@
    "map": true,
    "mo": [
     0,
-    7
+    6
    ],
-   "lbl": "H"
+   "lbl": "G"
   },
   {
    "class": "Battle Girl",
@@ -284,9 +284,9 @@
    "map": true,
    "mo": [
     0,
-    4
+    7
    ],
-   "lbl": "E"
+   "lbl": "H"
   },
   {
    "class": "Leader",
@@ -430,9 +430,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    8
    ],
-   "lbl": "A"
+   "lbl": "I"
   },
   {
    "class": "Kindler",
@@ -476,9 +476,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    2
    ],
-   "lbl": "D"
+   "lbl": "C"
   },
   {
    "class": "Hiker",
@@ -523,9 +523,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    1
    ],
-   "lbl": "C"
+   "lbl": "B"
   },
   {
    "class": "Kindler",
@@ -570,9 +570,9 @@
    "map": true,
    "mo": [
     0,
-    8
+    3
    ],
-   "lbl": "I"
+   "lbl": "D"
   },
   {
    "class": "Kindler",
@@ -647,9 +647,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    0
    ],
-   "lbl": "B"
+   "lbl": "A"
   }
  ],
  "mapCount": 4,

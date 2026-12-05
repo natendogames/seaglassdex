@@ -332,9 +332,9 @@
    "map": true,
    "mo": [
     0,
-    5
+    6
    ],
-   "lbl": "6"
+   "lbl": "7"
   },
   {
    "id": "2f-2r-max-elixir",
@@ -368,9 +368,9 @@
    "map": true,
    "mo": [
     0,
-    6
+    4
    ],
-   "lbl": "7"
+   "lbl": "5"
   },
   {
    "id": "3f-2r-pp-max",
@@ -380,9 +380,9 @@
    "map": true,
    "mo": [
     0,
-    4
+    5
    ],
-   "lbl": "5"
+   "lbl": "6"
   },
   {
    "id": "3f-3r-escape-rope",
