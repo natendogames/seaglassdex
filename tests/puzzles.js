@@ -130,20 +130,22 @@ const ARROW = { '→': 'R', '←': 'L', '↑': 'U', '↓': 'D' };
             const key = q.join(',');
             if (k && Math.abs(q[0] - P[k - 1][0]) + Math.abs(q[1] - P[k - 1][1]) !== 1) fail(`${tag}: step ${k} isn't one tile`);
             const t = T(q[0], q[1]);
-            if ('#wflox'.includes(t) && k) fail(`${tag}: step ${k} is on ${t} at ${key}`);
+            const opened = (p.opens || []).some(o => o[0] === q[0] && o[1] === q[1]);  // a door a button has opened
+            if ('#wflox'.includes(t) && k && !opened) fail(`${tag}: step ${k} is on ${t} at ${key}`);
             if (k && k < P.length - 1 && door(q[0], q[1])) fail(`${tag}: step ${k} crosses a door or ladder at ${key} that leaves the map`);
             if ((t === 'k' || t === 't') && seen.has(key)) fail(`${tag}: steps on ${key} twice`);
             if (t === 'k' || t === 't') seen.add(key);
             if (t === 't') thinSteps++;
           });
-          if (p.kind === 'maze') {  // a tree on the way is cut (and said so), nothing else stands in the way
+          if (p.kind === 'maze' || p.kind === 'buttons') {  // a tree or rock on the way is cut (and said so), nothing else stands in the way
             const cuts = new Set((p.cuts || []).map(t => t.join(',')));
             P.forEach((q, k) => {
               if (!k) return;
               const o = (m.objects || []).find(o => o[0] === q[0] && o[1] === q[1] && o[2] !== 'wander');
-              if (o && (o[2] !== 'cut' || !cuts.has(q.join(',')))) fail(`${tag}: step ${k} walks into ${o[2]} at ${q}`);
+              if (o && (!['cut', 'rock-smash'].includes(o[2]) || !cuts.has(q.join(',')))) fail(`${tag}: step ${k} walks into ${o[2]} at ${q}`);
             });
-            if ((p.cuts || []).some(t => !p.steps.some(x => x.includes(`Cut the tree at ${t[0]},${t[1]} `)))) fail(`${tag}: a tree on the route isn't mentioned`);
+            if ((p.cuts || []).some(t => !p.steps.some(x => x.includes(` at ${t[0]},${t[1]} (`)))) fail(`${tag}: a tree or rock on the route isn't mentioned`);
+            for (const t of p.presses || []) if (!p.steps.some(x => x.includes(`button at ${t[0]},${t[1]}:`))) fail(`${tag}: the button at ${t} isn't in the steps`);
           }
           if (p.kind === 'cracked' && !/Mach Bike/.test(p.steps[0])) fail(`${tag}: no Mach Bike step`);
           if (p.kind === 'cracked' && ![...seen].length) fail(`${tag}: no cracked floor on the route`);
