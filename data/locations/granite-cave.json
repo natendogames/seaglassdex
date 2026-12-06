@@ -301,9 +301,9 @@
    "map": true,
    "mo": [
     0,
-    6
+    3
    ],
-   "lbl": "7"
+   "lbl": "4"
   },
   {
    "id": "hidden-b2f-everstone",
@@ -329,9 +329,9 @@
    "map": true,
    "mo": [
     0,
-    5
+    4
    ],
-   "lbl": "6"
+   "lbl": "5"
   }
  ],
  "gifts": [
@@ -355,9 +355,9 @@
    "map": true,
    "mo": [
     0,
-    4
+    5
    ],
-   "lbl": "5"
+   "lbl": "6"
   },
   {
    "id": "item-steven-s-room-tm47",
@@ -368,9 +368,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    6
    ],
-   "lbl": "4"
+   "lbl": "7"
   }
  ],
  "trainers": [],

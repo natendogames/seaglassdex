@@ -286,9 +286,9 @@
    "map": true,
    "mo": [
     0,
-    14
+    15
    ],
-   "lbl": "15"
+   "lbl": "16"
   },
   {
    "id": "outside-hyper-potion",
@@ -322,9 +322,9 @@
    "map": true,
    "mo": [
     0,
-    15
+    14
    ],
-   "lbl": "16"
+   "lbl": "15"
   },
   {
    "id": "outside-elixir",

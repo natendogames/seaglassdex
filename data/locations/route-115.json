@@ -173,9 +173,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    0
    ],
-   "lbl": "2"
+   "lbl": "1"
   },
   {
    "id": "outside-tm01",
@@ -217,9 +217,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    1
    ],
-   "lbl": "3"
+   "lbl": "2"
   },
   {
    "id": "outside-pp-up",
@@ -229,9 +229,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    2
    ],
-   "lbl": "1"
+   "lbl": "3"
   },
   {
    "id": "outside-heal-powder",
@@ -423,9 +423,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    2
    ],
-   "lbl": "A"
+   "lbl": "C"
   },
   {
    "class": "Black Belt",
@@ -468,9 +468,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    0
    ],
-   "lbl": "C"
+   "lbl": "A"
   },
   {
    "class": "Battle Girl",
