@@ -178,9 +178,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    0
    ],
-   "lbl": "2"
+   "lbl": "1"
   },
   {
    "id": "outside-elixir",
@@ -190,9 +190,9 @@
    "map": true,
    "mo": [
     0,
-    7
+    8
    ],
-   "lbl": "8"
+   "lbl": "9"
   },
   {
    "id": "outside-pp-up",
@@ -226,9 +226,9 @@
    "map": true,
    "mo": [
     0,
-    8
+    7
    ],
-   "lbl": "9"
+   "lbl": "8"
   },
   {
    "id": "hidden-outside-revive",
@@ -262,9 +262,9 @@
    "map": true,
    "mo": [
     0,
-    4
+    3
    ],
-   "lbl": "5"
+   "lbl": "4"
   },
   {
    "id": "hidden-outside-rare-candy",
@@ -274,9 +274,9 @@
    "map": true,
    "mo": [
     0,
-    5
+    4
    ],
-   "lbl": "6"
+   "lbl": "5"
   }
  ],
  "gifts": [
@@ -288,9 +288,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    5
    ],
-   "lbl": "4"
+   "lbl": "6"
   },
   {
    "id": "item-berry-master-s-house-spelon-berry",
@@ -300,9 +300,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    1
    ],
-   "lbl": "1"
+   "lbl": "2"
   },
   {
    "id": "item-berry-master-s-house-pamtre-berry",
@@ -312,9 +312,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    1
    ],
-   "lbl": "1"
+   "lbl": "2"
   },
   {
    "id": "item-berry-master-s-house-watmel-berry",
@@ -324,9 +324,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    1
    ],
-   "lbl": "1"
+   "lbl": "2"
   },
   {
    "id": "item-berry-master-s-house-durin-berry",
@@ -336,9 +336,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    1
    ],
-   "lbl": "1"
+   "lbl": "2"
   },
   {
    "id": "item-berry-master-s-house-belue-berry",
@@ -348,9 +348,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    1
    ],
-   "lbl": "1"
+   "lbl": "2"
   }
  ],
  "trainers": [
@@ -533,9 +533,9 @@
    "map": true,
    "mo": [
     0,
-    10
+    11
    ],
-   "lbl": "K"
+   "lbl": "L"
   },
   {
    "class": "Bird Keeper",
@@ -608,9 +608,9 @@
    "map": true,
    "mo": [
     0,
-    11
+    12
    ],
-   "lbl": "L"
+   "lbl": "M"
   },
   {
    "class": "Cool Trainer",
@@ -779,9 +779,9 @@
    "map": true,
    "mo": [
     0,
-    13
+    10
    ],
-   "lbl": "N"
+   "lbl": "K"
   },
   {
    "class": "Psychic",
@@ -853,9 +853,9 @@
    "map": true,
    "mo": [
     0,
-    12
+    13
    ],
-   "lbl": "M"
+   "lbl": "N"
   },
   {
    "class": "Expert",
@@ -1007,9 +1007,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    2
    ],
-   "lbl": "D"
+   "lbl": "C"
   },
   {
    "class": "Aroma Lady",
@@ -1080,9 +1080,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    3
    ],
-   "lbl": "C"
+   "lbl": "D"
   },
   {
    "class": "Bug Catcher",
@@ -1126,9 +1126,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    1
    ],
-   "lbl": "A"
+   "lbl": "B"
   },
   {
    "class": "Cool Trainer",
@@ -1173,9 +1173,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    0
    ],
-   "lbl": "B"
+   "lbl": "A"
   },
   {
    "class": "Parasol Lady",
@@ -1383,9 +1383,9 @@
    "map": true,
    "mo": [
     0,
-    7
+    8
    ],
-   "lbl": "H"
+   "lbl": "I"
   },
   {
    "class": "Hex Maniac",
@@ -1459,9 +1459,9 @@
    "map": true,
    "mo": [
     0,
-    8
+    7
    ],
-   "lbl": "I"
+   "lbl": "H"
   }
  ],
  "mapCount": 2,

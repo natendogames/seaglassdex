@@ -96,9 +96,9 @@
    "map": true,
    "mo": [
     0,
-    9
+    8
    ],
-   "lbl": "10"
+   "lbl": "9"
   },
   {
    "id": "outside-potion",
@@ -108,9 +108,9 @@
    "map": true,
    "mo": [
     0,
-    5
+    6
    ],
-   "lbl": "6"
+   "lbl": "7"
   },
   {
    "id": "hidden-outside-revive",
@@ -184,9 +184,9 @@
    "map": true,
    "mo": [
     0,
-    8
+    9
    ],
-   "lbl": "9"
+   "lbl": "10"
   }
  ],
  "gifts": [
@@ -210,9 +210,9 @@
    "map": true,
    "mo": [
     0,
-    6
+    5
    ],
-   "lbl": "7"
+   "lbl": "6"
   },
   {
    "id": "item-seashore-house-soda-pop",
@@ -222,9 +222,9 @@
    "map": true,
    "mo": [
     0,
-    6
+    5
    ],
-   "lbl": "7"
+   "lbl": "6"
   }
  ],
  "trainers": [
@@ -305,9 +305,9 @@
    "map": true,
    "mo": [
     0,
-    15
+    12
    ],
-   "lbl": "P"
+   "lbl": "M"
   },
   {
    "class": "Fisherman",
@@ -386,9 +386,9 @@
    "map": true,
    "mo": [
     0,
-    14
+    11
    ],
-   "lbl": "O"
+   "lbl": "L"
   },
   {
    "class": "Young Couple",
@@ -465,9 +465,9 @@
    "map": true,
    "mo": [
     0,
-    13
+    15
    ],
-   "lbl": "N"
+   "lbl": "P"
   },
   {
    "class": "Swimmer♀",
@@ -576,9 +576,9 @@
    "map": true,
    "mo": [
     0,
-    12
+    13
    ],
-   "lbl": "M"
+   "lbl": "N"
   },
   {
    "class": "Swimmer♂",
@@ -656,9 +656,9 @@
    "map": true,
    "mo": [
     0,
-    11
+    14
    ],
-   "lbl": "L"
+   "lbl": "O"
   },
   {
    "class": "Tuber",
@@ -734,9 +734,9 @@
    "map": true,
    "mo": [
     0,
-    10
+    9
    ],
-   "lbl": "K"
+   "lbl": "J"
   },
   {
    "class": "Tuber",
@@ -782,9 +782,9 @@
    "map": true,
    "mo": [
     0,
-    9
+    10
    ],
-   "lbl": "J"
+   "lbl": "K"
   },
   {
    "class": "Sailor",
@@ -896,9 +896,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    4
    ],
-   "lbl": "B"
+   "lbl": "E"
   },
   {
    "class": "Sailor",
@@ -924,9 +924,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    6
    ],
-   "lbl": "C"
+   "lbl": "G"
   },
   {
    "class": "Tuber",
@@ -969,9 +969,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    5
    ],
-   "lbl": "D"
+   "lbl": "F"
   },
   {
    "class": "Tuber",
@@ -1041,9 +1041,9 @@
    "map": true,
    "mo": [
     0,
-    4
+    7
    ],
-   "lbl": "E"
+   "lbl": "H"
   },
   {
    "class": "Tuber",
@@ -1117,9 +1117,9 @@
    "map": true,
    "mo": [
     0,
-    5
+    8
    ],
-   "lbl": "F"
+   "lbl": "I"
   },
   {
    "class": "Sailor",
@@ -1222,9 +1222,9 @@
    "map": true,
    "mo": [
     0,
-    6
+    1
    ],
-   "lbl": "G"
+   "lbl": "B"
   },
   {
    "class": "Beauty",
@@ -1267,9 +1267,9 @@
    "map": true,
    "mo": [
     0,
-    7
+    2
    ],
-   "lbl": "H"
+   "lbl": "C"
   },
   {
    "class": "Tuber",
@@ -1341,9 +1341,9 @@
    "map": true,
    "mo": [
     0,
-    8
+    3
    ],
-   "lbl": "I"
+   "lbl": "D"
   }
  ],
  "mapCount": 2,

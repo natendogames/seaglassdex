@@ -1109,9 +1109,9 @@
    "map": true,
    "mo": [
     0,
-    18
+    17
    ],
-   "lbl": "S"
+   "lbl": "R"
   },
   {
    "class": "Camper",
@@ -1300,9 +1300,9 @@
    "map": true,
    "mo": [
     0,
-    12
+    13
    ],
-   "lbl": "M"
+   "lbl": "N"
   },
   {
    "class": "Ruin Maniac",
@@ -1458,9 +1458,9 @@
    "map": true,
    "mo": [
     0,
-    17
+    18
    ],
-   "lbl": "R"
+   "lbl": "S"
   },
   {
    "class": "Camper",
@@ -1505,9 +1505,9 @@
    "map": true,
    "mo": [
     0,
-    13
+    12
    ],
-   "lbl": "N"
+   "lbl": "M"
   },
   {
    "class": "Black Belt",
