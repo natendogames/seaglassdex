@@ -1,7 +1,59 @@
 [
-  {"loc": "route-104", "kind": "trainers", "why": "south half on the way to Petalburg Woods, then the north half from the woods to Rustboro (Nate, 2026-12-05)", "order": ["darian", "cindy", "winston", "haley", "gina-and-mia", "ivan"]},
-  {"loc": "route-104", "kind": "trainers", "why": "Billy is on the beach in the south half", "order": ["billy", "winston"]},
-  {"loc": "route-104", "kind": "items", "why": "south half, the woods' east exit, then the north half from the woods to Rustboro; Surf items last", "order": ["hidden-outside-antidote", "outside-pok-ball", "item-outside-tm09", "item-outside-white-herb", "item-pretty-petal-flower-shop-wailmer-pail", "item-outside-chesto-berry", "outside-x-accuracy", "outside-pp-up"]},
-  {"loc": "route-102", "kind": "trainers", "why": "walking west from Oldale Town", "order": ["calvin", "rick", "allen", "tiana"]},
-  {"loc": "petalburg-woods", "kind": "trainers", "why": "walking north through the woods", "order": ["lyle", "james"]}
+ {
+  "loc": "route-104",
+  "kind": "trainers",
+  "why": "south half on the way to Petalburg Woods, then the north half from the woods to Rustboro (Nate, 2026-12-05)",
+  "order": [
+   "darian",
+   "cindy",
+   "winston",
+   "haley",
+   "gina-and-mia",
+   "ivan"
+  ]
+ },
+ {
+  "loc": "route-104",
+  "kind": "trainers",
+  "why": "Billy is on the beach in the south half",
+  "order": [
+   "billy",
+   "winston"
+  ]
+ },
+ {
+  "loc": "route-104",
+  "kind": "items",
+  "why": "south half, the woods' east exit, then the north half from the woods to Rustboro; Surf items last. In the north half the walk is the shortest tour (TM09, the top-left corner with the Wailmer Pail shop, then the White Herb and the east side), so Wailmer Pail comes before the White Herb",
+  "order": [
+   "hidden-outside-antidote",
+   "outside-pok-ball",
+   "item-outside-tm09",
+   "item-pretty-petal-flower-shop-wailmer-pail",
+   "item-outside-white-herb",
+   "item-outside-chesto-berry",
+   "outside-x-accuracy",
+   "outside-pp-up"
+  ]
+ },
+ {
+  "loc": "route-102",
+  "kind": "trainers",
+  "why": "walking west from Oldale Town",
+  "order": [
+   "calvin",
+   "rick",
+   "allen",
+   "tiana"
+  ]
+ },
+ {
+  "loc": "petalburg-woods",
+  "kind": "trainers",
+  "why": "walking north through the woods",
+  "order": [
+   "lyle",
+   "james"
+  ]
+ }
 ]

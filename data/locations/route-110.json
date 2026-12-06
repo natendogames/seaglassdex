@@ -584,9 +584,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    1
    ],
-   "lbl": "A"
+   "lbl": "B"
   },
   {
    "class": "Pokéfan",
@@ -659,9 +659,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    0
    ],
-   "lbl": "B"
+   "lbl": "A"
   },
   {
    "class": "Youngster",
@@ -1785,9 +1785,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    4
    ],
-   "lbl": "D"
+   "lbl": "E"
   },
   {
    "class": "Lass",
@@ -1889,9 +1889,9 @@
    "map": true,
    "mo": [
     0,
-    4
+    3
    ],
-   "lbl": "E"
+   "lbl": "D"
   },
   {
    "class": "School Kid",

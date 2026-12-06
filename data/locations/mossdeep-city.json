@@ -215,9 +215,9 @@
    "map": true,
    "mo": [
     0,
-    5
+    4
    ],
-   "lbl": "6"
+   "lbl": "5"
   },
   {
    "id": "item-outside-eon-ticket",
@@ -227,9 +227,9 @@
    "map": true,
    "mo": [
     0,
-    5
+    4
    ],
-   "lbl": "6"
+   "lbl": "5"
   },
   {
    "id": "item-outside-old-sea-map",
@@ -239,9 +239,9 @@
    "map": true,
    "mo": [
     0,
-    5
+    4
    ],
-   "lbl": "6"
+   "lbl": "5"
   },
   {
    "id": "item-outside-mystic-ticket",
@@ -251,9 +251,9 @@
    "map": true,
    "mo": [
     0,
-    5
+    4
    ],
-   "lbl": "6"
+   "lbl": "5"
   },
   {
    "id": "item-outside-aurora-ticket",
@@ -267,9 +267,9 @@
    "map": true,
    "mo": [
     0,
-    5
+    4
    ],
-   "lbl": "6"
+   "lbl": "5"
   },
   {
    "id": "item-game-corner-1f-lucky-egg",
@@ -303,9 +303,9 @@
    "map": true,
    "mo": [
     0,
-    6
+    5
    ],
-   "lbl": "7"
+   "lbl": "6"
   },
   {
    "id": "item-space-center-1f-sun-stone",
@@ -315,9 +315,9 @@
    "map": true,
    "mo": [
     0,
-    4
+    6
    ],
-   "lbl": "5"
+   "lbl": "7"
   },
   {
    "id": "item-steven-s-house-hm08",
@@ -417,9 +417,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    2
    ],
-   "lbl": "D"
+   "lbl": "C"
   },
   {
    "class": "Psychic",
@@ -492,9 +492,9 @@
    "map": true,
    "mo": [
     0,
-    6
+    3
    ],
-   "lbl": "G"
+   "lbl": "D"
   },
   {
    "class": "Psychic",
@@ -536,9 +536,9 @@
    "map": true,
    "mo": [
     0,
-    4
+    10
    ],
-   "lbl": "E"
+   "lbl": "K"
   },
   {
    "class": "Hex Maniac",
@@ -611,9 +611,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    1
    ],
-   "lbl": "C"
+   "lbl": "B"
   },
   {
    "class": "Psychic",
@@ -685,9 +685,9 @@
    "map": true,
    "mo": [
     0,
-    7
+    4
    ],
-   "lbl": "H"
+   "lbl": "E"
   },
   {
    "class": "Psychic",
@@ -731,9 +731,9 @@
    "map": true,
    "mo": [
     0,
-    5
+    9
    ],
-   "lbl": "F"
+   "lbl": "J"
   },
   {
    "class": "Psychic",
@@ -808,9 +808,9 @@
    "map": true,
    "mo": [
     0,
-    9
+    5
    ],
-   "lbl": "J"
+   "lbl": "F"
   },
   {
    "class": "Gentleman",
@@ -930,9 +930,9 @@
    "map": true,
    "mo": [
     0,
-    10
+    7
    ],
-   "lbl": "K"
+   "lbl": "H"
   },
   {
    "class": "Psychic",
@@ -975,9 +975,9 @@
    "map": true,
    "mo": [
     0,
-    11
+    6
    ],
-   "lbl": "L"
+   "lbl": "G"
   },
   {
    "class": "Psychic",
@@ -1022,9 +1022,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    11
    ],
-   "lbl": "A"
+   "lbl": "L"
   },
   {
    "class": "Psychic",
@@ -1066,9 +1066,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    0
    ],
-   "lbl": "B"
+   "lbl": "A"
   },
   {
    "class": "Leader",

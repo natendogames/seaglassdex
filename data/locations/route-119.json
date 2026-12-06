@@ -262,9 +262,9 @@
    "map": true,
    "mo": [
     0,
-    6
+    12
    ],
-   "lbl": "7"
+   "lbl": "13"
   },
   {
    "id": "outside-leaf-stone",
@@ -274,9 +274,9 @@
    "map": true,
    "mo": [
     0,
-    9
+    14
    ],
-   "lbl": "10"
+   "lbl": "15"
   },
   {
    "id": "outside-rare-candy",
@@ -286,9 +286,9 @@
    "map": true,
    "mo": [
     0,
-    15
+    10
    ],
-   "lbl": "16"
+   "lbl": "11"
   },
   {
    "id": "outside-hyper-potion",
@@ -322,9 +322,9 @@
    "map": true,
    "mo": [
     0,
-    14
+    9
    ],
-   "lbl": "15"
+   "lbl": "10"
   },
   {
    "id": "outside-elixir",
@@ -334,9 +334,9 @@
    "map": true,
    "mo": [
     0,
-    7
+    15
    ],
-   "lbl": "8"
+   "lbl": "16"
   },
   {
    "id": "hidden-outside-calcium",
@@ -358,9 +358,9 @@
    "map": true,
    "mo": [
     0,
-    8
+    13
    ],
-   "lbl": "9"
+   "lbl": "14"
   },
   {
    "id": "hidden-outside-full-heal",
@@ -382,9 +382,9 @@
    "map": true,
    "mo": [
     0,
-    13
+    11
    ],
-   "lbl": "14"
+   "lbl": "12"
   },
   {
    "id": "weather-institute-1f-upgrade",
@@ -394,9 +394,9 @@
    "map": true,
    "mo": [
     0,
-    10
+    6
    ],
-   "lbl": "11"
+   "lbl": "7"
   },
   {
    "id": "weather-institute-2f-linking-cord",
@@ -406,9 +406,9 @@
    "map": true,
    "mo": [
     0,
-    12
+    7
    ],
-   "lbl": "13"
+   "lbl": "8"
   }
  ],
  "gifts": [
@@ -433,9 +433,9 @@
    "map": true,
    "mo": [
     0,
-    11
+    8
    ],
-   "lbl": "12"
+   "lbl": "9"
   }
  ],
  "trainers": [
@@ -670,9 +670,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    2
    ],
-   "lbl": "B"
+   "lbl": "C"
   },
   {
    "class": "Bug Maniac",
@@ -882,9 +882,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    1
    ],
-   "lbl": "C"
+   "lbl": "B"
   },
   {
    "class": "Bug Maniac",
@@ -1302,9 +1302,9 @@
    "map": true,
    "mo": [
     0,
-    13
+    11
    ],
-   "lbl": "N"
+   "lbl": "L"
   },
   {
    "class": "Ninja Boy",
@@ -1380,9 +1380,9 @@
    "map": true,
    "mo": [
     0,
-    12
+    15
    ],
-   "lbl": "M"
+   "lbl": "P"
   },
   {
    "class": "Kindler",
@@ -1457,9 +1457,9 @@
    "map": true,
    "mo": [
     0,
-    11
+    14
    ],
-   "lbl": "L"
+   "lbl": "O"
   },
   {
    "class": "Ninja Boy",
@@ -2289,9 +2289,9 @@
    "map": true,
    "mo": [
     0,
-    14
+    12
    ],
-   "lbl": "O"
+   "lbl": "M"
   },
   {
    "class": "Aqua Admin",
@@ -2365,9 +2365,9 @@
    "map": true,
    "mo": [
     0,
-    15
+    13
    ],
-   "lbl": "P"
+   "lbl": "N"
   }
  ],
  "mapCount": 3,

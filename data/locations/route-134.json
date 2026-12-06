@@ -155,9 +155,9 @@
    "map": true,
    "mo": [
     0,
-    7
+    8
    ],
-   "lbl": "H"
+   "lbl": "I"
   },
   {
    "class": "Swimmer♀",
@@ -230,9 +230,9 @@
    "map": true,
    "mo": [
     0,
-    8
+    7
    ],
-   "lbl": "I"
+   "lbl": "H"
   },
   {
    "class": "Battle Girl",
@@ -307,9 +307,9 @@
    "map": true,
    "mo": [
     0,
-    6
+    5
    ],
-   "lbl": "G"
+   "lbl": "F"
   },
   {
    "class": "Swimmer♂",
@@ -352,9 +352,9 @@
    "map": true,
    "mo": [
     0,
-    5
+    6
    ],
-   "lbl": "F"
+   "lbl": "G"
   },
   {
    "class": "Black Belt",
@@ -596,9 +596,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    1
    ],
-   "lbl": "A"
+   "lbl": "B"
   },
   {
    "class": "Sailor",
@@ -673,9 +673,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    0
    ],
-   "lbl": "B"
+   "lbl": "A"
   }
  ],
  "mapCount": 2,

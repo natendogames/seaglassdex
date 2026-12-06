@@ -97,9 +97,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    0
    ],
-   "lbl": "2"
+   "lbl": "1"
   },
   {
    "id": "item-house-1-tm31",
@@ -121,9 +121,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    1
    ],
-   "lbl": "1"
+   "lbl": "2"
   }
  ],
  "trainers": [
@@ -660,9 +660,9 @@
    "map": true,
    "mo": [
     0,
-    4
+    7
    ],
-   "lbl": "E"
+   "lbl": "H"
   },
   {
    "class": "Beauty",
@@ -705,9 +705,9 @@
    "map": true,
    "mo": [
     0,
-    6
+    5
    ],
-   "lbl": "G"
+   "lbl": "F"
   },
   {
    "class": "Beauty",
@@ -809,9 +809,9 @@
    "map": true,
    "mo": [
     0,
-    5
+    4
    ],
-   "lbl": "F"
+   "lbl": "E"
   },
   {
    "class": "Lass",
@@ -884,9 +884,9 @@
    "map": true,
    "mo": [
     0,
-    7
+    8
    ],
-   "lbl": "H"
+   "lbl": "I"
   },
   {
    "class": "Lady",
@@ -934,9 +934,9 @@
    "map": true,
    "mo": [
     0,
-    9
+    6
    ],
-   "lbl": "J"
+   "lbl": "G"
   },
   {
    "class": "Beauty",
@@ -1011,9 +1011,9 @@
    "map": true,
    "mo": [
     0,
-    8
+    9
    ],
-   "lbl": "I"
+   "lbl": "J"
   }
  ],
  "mapCount": 5,

@@ -288,9 +288,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    3
    ],
-   "lbl": "C"
+   "lbl": "D"
   },
   {
    "class": "Expert",
@@ -365,9 +365,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    2
    ],
-   "lbl": "D"
+   "lbl": "C"
   },
   {
    "class": "Cool Trainer",
@@ -522,9 +522,9 @@
    "map": true,
    "mo": [
     0,
-    5
+    6
    ],
-   "lbl": "F"
+   "lbl": "G"
   },
   {
    "class": "Bird Keeper",
@@ -568,9 +568,9 @@
    "map": true,
    "mo": [
     0,
-    6
+    5
    ],
-   "lbl": "G"
+   "lbl": "F"
   }
  ],
  "mapCount": 1,

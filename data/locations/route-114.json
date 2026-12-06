@@ -346,9 +346,9 @@
    "map": true,
    "mo": [
     0,
-    10
+    9
    ],
-   "lbl": "K"
+   "lbl": "J"
   },
   {
    "class": "Hiker",
@@ -422,9 +422,9 @@
    "map": true,
    "mo": [
     0,
-    9
+    10
    ],
-   "lbl": "J"
+   "lbl": "K"
   },
   {
    "class": "Hiker",

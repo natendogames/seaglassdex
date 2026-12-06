@@ -572,9 +572,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    5
    ],
-   "lbl": "D"
+   "lbl": "F"
   },
   {
    "class": "Battle Girl",
@@ -690,9 +690,9 @@
    "map": true,
    "mo": [
     0,
-    4
+    3
    ],
-   "lbl": "E"
+   "lbl": "D"
   },
   {
    "class": "Parasol Lady",
@@ -735,9 +735,9 @@
    "map": true,
    "mo": [
     0,
-    5
+    4
    ],
-   "lbl": "F"
+   "lbl": "E"
   },
   {
    "class": "Cool Trainer",
@@ -892,9 +892,9 @@
    "map": true,
    "mo": [
     0,
-    8
+    9
    ],
-   "lbl": "I"
+   "lbl": "J"
   },
   {
    "class": "Pokémon Ranger",
@@ -1002,9 +1002,9 @@
    "map": true,
    "mo": [
     0,
-    9
+    8
    ],
-   "lbl": "J"
+   "lbl": "I"
   },
   {
    "class": "Ruin Maniac",
