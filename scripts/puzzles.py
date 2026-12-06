@@ -249,6 +249,7 @@ def solve_all(world, name, items, order_start=None, people=()):
     goals = []  # (label, stand tiles, kind)
     for w in warps:
         if w in f.pads: continue  # (a pad is a way across, not a way out)
+        if name.startswith('Route110_TrickHousePuzzle') and not any(e.get('dest_map') == 'MAP_ROUTE110_TRICK_HOUSE_END' for e in m.get('warp_events') or [] if (e.get('x'), e.get('y')) == w): continue  # (a Trick House room: the way on is its end door)
         # a doorway you can't stand on (the Trick House's end door): you stop beside it and step in
         stand = {w} if f.open(*w) else {(w[0] + dx, w[1] + dy) for dx, dy in DIRS.values() if f.inside(w[0] + dx, w[1] + dy) and f.open(w[0] + dx, w[1] + dy)}
         goals.append(('the way out at', stand, 'exit', w))
@@ -258,7 +259,11 @@ def solve_all(world, name, items, order_start=None, people=()):
     for it in people:  # trainers stand still, so you stop next to them
         st = {(it['x'] + dx, it['y'] + dy) for dx, dy in DIRS.values()}
         goals.append((it['name'], {t for t in st if f.inside(*t) and f.open(*t)}, 'trainer', (it['x'], it['y'])))
-    if f.boulders: out += boulder_puzzles(world, name, f, starts, goals)
+    if f.boulders:
+        room = name.startswith('Route110_TrickHousePuzzle')  # (a Trick House room: its end door only opens after you read the scroll)
+        scroll = next(((e['x'], e['y']) for e in m.get('bg_events') or [] if e.get('type') == 'sign' and isinstance(e.get('x'), int)), None) if room else None
+        also = {w: [{(scroll[0] + dx, scroll[1] + dy) for dx, dy in DIRS.values() if f.inside(scroll[0] + dx, scroll[1] + dy)}] for w in warps} if scroll else None
+        out += boulder_puzzles(world, name, f, starts, goals, cap=200000 if room else 2500, also=also, scroll=scroll)
     out += pad_puzzles(world, name, f, starts, goals)
     if kinds & {'ice', 'spin'}:
         kind = 'ice' if 'ice' in kinds else 'spin'
@@ -409,11 +414,11 @@ def switch_tiles(world, name, f):
         out[(e['x'], e['y'])] = [(int(a), int(b)) for a, b in re.findall(r'setmetatile\s+(\d+),\s*(\d+),\s*\w+,\s*0\b', body)]
     return out
 
-def boulder_puzzles(world, name, f, starts, goals, cap=2500):
+def boulder_puzzles(world, name, f, starts, goals, cap=2500, also=None, scroll=None):
     """Shortest push sequences to reach what you can't walk to. A boulder moves one tile when you walk into it, if the
     tile beyond is free (a wall, another boulder, a person, a door or a ledge stops it); in FireRed/LeafGreen one pushed
     into a hole (MB_FALL_WARP) drops out of the room, and one pushed onto a floor switch opens its barrier."""
-    if len(f.boulders) > 9: return []
+    if len(f.boulders) > (11 if cap > 2500 else 9): return []
     sw = switch_tiles(world, name, f)
     walls = lambda x, y: not f.inside(x, y) or f.coll(x, y) or (x, y) in f.block - set(f.boulders)
     def elev(x, y): return f.cells[y * f.w + x][1]
@@ -429,7 +434,7 @@ def boulder_puzzles(world, name, f, starts, goals, cap=2500):
         c = f.cells[y * f.w + x][2]
         return c not in f.surf and c not in f.world.jump
     out = []
-    for s in starts[:6]:
+    for s in starts[:1 if cap > 2500 else 6]:
         init = (frozenset(f.boulders), frozenset())
         def region(state, src):
             bl, opened = state
@@ -447,15 +452,17 @@ def boulder_puzzles(world, name, f, starts, goals, cap=2500):
         parent, key0 = {}, (init, canon(r0))
         parent[key0] = None
         q, found, n = collections.deque([(init, s, r0)]), {}, 0
+        also = also or {}
+        def seen_all(reg, gp): return all(any(t in reg for t in g) for g in also.get(gp, []))  # (a door that stays shut until its scroll is read)
         for label, stand, gk, gp in goals:  # what you can already walk to needs no pushing: no route for it
-            if any(t in r0 for t in stand | ({gp} if gk == 'exit' else set())): found[gp] = None
+            if any(t in r0 for t in stand | ({gp} if gk == 'exit' else set())) and seen_all(r0, gp): found[gp] = None
         while q and n < cap:
             state, pos, reg = q.popleft(); n += 1
             k = (state, canon(reg))
             for label, stand, gk, gp in goals:
                 if gp in found or gp == s: continue
                 hit = [t for t in stand | ({gp} if gk == 'exit' else set()) if t in reg]
-                if hit: found[gp] = (k, label, gk, hit[0])
+                if hit and seen_all(reg, gp): found[gp] = (k, label, gk, hit[0])
             if len(found) == len(goals): break
             bl, opened = state
             for b in bl:
@@ -485,7 +492,9 @@ def boulder_puzzles(world, name, f, starts, goals, cap=2500):
             if any(o['to'] == list(gp) for o in out): continue
             out.append({'kind': 'boulder', 'from': list(s), 'to': list(gp), 'goal': gk, 'name': label if gk != 'exit' else None,
                         'pushes': [{'boulder': list(b), 'dir': d, 'by': list(st), 'to': list(de), 'hole': h} for b, d, st, de, h in steps],
-                        'path': [list(s), list(end)], 'steps': push_text(steps)})
+                        'path': [list(s), list(end)],
+                        'steps': push_text(steps) + ([f"Walk to the scroll on the wall at {scroll[0]},{scroll[1]}, face it and press A to read it (it unlocks the door)"] if scroll and gk == 'exit' else [])
+                                 + ([f"Face {WORD[next(d for d, (dx, dy) in DIRS.items() if (end[0] + dx, end[1] + dy) == gp)]} and press A at the door"] if gk == 'exit' and end != gp else [])})
     return out[:6]
 
 def push_text(steps):
