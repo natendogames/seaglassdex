@@ -136,6 +136,15 @@ const ARROW = { '→': 'R', '←': 'L', '↑': 'U', '↓': 'D' };
             if (t === 'k' || t === 't') seen.add(key);
             if (t === 't') thinSteps++;
           });
+          if (p.kind === 'maze') {  // a tree on the way is cut (and said so), nothing else stands in the way
+            const cuts = new Set((p.cuts || []).map(t => t.join(',')));
+            P.forEach((q, k) => {
+              if (!k) return;
+              const o = (m.objects || []).find(o => o[0] === q[0] && o[1] === q[1] && o[2] !== 'wander');
+              if (o && (o[2] !== 'cut' || !cuts.has(q.join(',')))) fail(`${tag}: step ${k} walks into ${o[2]} at ${q}`);
+            });
+            if ((p.cuts || []).some(t => !p.steps.some(x => x.includes(`Cut the tree at ${t[0]},${t[1]} `)))) fail(`${tag}: a tree on the route isn't mentioned`);
+          }
           if (p.kind === 'cracked' && !/Mach Bike/.test(p.steps[0])) fail(`${tag}: no Mach Bike step`);
           if (p.kind === 'cracked' && ![...seen].length) fail(`${tag}: no cracked floor on the route`);
           if (p.kind === 'cracked') {
