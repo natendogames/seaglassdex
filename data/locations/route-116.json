@@ -89,9 +89,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    3
    ],
-   "lbl": "2"
+   "lbl": "4"
   },
   {
    "id": "outside-repel",
@@ -141,9 +141,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    1
    ],
-   "lbl": "4"
+   "lbl": "2"
   },
   {
    "id": "hidden-outside-super-potion",
@@ -384,9 +384,9 @@
    "map": true,
    "mo": [
     0,
-    7
+    3
    ],
-   "lbl": "H"
+   "lbl": "D"
   },
   {
    "class": "Youngster",
@@ -453,9 +453,9 @@
    "map": true,
    "mo": [
     0,
-    8
+    4
    ],
-   "lbl": "I"
+   "lbl": "E"
   },
   {
    "class": "Hiker",
@@ -592,9 +592,9 @@
    "map": true,
    "mo": [
     0,
-    4
+    5
    ],
-   "lbl": "E"
+   "lbl": "F"
   },
   {
    "class": "School Kid",
@@ -635,9 +635,9 @@
    "map": true,
    "mo": [
     0,
-    6
+    8
    ],
-   "lbl": "G"
+   "lbl": "I"
   },
   {
    "class": "Lass",
@@ -679,9 +679,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    7
    ],
-   "lbl": "D"
+   "lbl": "H"
   },
   {
    "class": "Rich Boy",
@@ -748,9 +748,9 @@
    "map": true,
    "mo": [
     0,
-    5
+    6
    ],
-   "lbl": "F"
+   "lbl": "G"
   }
  ],
  "mapCount": 1,

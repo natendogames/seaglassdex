@@ -166,9 +166,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    11
    ],
-   "lbl": "3"
+   "lbl": "12"
   },
   {
    "id": "outside-ultra-ball",
@@ -178,9 +178,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    1
    ],
-   "lbl": "4"
+   "lbl": "2"
   },
   {
    "id": "outside-elixir",
@@ -190,9 +190,9 @@
    "map": true,
    "mo": [
     0,
-    6
+    7
    ],
-   "lbl": "7"
+   "lbl": "8"
   },
   {
    "id": "outside-pp-up",
@@ -202,9 +202,9 @@
    "map": true,
    "mo": [
     0,
-    4
+    10
    ],
-   "lbl": "5"
+   "lbl": "11"
   },
   {
    "id": "outside-revival-herb",
@@ -214,37 +214,13 @@
    "map": true,
    "mo": [
     0,
-    5
+    9
    ],
-   "lbl": "6"
+   "lbl": "10"
   },
   {
    "id": "hidden-outside-super-repel",
    "name": "Super Repel",
-   "hidden": true,
-   "where": "Outside",
-   "map": true,
-   "mo": [
-    0,
-    7
-   ],
-   "lbl": "8"
-  },
-  {
-   "id": "hidden-outside-revive",
-   "name": "Revive",
-   "hidden": true,
-   "where": "Outside",
-   "map": true,
-   "mo": [
-    0,
-    1
-   ],
-   "lbl": "2"
-  },
-  {
-   "id": "hidden-outside-hyper-potion",
-   "name": "Hyper Potion",
    "hidden": true,
    "where": "Outside",
    "map": true,
@@ -255,6 +231,30 @@
    "lbl": "9"
   },
   {
+   "id": "hidden-outside-revive",
+   "name": "Revive",
+   "hidden": true,
+   "where": "Outside",
+   "map": true,
+   "mo": [
+    0,
+    2
+   ],
+   "lbl": "3"
+  },
+  {
+   "id": "hidden-outside-hyper-potion",
+   "name": "Hyper Potion",
+   "hidden": true,
+   "where": "Outside",
+   "map": true,
+   "mo": [
+    0,
+    6
+   ],
+   "lbl": "7"
+  },
+  {
    "id": "hidden-outside-pp-up",
    "name": "PP Up",
    "hidden": true,
@@ -262,9 +262,9 @@
    "map": true,
    "mo": [
     0,
-    10
+    4
    ],
-   "lbl": "11"
+   "lbl": "5"
   },
   {
    "id": "hidden-outside-rare-candy",
@@ -274,9 +274,9 @@
    "map": true,
    "mo": [
     0,
-    11
+    5
    ],
-   "lbl": "12"
+   "lbl": "6"
   }
  ],
  "gifts": [
@@ -288,9 +288,9 @@
    "map": true,
    "mo": [
     0,
-    9
+    3
    ],
-   "lbl": "10"
+   "lbl": "4"
   },
   {
    "id": "item-berry-master-s-house-spelon-berry",
@@ -533,9 +533,9 @@
    "map": true,
    "mo": [
     0,
-    8
+    10
    ],
-   "lbl": "I"
+   "lbl": "K"
   },
   {
    "class": "Bird Keeper",
@@ -608,9 +608,9 @@
    "map": true,
    "mo": [
     0,
-    7
+    11
    ],
-   "lbl": "H"
+   "lbl": "L"
   },
   {
    "class": "Cool Trainer",
@@ -779,9 +779,9 @@
    "map": true,
    "mo": [
     0,
-    6
+    13
    ],
-   "lbl": "G"
+   "lbl": "N"
   },
   {
    "class": "Psychic",
@@ -853,9 +853,9 @@
    "map": true,
    "mo": [
     0,
-    5
+    12
    ],
-   "lbl": "F"
+   "lbl": "M"
   },
   {
    "class": "Expert",
@@ -930,9 +930,9 @@
    "map": true,
    "mo": [
     0,
-    4
+    14
    ],
-   "lbl": "E"
+   "lbl": "O"
   },
   {
    "class": "Twins",
@@ -1218,9 +1218,9 @@
    "map": true,
    "mo": [
     0,
-    14
+    6
    ],
-   "lbl": "O"
+   "lbl": "G"
   },
   {
    "class": "Ninja Boy",
@@ -1263,9 +1263,9 @@
    "map": true,
    "mo": [
     0,
-    13
+    5
    ],
-   "lbl": "N"
+   "lbl": "F"
   },
   {
    "class": "Psychic",
@@ -1307,9 +1307,9 @@
    "map": true,
    "mo": [
     0,
-    12
+    4
    ],
-   "lbl": "M"
+   "lbl": "E"
   },
   {
    "class": "Collector",
@@ -1383,9 +1383,9 @@
    "map": true,
    "mo": [
     0,
-    10
+    7
    ],
-   "lbl": "K"
+   "lbl": "H"
   },
   {
    "class": "Hex Maniac",
@@ -1459,9 +1459,9 @@
    "map": true,
    "mo": [
     0,
-    11
+    8
    ],
-   "lbl": "L"
+   "lbl": "I"
   }
  ],
  "mapCount": 2,

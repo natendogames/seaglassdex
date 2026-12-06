@@ -75,9 +75,9 @@
    "map": true,
    "mo": [
     0,
-    4
+    1
    ],
-   "lbl": "5"
+   "lbl": "2"
   },
   {
    "id": "hidden-outside-heart-scale",
@@ -87,9 +87,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    2
    ],
-   "lbl": "2"
+   "lbl": "3"
   },
   {
    "id": "hidden-outside-pp-up",
@@ -111,9 +111,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    4
    ],
-   "lbl": "4"
+   "lbl": "5"
   }
  ],
  "gifts": [
@@ -137,9 +137,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    3
    ],
-   "lbl": "3"
+   "lbl": "4"
   }
  ],
  "trainers": [

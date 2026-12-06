@@ -435,9 +435,9 @@
    "map": true,
    "mo": [
     0,
-    6
+    7
    ],
-   "lbl": "7"
+   "lbl": "8"
   },
   {
    "id": "low-tide-ice-room-never-melt-ice",
@@ -447,9 +447,9 @@
    "map": true,
    "mo": [
     0,
-    7
+    6
    ],
-   "lbl": "8"
+   "lbl": "7"
   },
   {
    "id": "low-tide-inner-room-rare-candy",
@@ -471,9 +471,9 @@
    "map": true,
    "mo": [
     0,
-    5
+    2
    ],
-   "lbl": "6"
+   "lbl": "3"
   }
  ],
  "gifts": [
@@ -509,9 +509,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    3
    ],
-   "lbl": "2"
+   "lbl": "4"
   },
   {
    "id": "item-low-tide-lower-room-shoal-salt",
@@ -521,9 +521,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    5
    ],
-   "lbl": "3"
+   "lbl": "6"
   },
   {
    "id": "item-low-tide-lower-room-focus-band",
@@ -533,9 +533,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    4
    ],
-   "lbl": "4"
+   "lbl": "5"
   },
   {
    "id": "item-low-tide-stairs-room-shoal-salt",
@@ -545,9 +545,9 @@
    "map": true,
    "mo": [
     0,
-    4
+    1
    ],
-   "lbl": "5"
+   "lbl": "2"
   }
  ],
  "trainers": [],

@@ -108,9 +108,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    2
    ],
-   "lbl": "1"
+   "lbl": "3"
   },
   {
    "id": "outside-hyper-potion",
@@ -132,9 +132,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    0
    ],
-   "lbl": "3"
+   "lbl": "1"
   },
   {
    "id": "hidden-outside-tm32",
@@ -248,9 +248,9 @@
    "map": true,
    "mo": [
     0,
-    0
+    2
    ],
-   "lbl": "A"
+   "lbl": "C"
   },
   {
    "class": "Ninja Boy",
@@ -324,9 +324,9 @@
    "map": true,
    "mo": [
     0,
-    1
+    0
    ],
-   "lbl": "B"
+   "lbl": "A"
   },
   {
    "class": "Camper",
@@ -400,9 +400,9 @@
    "map": true,
    "mo": [
     0,
-    2
+    1
    ],
-   "lbl": "C"
+   "lbl": "B"
   },
   {
    "class": "Youngster",

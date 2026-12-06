@@ -64,9 +64,9 @@
    "map": true,
    "mo": [
     0,
-    3
+    4
    ],
-   "lbl": "4"
+   "lbl": "5"
   },
   {
    "id": "hidden-b1f-protein",
@@ -76,9 +76,9 @@
    "map": true,
    "mo": [
     0,
-    4
+    3
    ],
-   "lbl": "5"
+   "lbl": "4"
   },
   {
    "id": "hidden-b1f-iron",
