@@ -244,6 +244,7 @@ def solve_all(world, name, items, order_start=None, people=()):
     warps = sorted(f.allwarps)
     starts = ([order_start] if order_start else []) + [w for w in warps if w != order_start]
     if re.fullmatch(r'Route110_TrickHousePuzzle[16]', name): return maze_puzzles(world, name, f, starts, items, people)
+    if re.fullmatch(r'Route110_TrickHousePuzzle[23]', name): return button_puzzles(world, name, f, starts, items, people)
     if not kinds & {'ice', 'spin', 'thin', 'cracked'} and not f.boulders and not f.pads: return []
     out = []
     goals = []  # (label, stand tiles, kind)
@@ -363,6 +364,119 @@ def maze_puzzles(world, name, f, starts, items, people):
         if gk == 'exit': steps.append(f"Face {face(end, pos)} and press A at the door")
         out.append({'kind': 'maze', 'from': list(s), 'to': list(pos), 'goal': gk, 'name': label, 'path': [list(t) for t in pth], 'steps': steps,
                     'cuts': [list(t) for t in pth if t in trees]})
+    return out
+
+def room_script(world, name):
+    """A map's scripts.inc as {label: [command lines]} (comments dropped)."""
+    import os
+    file = world.P('data/maps', name, 'scripts.inc')
+    text = open(file, encoding='utf-8').read() if os.path.exists(file) else ''
+    labels, cur = {}, None
+    for raw in text.splitlines():
+        line = raw.split('@')[0].rstrip()
+        m = re.match(r'^(\w+):+\s*$', line)
+        if m: cur = labels.setdefault(m.group(1), []); continue
+        if cur is not None and line.strip() and not line.strip().startswith('.'): cur.append(line.strip())
+    return labels
+
+def run_script(labels, label, vars, over, depth=0):
+    """Run the part of a Trick House script that matters for walking: setvar, call/goto (also the _if_eq/_if_ne forms),
+    setmetatile (the tile's collision becomes 1 for TRUE, 0 for FALSE). vars/over are changed in place."""
+    if depth > 30: return
+    for line in labels.get(label, []):
+        w = re.split(r'[,\s]+', line)
+        op = w[0]
+        if op == 'setvar' and w[1].startswith('VAR_TEMP'): vars[w[1]] = int(w[2])
+        elif op == 'setmetatile':
+            over[(int(w[1]), int(w[2]))] = 1 if w[4] == 'TRUE' else 0
+        elif op in ('call', 'goto'):
+            run_script(labels, w[1], vars, over, depth + 1)
+            if op == 'goto': return
+        elif op in ('call_if_eq', 'call_if_ne', 'goto_if_eq', 'goto_if_ne'):
+            have = vars.get(w[1], 0)
+            if (op.endswith('eq') and have == int(w[2])) or (op.endswith('ne') and have != int(w[2])):
+                run_script(labels, w[3], vars, over, depth + 1)
+                if op.startswith('goto'): return
+        elif op in ('return', 'end', 'releaseall', 'release'):
+            if op in ('return', 'end'): return
+
+def button_puzzles(world, name, f, starts, items, people):
+    """Trick House rooms 2 and 3: floor buttons (coord triggers) that open or swing doors. The search walks through every state
+    of the room (where you stand, the room's temporary variables, which door tiles are open) by running the real scripts:
+    the map's OnTransition and OnResume ones when you come in, and a button's script when you step on it."""
+    m = world.maps[name]
+    labels = room_script(world, name)
+    rocks = {(e['x'], e['y']) for e in m.get('object_events') or [] if 'BREAKABLE_ROCK' in str(e.get('graphics_id')) and isinstance(e.get('x'), int)}
+    trig = {(e['x'], e['y']): e for e in m.get('coord_events') or [] if e.get('type') == 'trigger' and isinstance(e.get('x'), int)}
+    base = lambda x, y: f.inside(x, y) and not (f.coll(x, y) or ((x, y) in f.block and (x, y) not in rocks)) and f.cells[y * f.w + x][2] not in f.surf and f.kind(x, y) != 'hole'
+    s = starts[0] if starts else None
+    if not s: return []
+    vars0, over0 = {}, {}
+    run_script(labels, name + '_OnTransition', vars0, over0)
+    run_script(labels, name + '_OnResume', vars0, over0)
+    def passable(x, y, over):
+        if not f.inside(x, y) or (x, y) in f.block and (x, y) not in rocks or f.cells[y * f.w + x][2] in f.surf or f.kind(x, y) == 'hole': return False
+        return not (over[(x, y)] if (x, y) in over else f.coll(x, y))
+    def key(pos, vars, over): return (pos, tuple(sorted(vars.items())), tuple(sorted(over.items())))
+    def search(start, targets, cap=400000):
+        """Shortest walk from a state to any tile of `targets`: [(tile, pressed button or None)], and the final state."""
+        k0 = key(*start)
+        prev, q, n = {k0: None}, collections.deque([start]), 0
+        while q and n < cap:
+            pos, vars, over = q.popleft(); n += 1
+            k = key(pos, vars, over)
+            if pos in targets and k != k0 or (pos in targets and not prev[k]):
+                if pos in targets:
+                    out, kk = [], k
+                    while prev[kk]: kk, step = prev[kk][0], prev[kk][1]; out.append(step)
+                    return out[::-1], (pos, vars, over)
+            for dx, dy in DIRS.values():
+                np_ = (pos[0] + dx, pos[1] + dy)
+                if not passable(*np_, over) or np_ in f.allwarps: continue
+                nv, no, pressed = dict(vars), dict(over), None
+                t = trig.get(np_)
+                if t and nv.get(str(t.get('var')), 0) == int(str(t.get('var_value', 0)), 0):
+                    run_script(labels, str(t.get('script')), nv, no); pressed = np_
+                k2 = key(np_, nv, no)
+                if k2 in prev: continue
+                prev[k2] = (k, (np_, pressed, tuple(sorted(no.items()))))
+                q.append((np_, nv, no))
+        return None, None
+    scroll = next(((e['x'], e['y']) for e in m.get('bg_events') or [] if e.get('type') == 'sign' and isinstance(e.get('x'), int)), None)
+    near = lambda p: {(p[0] + dx, p[1] + dy) for dx, dy in DIRS.values()}
+    goals = [(w, 'exit', None) for w in sorted(f.allwarps) if w != s and not passable(*w, over0)]
+    for k, lst in (('item', items), ('trainer', people)):
+        for it in lst: goals.append(((it['x'], it['y']), k, it['name']))
+    out = []
+    start = (s, vars0, over0)
+    for pos, gk, label in goals:
+        legs, st, cur = [], start, None
+        stops = ([('scroll', near(scroll))] if gk == 'exit' and scroll else []) + [('goal', near(pos))]
+        ok_ = True
+        for tag, tg in stops:
+            path, nxt = search(st, tg)
+            if path is None: ok_ = False; break
+            legs.append((tag, path)); st = nxt
+        if not ok_ or not any(p for _, p in legs): continue
+        tiles, press, opens, here, cut = [s], [], set(), s, set()
+        steps, seg = [], [s]
+        def flush():
+            nonlocal seg
+            if len(seg) > 1: steps.extend(walk_runs(seg))
+            seg = [seg[-1]]
+        for tag, path in legs:
+            for tile, pressed, over_now in path:
+                if tile in rocks and tile not in cut:
+                    flush(); cut.add(tile); steps.append(f"Smash the rock at {tile[0]},{tile[1]} (face it and press A)")
+                if any(o == (tile[0], tile[1]) and v == 0 and f.coll(*tile) for o, v in over_now): opens.add(tile)
+                seg.append(tile); tiles.append(tile)
+                if pressed:
+                    flush(); steps.append(f"Step on the button at {tile[0]},{tile[1]}: the doors change"); press.append(tile)
+            flush()
+            if tag == 'scroll': steps.append(f"Face {WORD[next(d for d, (dx, dy) in DIRS.items() if (tiles[-1][0] + dx, tiles[-1][1] + dy) == scroll)]} and press A to read the scroll on the wall (it unlocks the door)")
+        if gk == 'exit': steps.append(f"Face {WORD[next(d for d, (dx, dy) in DIRS.items() if (tiles[-1][0] + dx, tiles[-1][1] + dy) == pos)]} and press A at the door")
+        out.append({'kind': 'buttons', 'from': list(s), 'to': list(pos), 'goal': gk, 'name': label, 'path': [list(t) for t in tiles], 'steps': steps,
+                    'presses': [list(t) for t in press], 'opens': sorted(list(t) for t in opens), 'cuts': [list(t) for t in cut]})
     return out
 
 def thin_ice(world, name, f, starts):
