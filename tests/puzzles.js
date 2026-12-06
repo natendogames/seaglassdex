@@ -44,7 +44,8 @@ const ARROW = { '→': 'R', '←': 'L', '↑': 'U', '↓': 'D' };
             if (isDoor(b) && !J.has(k) && k < P.length - 1 && !(p.warps || []).every(([x, y]) => x !== b[0] || y !== b[1])) fail(`${tag}: step ${k} walks onto a warp pad at ${b} without using it`);
           }
           const e = P[P.length - 1];
-          if (p.goal === 'exit' ? (e[0] !== p.to[0] || e[1] !== p.to[1]) : Math.abs(e[0] - p.to[0]) + Math.abs(e[1] - p.to[1]) !== 1) fail(`${tag}: doesn't finish at the goal`);
+          const beside = p.goal === 'exit' && !open(p.to[0], p.to[1]) && Math.abs(e[0] - p.to[0]) + Math.abs(e[1] - p.to[1]) === 1 && /^Face (up|down|left|right) and press A at the door$/.test(p.steps[p.steps.length - 1]);  // (the Trick House's end door is opened with A)
+          if (p.goal === 'exit' ? (e[0] !== p.to[0] || e[1] !== p.to[1]) && !beside : Math.abs(e[0] - p.to[0]) + Math.abs(e[1] - p.to[1]) !== 1) fail(`${tag}: doesn't finish at the goal`);
           if (!p.steps.length) fail(`${tag}: no written steps`);
           return;
         }

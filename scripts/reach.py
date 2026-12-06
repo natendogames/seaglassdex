@@ -106,20 +106,23 @@ class World:
     def grid(self, name):
         """(width, height, cells) where a cell is (collision, elevation, behaviour)."""
         if name in self.grids: return self.grids[name]
+        if not hasattr(self, 'metatiles'): self.metatiles = {}
         lay = self.layouts.get(self.layout_always(name)) or self.layouts.get(self.maps[name]['layout'])  # (a swapped-in layout the dump doesn't have: the map's own)
         if not lay: self.grids[name] = None; return None
         w, h = lay['width'], lay['height']
         raw = open(self.P(lay['blockdata_filepath']), 'rb').read()
         prim, sec = self._attrs(lay['primary_tileset']), self._attrs(lay['secondary_tileset'])
-        cells = []
+        cells, ids = [], []
         for i in range(0, w * h * 2, 2):
             v = int.from_bytes(raw[i:i + 2], 'little')
             mid = v & 0x3FF
+            ids.append(mid)
             a = prim if mid < self.num_primary else sec
             j = mid if mid < self.num_primary else mid - self.num_primary
             cells.append(((v >> 10) & 3, v >> 12, a[j] if j < len(a) else 0))
         g = (w, h, cells)
         self.grids[name] = g
+        self.metatiles[name] = ids  # the layout's metatile ids (the Trick House's statue arrows are read from them)
         return g
 
     # ---------- the search ----------

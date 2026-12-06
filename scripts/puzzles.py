@@ -243,6 +243,7 @@ def solve_all(world, name, items, order_start=None, people=()):
     m = world.maps[name]
     warps = sorted(f.allwarps)
     starts = ([order_start] if order_start else []) + [w for w in warps if w != order_start]
+    if name == 'Route110_TrickHousePuzzle7': return statue_puzzles(world, name, f, starts, items, people)
     if re.fullmatch(r'Route110_TrickHousePuzzle[16]', name): return maze_puzzles(world, name, f, starts, items, people)
     if re.fullmatch(r'Route110_TrickHousePuzzle[23]', name): return button_puzzles(world, name, f, starts, items, people)
     if not kinds & {'ice', 'spin', 'thin', 'cracked'} and not f.boulders and not f.pads: return []
@@ -477,6 +478,103 @@ def button_puzzles(world, name, f, starts, items, people):
         if gk == 'exit': steps.append(f"Face {WORD[next(d for d, (dx, dy) in DIRS.items() if (tiles[-1][0] + dx, tiles[-1][1] + dy) == pos)]} and press A at the door")
         out.append({'kind': 'buttons', 'from': list(s), 'to': list(pos), 'goal': gk, 'name': label, 'path': [list(t) for t in tiles], 'steps': steps,
                     'presses': [list(t) for t in press], 'opens': sorted(list(t) for t in opens), 'cuts': [list(t) for t in cut]})
+    return out
+
+def statue_puzzles(world, name, f, starts, items, people):
+    """Trick House room 7 (and the same system in Mossdeep Gym): four colour buttons, each shifting every object that stands on
+    an arrow of its colour one tile the way the arrow points (src/rotating_tile_puzzle.c MoveRotatingTileObjects), statues and
+    people alike, wherever they are, with no check for what is in the way. The search tracks where those objects are, and
+    walks through the warp pads, to the scroll and the end door, each item and each trainer that stays put."""
+    m = world.maps[name]
+    ids = getattr(world, 'metatiles', {}).get(name)
+    if not ids: return []
+    START, W = 0x298, 8  # METATILE_TrickHousePuzzle_Arrow_YellowOnWhite_Right; METATILE_ROW_WIDTH
+    arrow = lambda x, y: ((ids[y * f.w + x] - START) // W, (ids[y * f.w + x] - START) % W) if f.inside(x, y) and ids[y * f.w + x] >= START else (None, None)
+    objs = [e for e in m.get('object_events') or [] if isinstance(e.get('x'), int)]
+    mobile = [(e['x'], e['y']) for e in objs if 0 <= (arrow(e['x'], e['y'])[0] if arrow(e['x'], e['y'])[0] is not None else -1) < 4 and arrow(e['x'], e['y'])[1] < 4]
+    # the button order is by colour: yellow 0, blue 1, green 2, purple 3
+    order = {'Yellow': 0, 'Blue': 1, 'Green': 2, 'Purple': 3}
+    buttons = {(e['x'], e['y']): order[next(k for k in order if k in str(e.get('script')))] for e in m.get('coord_events') or [] if e.get('type') == 'trigger' and isinstance(e.get('x'), int) and any(k in str(e.get('script')) for k in order)}
+    DXY = [(1, 0), (0, 1), (-1, 0), (0, -1)]  # right, down, left, up
+    static = f.block - set(mobile)
+    def base(x, y):
+        return f.inside(x, y) and not f.coll(x, y) and f.cells[y * f.w + x][2] not in f.surf and f.kind(x, y) != 'hole'
+    def press(objs_at, colour):
+        out = []
+        for (x, y) in objs_at:
+            row, num = arrow(x, y)
+            if row == colour and num is not None and num < 4: out.append((x + DXY[num][0], y + DXY[num][1]))
+            else: out.append((x, y))
+        return tuple(out)
+    s = starts[0] if starts else None
+    if not s: return []
+    near = lambda p: {(p[0] + dx, p[1] + dy) for dx, dy in DIRS.values()}
+    def search(start, targets, cap=600000):
+        """Fewest steps, with a button press costing as much as a long walk: a room is solved with as few presses as it can be."""
+        import heapq
+        best, prev, heap, n, tick = {start: 0}, {start: None}, [(0, 0, start)], 0, 0
+        while heap and n < cap:
+            cost, _, st = heapq.heappop(heap); n += 1
+            if cost > best.get(st, 1e9): continue
+            pos, mob = st
+            if pos in targets:
+                out, k = [], st
+                while prev[k]: k, step = prev[k][0], prev[k][1]; out.append(step)
+                return out[::-1], st
+            occ = static | set(mob)
+            for dx, dy in DIRS.values():
+                nxt = (pos[0] + dx, pos[1] + dy)
+                if not base(*nxt) or nxt in occ: continue
+                if nxt in f.warps and nxt not in f.pads: continue
+                land = f.pads.get(nxt)
+                dest = land if land else nxt
+                if land and (not base(*land) or land in occ) and land not in f.allwarps: continue
+                nm, pressed = mob, None
+                if not land and nxt in buttons:
+                    nm = press(mob, buttons[nxt]); pressed = nxt
+                    if nxt in nm: continue  # a statue shifted onto you
+                st2 = (dest, nm)
+                c2 = cost + 1 + (60 if pressed else 0)
+                if c2 >= best.get(st2, 1e9): continue
+                best[st2] = c2; prev[st2] = (st, (dest, nxt if land else None, pressed, nm))
+                tick += 1; heapq.heappush(heap, (c2, tick, st2))
+        return None, None
+    scroll = next(((e['x'], e['y']) for e in m.get('bg_events') or [] if e.get('type') == 'sign' and isinstance(e.get('x'), int)), None)
+    goals = [(w, 'exit', None) for w in sorted(f.allwarps) if w != s and w not in f.pads and any(e.get('dest_map') == 'MAP_ROUTE110_TRICK_HOUSE_END' for e in m.get('warp_events') or [] if (e.get('x'), e.get('y')) == w)]
+    still = {(e['x'], e['y']) for e in objs} - set(mobile)
+    for k, lst in (('item', items), ('trainer', people)):
+        for it in lst:
+            if (it['x'], it['y']) in mobile and k == 'trainer': continue  # (this one walks about as the buttons are pressed)
+            goals.append(((it['x'], it['y']), k, it['name']))
+    out = []
+    start = (s, tuple(mobile))
+    for pos, gk, label in goals:
+        stops = ([('scroll', near(scroll))] if gk == 'exit' and scroll else []) + [('goal', near(pos))]
+        st, legs, ok_ = start, [], True
+        for tag, tg in stops:
+            path, nxt = search(st, tg)
+            if path is None: ok_ = False; break
+            legs.append((tag, path)); st = nxt
+        if not ok_ or not any(p for _, p in legs): continue
+        tiles, jumps, press_at, steps, seg = [s], [], [], [], [s]
+        def flush():
+            nonlocal seg
+            if len(seg) > 1: steps.append('Walk ' + ', '.join(w.lower() for w in walk_runs(seg)))
+            seg = [seg[-1]]
+        for tag, path in legs:
+            for dest, pad, pressed, nm in path:
+                if pad:
+                    flush(); tiles.append(pad); jumps.append(len(tiles) - 1); tiles.append(dest)
+                    steps.append(f"Step on the warp pad at {pad[0]},{pad[1]}: you appear at {dest[0]},{dest[1]}"); seg = [dest]
+                else:
+                    tiles.append(dest); seg.append(dest)
+                    if pressed:
+                        flush(); steps.append(f"Step on the {['yellow', 'blue', 'green', 'purple'][buttons[pressed]]} button at {pressed[0]},{pressed[1]}: the statues and people on {['yellow', 'blue', 'green', 'purple'][buttons[pressed]]} arrows each shift one tile"); press_at.append(pressed)
+            flush()
+            if tag == 'scroll': steps.append(f"Face {WORD[next(d for d, (dx, dy) in DIRS.items() if (tiles[-1][0] + dx, tiles[-1][1] + dy) == scroll)]} and press A to read the scroll on the wall (it unlocks the door)")
+        if gk == 'exit': steps.append(f"Face {WORD[next(d for d, (dx, dy) in DIRS.items() if (tiles[-1][0] + dx, tiles[-1][1] + dy) == pos)]} and press A at the door")
+        out.append({'kind': 'warp', 'from': list(s), 'to': list(pos), 'goal': gk, 'name': label, 'path': [list(t) for t in tiles], 'jumps': jumps,
+                    'steps': steps, 'presses': [list(t) for t in press_at]})
     return out
 
 def thin_ice(world, name, f, starts):
