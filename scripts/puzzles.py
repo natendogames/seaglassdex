@@ -17,7 +17,7 @@ code, not typed in:
 A route is a list of [x, y] tiles walked (for slides, also `stops`: which of them you stop on, and `dirs`: the way you
 press at each stop) plus short text steps.
 """
-import collections, sys
+import collections, re, sys
 
 DIRS = {'U': (0, -1), 'D': (0, 1), 'L': (-1, 0), 'R': (1, 0)}
 WORD = {'U': 'up', 'D': 'down', 'L': 'left', 'R': 'right'}
@@ -240,11 +240,12 @@ def solve_all(world, name, items, order_start=None, people=()):
     if name.startswith('SkyPillar') and f'LAYOUT_SKY_PILLAR_{name[10:].upper()}_CLEAN' not in world.layouts: return []
     f = Floor(world, name)
     kinds = {f.kind(x, y) for y in range(f.h) for x in range(f.w)}
-    if not kinds & {'ice', 'spin', 'thin', 'cracked'} and not f.boulders and not f.pads: return []
-    out = []
     m = world.maps[name]
     warps = sorted(f.allwarps)
     starts = ([order_start] if order_start else []) + [w for w in warps if w != order_start]
+    if re.fullmatch(r'Route110_TrickHousePuzzle[16]', name): return maze_puzzles(world, name, f, starts, items, people)
+    if not kinds & {'ice', 'spin', 'thin', 'cracked'} and not f.boulders and not f.pads: return []
+    out = []
     goals = []  # (label, stand tiles, kind)
     for w in warps:
         if w in f.pads: continue  # (a pad is a way across, not a way out)
@@ -293,6 +294,71 @@ def solve_all(world, name, items, order_start=None, people=()):
                 out.append({'kind': 'cracked', 'from': list(s), 'to': list(pos), 'goal': gk, 'name': label if gk != 'exit' else None,
                             'path': [list(t) for t in p], 'steps': ['Ride the Mach Bike and hold B the whole way (a slower step drops you through the floor)'] + walk_runs(p)})
     return out[:8]
+
+def maze_puzzles(world, name, f, starts, items, people):
+    """Trick House rooms 1 and 6: a plain maze (room 1 has trees to Cut in the way). The shortest walk from the way in to the
+    end door (which you open with A from the square in front of it), to each item and to each trainer."""
+    m = world.maps[name]
+    trees = {(e['x'], e['y']) for e in m.get('object_events') or [] if 'CUTTABLE_TREE' in str(e.get('graphics_id')) and isinstance(e.get('x'), int)}
+    def ok(x, y):
+        if not f.inside(x, y) or f.coll(x, y) or ((x, y) in f.block and (x, y) not in trees): return False
+        c = f.cells[y * f.w + x][2]
+        return c not in f.surf and c not in f.world.jump and f.kind(x, y) != 'hole'
+    s = starts[0] if starts else None
+    if not s: return []
+    def bfs(src):
+        prev, q = {src: None}, collections.deque([src])
+        while q:
+            p = q.popleft()
+            for dx, dy in DIRS.values():
+                n = (p[0] + dx, p[1] + dy)
+                if n in prev or not ok(*n) or n in f.allwarps: continue
+                prev[n] = p; q.append(n)
+        return prev
+    prev = bfs(s)
+    # every room's end door stays locked until you have read the scroll on the wall (its `sign`): the way out goes there first
+    scroll = next(((e['x'], e['y']) for e in m.get('bg_events') or [] if e.get('type') == 'sign' and isinstance(e.get('x'), int)), None)
+    goals = [(w, 'exit', None, {(w[0] + dx, w[1] + dy) for dx, dy in DIRS.values()}) for w in sorted(f.allwarps) if w != s and not ok(*w)]
+    for k, lst in (('item', items), ('trainer', people)):
+        for it in lst: goals.append(((it['x'], it['y']), k, it['name'], {(it['x'] + dx, it['y'] + dy) for dx, dy in DIRS.values()}))
+    out = []
+    def text(pth, cut):
+        steps, seg = [], [pth[0]]
+        for a, b in zip(pth, pth[1:]):
+            if b in trees and b not in cut:
+                cut.add(b)
+                if len(seg) > 1: steps.extend(walk_runs(seg))
+                seg = [a]
+                steps.append(f"Cut the tree at {b[0]},{b[1]} (face it and press A)")
+            seg.append(b)
+        if len(seg) > 1: steps.extend(walk_runs(seg))
+        return steps
+    def face(end, pos): return WORD[next(d for d, (dx, dy) in DIRS.items() if (end[0] + dx, end[1] + dy) == pos)]
+    for pos, gk, label, stand in goals:
+        hit = [t for t in stand if t in prev and t != pos]
+        if not hit or pos == s: continue
+        steps, pth = [], None
+        if gk == 'exit' and scroll:
+            sh = [t for t in ((scroll[0] + dx, scroll[1] + dy) for dx, dy in DIRS.values()) if t in prev]
+            if not sh: continue
+            mid = min(sh, key=lambda t: len(trace(prev, t)))
+            p2 = bfs(mid)
+            hit2 = [t for t in stand if t in p2 and t != pos]
+            if not hit2: continue
+            end = min(hit2, key=lambda t: len(trace(p2, t)))
+            p1, p2t = trace(prev, mid), trace(p2, end)
+            pth = p1 + p2t[1:]
+            cut = set()
+            steps = text(p1, cut) + [f"Face {face(mid, scroll)} and press A to read the scroll on the wall (it unlocks the door)"] + text(p2t, cut)
+        else:
+            end = min(hit, key=lambda t: len(trace(prev, t)))
+            pth = trace(prev, end)
+            if len(pth) < 2: continue
+            steps = text(pth, set())
+        if gk == 'exit': steps.append(f"Face {face(end, pos)} and press A at the door")
+        out.append({'kind': 'maze', 'from': list(s), 'to': list(pos), 'goal': gk, 'name': label, 'path': [list(t) for t in pth], 'steps': steps,
+                    'cuts': [list(t) for t in pth if t in trees]})
+    return out
 
 def thin_ice(world, name, f, starts):
     """Sootopolis Gym: cover each patch of thin ice once, patch by patch, from where you come in towards the stairs."""
