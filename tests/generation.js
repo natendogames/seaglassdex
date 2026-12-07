@@ -31,7 +31,7 @@ const KANTO_OK = [/A peculiar box made by Silph Co\./, /Pewter Crunchies/];
   if (!dex.some(p => /Alolan/.test(p.name))) fail('no Alolan forms in the dex');
   if (!byName['Fairy'] && !dex.some(p => p.types.includes('Fairy'))) fail('no Fairy-type Pokémon: the Seaglass type list is missing');
 
-  const app = await loadApp(['features.js', 'tools.js', 'trackers.js', 'modes.js']);
+  const app = await loadApp(['game-config.js', 'features.js', 'shared/tools.js', 'trackers.js', 'shared/modes.js']);
   const CHOICES = app.get('CHOICES');
   const opts = id => CHOICES.find(c => c.id === id).options.map(o => o.key).join(',');
   if (opts('starter') !== 'Treecko,Torchic,Mudkip') fail(`starter options are ${opts('starter')}`);
@@ -76,7 +76,7 @@ const KANTO_OK = [/A peculiar box made by Silph Co\./, /Pewter Crunchies/];
   const dataFiles = ['data/walkthrough.json', 'data/extras.json', 'data/items.json', 'data/trainers.json', 'data/tms.json', 'data/team-plan.json', 'data/locations.json']
     .concat(J('data/locations.json').locations.map(l => 'data/' + l.file));
   for (const f of dataFiles) scan(f, fs.readFileSync(path.join(ROOT, f), 'utf8'));
-  for (const f of ['app.js', 'features.js', 'tools.js', 'trackers.js', 'modes.js', 'map.js', 'shared/catchplan.js', 'game-config.js', 'saveimport.js', 'index.html', 'manifest.webmanifest']) {
+  for (const f of ['app.js', 'features.js', 'shared/tools.js', 'trackers.js', 'shared/modes.js', 'shared/map.js', 'shared/catchplan.js', 'game-config.js', 'shared/saveimport.js', 'index.html', 'manifest.webmanifest']) {
     // drop trailing // comments too, so notes about the sister app don't count
     scan(f, fs.readFileSync(path.join(ROOT, f), 'utf8').split('\n').map(l => l.replace(/\s\/\/ .*$/, '')).join('\n'));
   }

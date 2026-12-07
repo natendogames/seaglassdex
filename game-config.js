@@ -40,3 +40,37 @@ function safariPlanHtml(p, rate, c, flee) {
       <p class="note"><b>Recommended:</b> ${flee >= 40 && c < 0.3 ? 'it runs often, so throw a Safari Ball every turn and hope.' : 'throw Safari Balls every turn. A Pokéblock of a flavour it likes makes it less likely to run, but never raises the catch odds.'}
       You get 30 Safari Balls and 500 steps a visit. You can't battle or use your own balls here.</p></div>`;
 }
+
+// ---- tools.js
+const TOOL_CFG = { statDex: () => dexOf('Treecko'), catchDex: () => dexOf('Zigzagoon'),
+  extraBalls: [['Dive Ball', 3.5, 'underwater (Dive) only: 3.5×'], ['Luxury Ball', 1, 'raises friendship faster']],
+  vitamins: `Vitamins from the Lilycove Department Store or the Slateport market's Energy Guru add 10 each, up to 100.` };
+
+// ---- builds.js
+const BUILD_GAME = {
+  name: 'Seaglass',
+  short: 'Seaglass',
+  // where a Gen 3 tutor move this game doesn't teach can be learned instead
+  otherTutors: 'FireRed/LeafGreen or Pokémon XD',
+  otherGames: 'Ruby, Sapphire, FireRed or LeafGreen',
+};
+
+// ---- saveimport.js
+const SAVE_CFG = { name: 'Pokémon Emerald', 
+  SB2: { name: 0x00, gender: 0x08, tid: 0x0A, hours: 0x0E, minutes: 0x10, owned: 0x28, seen: 0x5C, key: 0xAC },
+  SB1: { partyCount: 0x234, party: 0x238, money: 0x490, flags: 0x1270, flagBytes: 0x12C },
+  note: () => `Seaglass saves follow the pokeemerald-expansion layout, which this reader hasn't been tested against: check the result before relying on it. This reads Emerald-family saves only. Ruby, Sapphire, FireRed and LeafGreen saves are laid out differently.`,
+  listName: () => '' };
+
+// ---- map.js
+const MAP_CFG = { host: { 'ss-tidal': 'slateport-city', 'marine-cave': 'route-127', 'terra-cave': 'route-114' },
+  abbr: { 'littleroot-town': 'Lr', 'oldale-town': 'Ol', 'petalburg-city': 'Pb', 'rustboro-city': 'Ru', 'dewford-town': 'De', 'slateport-city': 'Sl',
+  'mauville-city': 'Mv', 'verdanturf-town': 'Ve', 'fallarbor-town': 'Fa', 'lavaridge-town': 'Lv', 'fortree-city': 'Fo', 'lilycove-city': 'Ly',
+  'mossdeep-city': 'Md', 'sootopolis-city': 'So', 'pacifidlog-town': 'Pc', 'ever-grande-city': 'EG', 'battle-frontier': 'BF' },
+  legend: `Towns are labelled (Lr = Littleroot, Ly = Lilycove, Lv = Lavaridge, Md = Mossdeep, Pb = Petalburg, Pc = Pacifidlog, EG = Ever Grande, BF = Battle Frontier).`,
+  desc: 'Hoenn, shaded by how much of each place you have done' };
+
+// ---- modes.js
+const MODE_CFG = { livingDefault: 'hoenn', keyBattle: t => ['Leader', 'Elite Four', 'Champion'].includes(t.class),
+  shinyNote: `Seaglass has a Shiny Charm (check the Fortree City gifts) and DexNav chaining, which both raise the odds.`,
+  livingScopes: () => [{ id: 'hoenn', label: 'Seaglass dex 430', pick: p => p.hoenn, sort: (a, b) => a.hoenn - b.hoenn, num: p => p.hoenn }, { id: 'national', label: `All ${state.dex.length}`, pick: () => true }] };

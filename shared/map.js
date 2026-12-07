@@ -3,8 +3,7 @@
 // place you've done. Caves and buildings that share a square are listed when you tap it.
 
 // Places with no square of their own, shown under the square they're in or next to
-// (Marine Cave and Terra Cave move between routes; they're shown on one of theirs.)
-const MAP_HOST = { 'ss-tidal': 'slateport-city', 'marine-cave': 'route-127', 'terra-cave': 'route-114' };
+// (the per-game lists, MAP_CFG, are in game-config.js)
 function mapGroups(cells) {
   // one square -> the locations on it (map layer first), plus the hosted places
   const sq = {};
@@ -12,15 +11,12 @@ function mapGroups(cells) {
     const g = (sq[`${x},${y}`] ||= { x, y, locs: [] });
     if (!g.locs.includes(loc)) layer === 'map' ? g.locs.unshift(loc) : g.locs.push(loc);
   }
-  for (const g of Object.values(sq)) for (const [k, host] of Object.entries(MAP_HOST)) if (g.locs[0] === host && !g.locs.includes(k)) g.locs.push(k);
+  for (const g of Object.values(sq)) for (const [k, host] of Object.entries(MAP_CFG.host)) if (g.locs[0] === host && !g.locs.includes(k)) g.locs.push(k);
   return Object.values(sq);
 }
 // Short labels inside town squares (routes stay blank)
-const MAP_ABBR = { 'littleroot-town': 'Lr', 'oldale-town': 'Ol', 'petalburg-city': 'Pb', 'rustboro-city': 'Ru', 'dewford-town': 'De', 'slateport-city': 'Sl',
-  'mauville-city': 'Mv', 'verdanturf-town': 'Ve', 'fallarbor-town': 'Fa', 'lavaridge-town': 'Lv', 'fortree-city': 'Fo', 'lilycove-city': 'Ly',
-  'mossdeep-city': 'Md', 'sootopolis-city': 'So', 'pacifidlog-town': 'Pc', 'ever-grande-city': 'EG', 'battle-frontier': 'BF' };
 function mapAbbr(loc) {
-  if (MAP_ABBR[loc]) return MAP_ABBR[loc];
+  if (MAP_CFG.abbr[loc]) return MAP_CFG.abbr[loc];
   return /-(city|town)$/.test(loc) ? state.locations[loc].name.slice(0, 2) : '';
 }
 function groupDone(locs) {
@@ -52,9 +48,9 @@ function renderMap(arg) {
   // crop to the squares in use (with room for labels) so the map fills the screen
   const xs = groups.map(g => g.x), ys = groups.map(g => g.y);
   const X0 = Math.min(...xs) * C - 4, Y0 = Math.min(...ys) * C - 4, W = (Math.max(...xs) + 1) * C - X0 + 4, H = (Math.max(...ys) + 1) * C - Y0 + 10;
-  view.innerHTML = `<div class="chips" style="margin-bottom:10px">${regions.map(r => `<a class="chip ${r === region ? 'on' : ''}" href="#/map/${encodeURIComponent(r)}">${esc(r)}</a>`).join('')}</div>
+  view.innerHTML = `<div class="chips" style="margin-bottom:10px"><a class="chip" href="#/world">World map</a>${regions.map(r => `<a class="chip ${r === region ? 'on' : ''}" href="#/map/${encodeURIComponent(r)}">${esc(r)}</a>`).join('')}</div>
     <div class="card mapcard"><svg viewBox="${X0} ${Y0} ${W} ${H}" class="townmap" role="img" aria-label="${esc(region)} town map">${rects}</svg>
-    <p class="note">Tap a square to open that place. Towns are labelled (Lr = Littleroot, Ly = Lilycove, Lv = Lavaridge, Md = Mossdeep, Pb = Petalburg, Pc = Pacifidlog, EG = Ever Grande, BF = Battle Frontier). Darker green = more done; outlined = where you are; a red dot means a cave or building shares the square.</p></div>
+    <p class="note">Tap a square to open that place. ${MAP_CFG.legend} Darker green = more done; outlined = where you are; a red dot means a cave or building shares the square.</p></div>
     ${sel ? `<div class="card">${sel.locs.map(l => { const x = locStats(state.locations[l]); return `<a class="card loc" href="#/loc/${l}"><div class="name">${esc(state.locations[l].name)}<div class="meta">${x.done}/${x.total} done</div>${bar(x.done, x.total)}</div><span>&rsaquo;</span></a>`; }).join('')}</div>` : ''}`;
   view.querySelectorAll('[data-sq]').forEach(r => {
     const go = () => {
@@ -66,4 +62,4 @@ function renderMap(arg) {
   });
 }
 Object.assign(PAGES, { map: renderMap });
-TOOLS.push({ id: '#/map', title: 'Town map', desc: 'Hoenn, shaded by how much of each place you have done' });
+TOOLS.push({ id: '#/map', title: 'Town map', desc: MAP_CFG.desc });
