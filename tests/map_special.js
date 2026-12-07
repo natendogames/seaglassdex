@@ -64,7 +64,7 @@ const fails = [], fail = m => fails.push(m);
   // Fortree's Kecleon flees when you use the Devon Scope (no battle): no star, no encounter
   if (byMap.FortreeCity && byMap.FortreeCity.special.some(s => /Kecleon/.test(s.name))) fail('Fortree City: the Kecleon there flees; it must not be marked as a battle');
   if (state.locations['fortree-city'] && state.locations['fortree-city'].encounters.some(e => e.name === 'Kecleon' && e.method === 'static')) fail('Fortree City: Kecleon listed as a static encounter');
-  if (byMap.BattleFrontier_OutsideEast && !byMap.BattleFrontier_OutsideEast.special.some(s => /Sudowoodo/.test(s.name))) fail('Battle Frontier: Sudowoodo is not marked');
+  // (Seaglass's Frontier Sudowoodo has no battle script in the ROM, only the wiggle: nothing to mark)
   // Seaglass: Steven's Kecleon on the Route 120 bridge exists in the ROM scripts and is marked; Kecleon notes mention the Devon Scope
   if (byMap.Route120 && fs.existsSync(path.join(dir, 'route-120.json'))) {
     const k = byMap.Route120.special.filter(s => /Kecleon/.test(s.name));
