@@ -34,7 +34,7 @@
    "later": true,
    "need": "50 species caught in your Pokédex",
    "after": "fallarbor-town",
-   "stage": 24.5,
+   "stage": 27.5,
    "map": true,
    "mo": [
     0,
@@ -50,7 +50,7 @@
    "later": true,
    "need": "After Mt. Chimney",
    "after": "mt-chimney",
-   "stage": 28,
+   "stage": 31,
    "map": true,
    "mo": [
     0,

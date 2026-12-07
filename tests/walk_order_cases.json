@@ -2,10 +2,17 @@
  {
   "loc": "route-104",
   "kind": "trainers",
-  "why": "south half on the way to Petalburg Woods, then the north half from the woods to Rustboro (Nate, 2026-12-05)",
+  "why": "south half on the way to Petalburg Woods (Nate, 2026-12-05)",
   "order": [
    "darian",
-   "cindy",
+   "cindy"
+  ]
+ },
+ {
+  "loc": "route-104-north",
+  "kind": "trainers",
+  "why": "north half from the woods to Rustboro (Nate, 2026-12-05)",
+  "order": [
    "winston",
    "haley",
    "gina-and-mia",
@@ -15,19 +22,26 @@
  {
   "loc": "route-104",
   "kind": "trainers",
-  "why": "Billy is on the beach in the south half",
+  "why": "Billy is on the beach in the south half, first",
   "order": [
    "billy",
-   "winston"
+   "darian"
   ]
  },
  {
   "loc": "route-104",
   "kind": "items",
-  "why": "south half, the woods' east exit, then the north half from the woods to Rustboro; Surf items last. In the north half the walk is the shortest tour (TM09, the top-left corner with the Wailmer Pail shop, then the White Herb and the east side), so Wailmer Pail comes before the White Herb",
+  "why": "south half: the beach items; the north half from the woods to Rustboro is its own page (route-104-north)",
   "order": [
    "hidden-outside-antidote",
-   "outside-pok-ball",
+   "outside-pok-ball"
+  ]
+ },
+ {
+  "loc": "route-104-north",
+  "kind": "items",
+  "why": "north half from the woods to Rustboro; the shortest tour (TM09, the top-left corner with the Wailmer Pail shop, then the White Herb and the east side), so Wailmer Pail comes before the White Herb",
+  "order": [
    "item-outside-tm09",
    "item-pretty-petal-flower-shop-wailmer-pail",
    "item-outside-white-herb",

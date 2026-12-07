@@ -297,7 +297,7 @@
    "later": true,
    "need": "the Mach Bike (from Rydel in Mauville City; he swaps it for the Acro Bike any time)",
    "after": "mauville-city",
-   "stage": 17,
+   "stage": 19,
    "map": true,
    "mo": [
     0,
@@ -313,7 +313,7 @@
    "later": true,
    "need": "the Mach Bike (from Rydel in Mauville City; he swaps it for the Acro Bike any time)",
    "after": "mauville-city",
-   "stage": 17,
+   "stage": 19,
    "map": true,
    "mo": [
     0,
@@ -341,7 +341,7 @@
    "later": true,
    "need": "the Mach Bike (from Rydel in Mauville City; he swaps it for the Acro Bike any time)",
    "after": "mauville-city",
-   "stage": 17,
+   "stage": 19,
    "map": true,
    "mo": [
     0,

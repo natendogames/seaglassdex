@@ -1,6 +1,6 @@
 {
  "id": "route-116",
- "name": "Route 116",
+ "name": "Route 116 (west)",
  "encounters": [
   {
    "dex": 25,
@@ -114,22 +114,6 @@
    "lbl": "1"
   },
   {
-   "id": "outside-hp-up",
-   "name": "HP Up",
-   "hidden": false,
-   "where": "Outside",
-   "later": true,
-   "need": "Rock Smash (HM06 from the Rock Smash Guy in Mauville City, used with the Dynamo Badge)",
-   "after": "mauville-city",
-   "stage": 17.5,
-   "map": true,
-   "mo": [
-    0,
-    7
-   ],
-   "lbl": "8"
-  },
-  {
    "id": "outside-x-sp-atk",
    "name": "X Sp. Atk",
    "hidden": false,
@@ -164,22 +148,6 @@
     3
    ],
    "lbl": "4"
-  },
-  {
-   "id": "hidden-outside-black-glasses",
-   "name": "Black Glasses",
-   "hidden": true,
-   "where": "Outside",
-   "later": true,
-   "need": "Rock Smash (HM06 from the Rock Smash Guy in Mauville City, used with the Dynamo Badge)",
-   "after": "mauville-city",
-   "stage": 17.5,
-   "map": true,
-   "mo": [
-    0,
-    6
-   ],
-   "lbl": "7"
   }
  ],
  "gifts": [
@@ -191,7 +159,7 @@
    "later": true,
    "need": "After Slateport City",
    "after": "slateport-city",
-   "stage": 14,
+   "stage": 16,
    "map": true,
    "mo": [
     0,

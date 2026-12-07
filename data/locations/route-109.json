@@ -102,7 +102,7 @@
    "later": true,
    "need": "Surf (HM03 from Wally's father after you beat Norman in Petalburg City)",
    "after": "lavaridge-town",
-   "stage": 30.5,
+   "stage": 33.5,
    "map": true,
    "mo": [
     0,
@@ -190,7 +190,7 @@
    "later": true,
    "need": "Surf (HM03 from Wally's father after you beat Norman in Petalburg City)",
    "after": "lavaridge-town",
-   "stage": 30.5,
+   "stage": 33.5,
    "map": true,
    "mo": [
     0,

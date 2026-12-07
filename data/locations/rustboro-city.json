@@ -160,7 +160,7 @@
    "later": true,
    "need": "After you bring a fossil from Mirage Tower",
    "after": "mirage-tower",
-   "stage": 31.5,
+   "stage": 34.5,
    "map": true,
    "mo": [
     0,
@@ -176,7 +176,7 @@
    "later": true,
    "need": "After you bring a fossil from Mirage Tower",
    "after": "mirage-tower",
-   "stage": 31.5,
+   "stage": 34.5,
    "map": true,
    "mo": [
     0,
@@ -199,7 +199,7 @@
    "later": true,
    "need": "After you deliver Mr. Stone's letter to Steven in Granite Cave",
    "after": "granite-cave",
-   "stage": 12.5,
+   "stage": 14.5,
    "map": true,
    "mo": [
     0,

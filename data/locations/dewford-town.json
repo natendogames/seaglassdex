@@ -211,7 +211,7 @@
    "later": true,
    "need": "After Lavaridge Town",
    "after": "lavaridge-town",
-   "stage": 30,
+   "stage": 33,
    "map": true,
    "mo": [
     0,

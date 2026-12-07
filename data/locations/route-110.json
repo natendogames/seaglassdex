@@ -211,7 +211,7 @@
    "later": true,
    "need": "Surf (HM03 from Wally's father after you beat Norman in Petalburg City)",
    "after": "lavaridge-town",
-   "stage": 30.5,
+   "stage": 33.5,
    "map": true,
    "mo": [
     0,
@@ -311,7 +311,7 @@
    "later": true,
    "need": "the Dynamo Badge (the Trick Master sets this puzzle once you have it)",
    "after": "mauville-city",
-   "stage": 17.5,
+   "stage": 19.5,
    "map": true,
    "mo": [
     0,
@@ -327,7 +327,7 @@
    "later": true,
    "need": "the Dynamo Badge (the Trick Master sets this puzzle once you have it)",
    "after": "mauville-city",
-   "stage": 17.5,
+   "stage": 19.5,
    "map": true,
    "mo": [
     0,
@@ -343,7 +343,7 @@
    "later": true,
    "need": "the Heat Badge (the Trick Master sets this puzzle once you have it)",
    "after": "lavaridge-town",
-   "stage": 30.5,
+   "stage": 33.5,
    "map": true,
    "mo": [
     0,
@@ -359,7 +359,7 @@
    "later": true,
    "need": "the Heat Badge (the Trick Master sets this puzzle once you have it)",
    "after": "lavaridge-town",
-   "stage": 30.5,
+   "stage": 33.5,
    "map": true,
    "mo": [
     0,
@@ -375,7 +375,7 @@
    "later": true,
    "need": "the Balance Badge (the Trick Master sets this puzzle once you have it)",
    "after": "lavaridge-town",
-   "stage": 30.5,
+   "stage": 33.5,
    "map": true,
    "mo": [
     0,
@@ -391,7 +391,7 @@
    "later": true,
    "need": "the Mind Badge (the Trick Master sets this puzzle once you have it)",
    "after": "mossdeep-city",
-   "stage": 52.5,
+   "stage": 55.5,
    "map": true,
    "mo": [
     0,
@@ -407,7 +407,7 @@
    "later": true,
    "need": "the Rain Badge (the Trick Master sets this puzzle once you have it)",
    "after": "sky-pillar",
-   "stage": 64.5,
+   "stage": 67.5,
    "map": true,
    "mo": [
     0,
@@ -423,7 +423,7 @@
    "later": true,
    "need": "the Rain Badge (the Trick Master sets this puzzle once you have it)",
    "after": "sky-pillar",
-   "stage": 64.5,
+   "stage": 67.5,
    "map": true,
    "mo": [
     0,

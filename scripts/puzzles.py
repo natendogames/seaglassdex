@@ -370,7 +370,7 @@ def maze_puzzles(world, name, f, starts, items, people):
 def room_script(world, name):
     """A map's scripts.inc as {label: [command lines]} (comments dropped)."""
     import os
-    file = world.P('data/maps', name, 'scripts.inc')
+    file = world.script_path(name)
     text = open(file, encoding='utf-8').read() if os.path.exists(file) else ''
     labels, cur = {}, None
     for raw in text.splitlines():
@@ -617,7 +617,7 @@ def switch_tiles(world, name, f):
     script, which opens barrier tiles with `setmetatile x, y, ..., 0` (collision off). {button tile: [opened tiles]}."""
     import os, re
     out = {}
-    file = world.P('data/maps', name, 'scripts.inc')
+    file = world.script_path(name)
     text = open(file, encoding='utf-8').read() if os.path.exists(file) else ''
     for e in world.maps[name].get('coord_events') or []:
         if not isinstance(e.get('x'), int) or f.beh(e['x'], e['y']) != 'MB_STRENGTH_BUTTON': continue

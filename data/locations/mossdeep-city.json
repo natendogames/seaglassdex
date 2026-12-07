@@ -283,7 +283,7 @@
    "later": true,
    "need": "A caught Rayquaza to show the old sailor",
    "after": "sky-pillar",
-   "stage": 64.5,
+   "stage": 67.5,
    "map": true,
    "mo": [
     0,
@@ -354,7 +354,7 @@
    "later": true,
    "need": "After Pokémon League",
    "after": "pokemon-league",
-   "stage": 70,
+   "stage": 73,
    "map": true,
    "mo": [
     0,

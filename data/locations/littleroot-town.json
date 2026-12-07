@@ -139,7 +139,7 @@
    "later": true,
    "need": "After the Hall of Fame",
    "after": "pokemon-league",
-   "stage": 70.5,
+   "stage": 73.5,
    "forced": "scene"
   },
   {
@@ -150,7 +150,7 @@
    "later": true,
    "need": "After the Hall of Fame (choose one)",
    "after": "pokemon-league",
-   "stage": 70.5,
+   "stage": 73.5,
    "map": true,
    "mo": [
     0,
@@ -166,7 +166,7 @@
    "later": true,
    "need": "After the Hall of Fame (comes with your Johto starter)",
    "after": "pokemon-league",
-   "stage": 70.5,
+   "stage": 73.5,
    "map": true,
    "mo": [
     0,
@@ -182,7 +182,7 @@
    "later": true,
    "need": "After the Hall of Fame (choose one)",
    "after": "pokemon-league",
-   "stage": 70.5,
+   "stage": 73.5,
    "map": true,
    "mo": [
     0,
@@ -198,7 +198,7 @@
    "later": true,
    "need": "After the Hall of Fame (choose one)",
    "after": "pokemon-league",
-   "stage": 70.5,
+   "stage": 73.5,
    "map": true,
    "mo": [
     0,
@@ -241,7 +241,7 @@
    "later": true,
    "need": "Norman's Balance Badge (your fifth)",
    "after": "lavaridge-town",
-   "stage": 30.5
+   "stage": 33.5
   }
  ],
  "trainers": [],
