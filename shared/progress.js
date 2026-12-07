@@ -6,28 +6,8 @@
 // Loaded after app.js. Shared by tests/progress.js.
 
 // Field moves and key items: the gift that gives it, and the badge that lets you use it (a trainer's id).
-const PROG_BADGES = [
-  { id: 'roxanne', loc: 'rustboro-city', name: 'Stone Badge' }, { id: 'brawly', loc: 'dewford-town', name: 'Knuckle Badge' },
-  { id: 'wattson', loc: 'mauville-city', name: 'Dynamo Badge' }, { id: 'flannery', loc: 'lavaridge-town', name: 'Heat Badge' },
-  { id: 'norman', loc: 'petalburg-city', name: 'Balance Badge' }, { id: 'winona', loc: 'fortree-city', name: 'Feather Badge' },
-  { id: 'tate-and-liza', loc: 'mossdeep-city', name: 'Mind Badge' }, { id: 'juan', loc: 'sootopolis-city', name: 'Rain Badge' }];
-const PROG_ABILITIES = {
-  cut: { name: 'Cut', gift: ['rustboro-city', 'item-cutter-s-house-hm01', 'HM01 Cut (Cutter\'s House, Rustboro City)'], badge: 'roxanne', re: /^Cut\b/i },
-  'rock-smash': { name: 'Rock Smash', gift: ['mauville-city', 'item-house-1-hm06', 'HM06 Rock Smash (Mauville City)'], badge: 'wattson', re: /^Rock Smash\b/ },
-  strength: { name: 'Strength', gift: ['rusturf-tunnel', 'item-outside-hm04', 'HM04 Strength (Rusturf Tunnel)'], badge: 'flannery', re: /^Strength\b/i },
-  surf: { name: 'Surf', gift: ['petalburg-city', 'item-wally-s-house-hm03', 'HM03 Surf (Wally\'s father, Petalburg City)'], badge: 'norman', re: /^Surf\b/i },
-  dive: { name: 'Dive', gift: ['mossdeep-city', 'item-steven-s-house-hm08', 'HM08 Dive (Steven, Mossdeep City)'], badge: 'tate-and-liza', re: /^Dive\b/i },
-  waterfall: { name: 'Waterfall', gift: ['pacifidlog-town', 'item-outside-hm07', 'HM07 Waterfall (Scuba Safari, Pacifidlog Town)'], allBadges: true, re: /^Waterfall\b/i },
-  'mach-bike': { name: 'Mach Bike', gift: ['mauville-city', 'item-bike-shop-mach-bike', 'Mach Bike (Rydel, Mauville City)'], alt: ['mauville-city', 'item-bike-shop-acro-bike'], re: /Mach Bike/ },
-  'acro-bike': { name: 'Acro Bike', gift: ['mauville-city', 'item-bike-shop-acro-bike', 'Acro Bike (Rydel, Mauville City)'], alt: ['mauville-city', 'item-bike-shop-mach-bike'], re: /Acro Bike/ },
-  'devon-scope': { name: 'Devon Scope', gift: ['route-120', 'item-outside-devon-scope', 'Devon Scope (Steven, Route 120)'], re: /Devon Scope/ },
-  'go-goggles': { name: 'Go-Goggles', gift: ['lavaridge-town', 'item-outside-go-goggles', 'Go-Goggles (your rival, Lavaridge Town)'], re: /Go-Goggles/ },
-  'old-rod': { name: 'Old Rod', gift: ['dewford-town', 'item-outside-old-rod', 'Old Rod (Dewford Town)'] },
-  'good-rod': { name: 'Good Rod', gift: ['route-118', 'item-outside-good-rod', 'Good Rod (Route 118)'] },
-  'super-rod': { name: 'Super Rod', gift: ['mossdeep-city', 'item-house-3-super-rod', 'Super Rod (Mossdeep City)'] }
-};
 const progKey = (loc, kind, id) => `${loc}:${kind}:${id}`;
-const progHas = a => !!cur().checks[progKey(a.gift[0], 'gift', a.gift[1])] || (a.alt && !!cur().checks[progKey(a.alt[0], 'gift', a.alt[1])]);
+const progHas = a => !!cur().checks[progKey(a.gift[0], a.gift[3] || 'gift', a.gift[1])] || (a.alt && !!cur().checks[progKey(a.alt[0], 'gift', a.alt[1])]);
 const progBadge = id => { const b = PROG_BADGES.find(x => x.id === id); return !!cur().checks[progKey(b.loc, 'trainer', b.id)]; };
 // can you use it in the field: the HM or item and, for an HM, its badge
 // Everything you have ticked says something about where you are: a thing ticked at a place means you have been past
@@ -67,6 +47,7 @@ function needMet(need, after) {
   if (/^Rock Smash, to break/.test(need)) return abilityOpen('rock-smash');
   let m = /^(?:the )?(\w+) Badge \(the Trick Master/.exec(need) || /^(?:Norman's )?(?:the )?(\w+) Badge/.exec(need);
   if (m) { const b = PROG_BADGES.find(x => x.name.startsWith(m[1])); if (b) return progBadge(b.id); }
+  if (/^the other seven badges/.test(need)) return PROG_BADGES.filter(b => b.id !== 'leader-giovanni' && progBadge(b.id)).length >= 7;
   m = /^(\d+) species caught/.exec(need);
   if (m) return Object.keys(cur().caught).length >= +m[1];
   m = /^A caught (\w+)/.exec(need);
@@ -109,15 +90,6 @@ const progSigOf = () => state.prog.reached + [...state.prog.implied].sort().join
   + keyBattles().map(b => +battleDone(b)).join('') + state.index.map(l => +!!cur().checks['story:' + l.id]).join('');
 
 // Story points with no battle or gift to tick: a checkbox on that place's page, so players mark them as they go
-const STORY_EVENTS = {
-  'route-110': 'Walked through Route 110 on your way to Mauville City',
-  'slateport-city': "Finished your business in Slateport City (Stern's parts, the Museum)",
-  'granite-cave': "Delivered Mr. Stone's letter to Steven in Granite Cave",
-  'jagged-pass': 'Came through Jagged Pass',
-  'mirage-tower': 'Took a fossil from Mirage Tower',
-  'sky-pillar': 'Rayquaza calmed Groudon and Kyogre (Sky Pillar story done)',
-  'ever-grande-city': 'Reached Ever Grande City'
-};
 function storyEventCard(loc) {
   const t = STORY_EVENTS[loc.id];
   if (!t) return '';
@@ -148,7 +120,7 @@ function renderGame() {
   html += `<div class="card"><h2>Badges</h2>${PROG_BADGES.map(b => ck(progKey(b.loc, 'trainer', b.id), b.name, `Beat ${esc(state.trainers.find(t => t.id === b.id)?.name || b.id)} (${esc(state.locations[b.loc].name)})`)).join('')}</div>`;
   html += `<div class="card"><h2>HMs and key items</h2>${Object.entries(PROG_ABILITIES).map(([k, a]) => {
     const open = abilityOpen(k), have = progHas(a), why = open ? 'Ready to use' : !have ? 'Get it first' : a.allBadges ? 'Needs all 8 badges' : `Needs the ${PROG_BADGES.find(b => b.id === a.badge).name}`;
-    return checkRow(progKey(a.gift[0], 'gift', a.gift[1]), have, esc(a.gift[2]), `${open ? '✓ ' : ''}${esc(why)}`);
+    return checkRow(progKey(a.gift[0], a.gift[3] || 'gift', a.gift[1]), have, esc(a.gift[2]), `${open ? '✓ ' : ''}${esc(why)}`);
   }).join('')}</div>`;
   html += `<div class="card"><h2>Story</h2><p class="note">Key battles you beat count automatically. Tick the rest as you go (the app counts any story point before a battle you beat as done).</p>${bs.map(b => ck(progKey(b.location, 'trainer', b.id), esc(b.name), esc(b.where))).join('')}</div>`;
   const events = state.index.filter(l => STORY_EVENTS[l.id]);
