@@ -7,126 +7,144 @@
    "name": "Volbeat",
    "method": "grass",
    "levels": "13",
-   "rate": "20%"
+   "rate": "20%",
+   "step": 20
   },
   {
    "dex": 346,
    "name": "Illumise",
    "method": "grass",
    "levels": "13",
-   "rate": "20%"
+   "rate": "20%",
+   "step": 20
   },
   {
    "dex": 93,
    "name": "Doduo",
    "method": "grass",
    "levels": "13",
-   "rate": "10%"
+   "rate": "10%",
+   "step": 20
   },
   {
    "dex": 145,
    "name": "Smoochum",
    "method": "grass",
    "levels": "13",
-   "rate": "10%"
+   "rate": "10%",
+   "step": 20
   },
   {
    "dex": 147,
    "name": "Elekid",
    "method": "grass",
    "levels": "14",
-   "rate": "10%"
+   "rate": "10%",
+   "step": 20
   },
   {
    "dex": 150,
    "name": "Magby",
    "method": "grass",
    "levels": "14",
-   "rate": "10%"
+   "rate": "10%",
+   "step": 20
   },
   {
    "dex": 347,
    "name": "Budew",
    "method": "grass",
    "levels": "13",
-   "rate": "10%"
+   "rate": "10%",
+   "step": 20
   },
   {
    "dex": 116,
    "name": "Tyrogue",
    "method": "grass",
    "levels": "14",
-   "rate": "4%"
+   "rate": "4%",
+   "step": 20
   },
   {
    "dex": 130,
    "name": "Tangela",
    "method": "grass",
    "levels": "14",
-   "rate": "4%"
+   "rate": "4%",
+   "step": 20
   },
   {
    "dex": 205,
    "name": "Togepi",
    "method": "grass",
    "levels": "13",
-   "rate": "2%"
+   "rate": "2%",
+   "step": 20
   },
   {
    "dex": 214,
    "name": "Marill",
    "method": "surf",
    "levels": "5-35",
-   "rate": "99%"
+   "rate": "99%",
+   "step": 4
   },
   {
    "dex": 136,
    "name": "Goldeen",
    "method": "surf",
    "levels": "20-30",
-   "rate": "1%"
+   "rate": "1%",
+   "step": 4
   },
   {
    "dex": 155,
    "name": "Magikarp",
    "method": "old-rod",
    "levels": "5-10",
-   "rate": "70%"
+   "rate": "70%",
+   "step": 30
   },
   {
    "dex": 136,
    "name": "Goldeen",
    "method": "old-rod",
    "levels": "5-10",
-   "rate": "30%"
+   "rate": "30%",
+   "step": 30
   },
   {
    "dex": 155,
    "name": "Magikarp",
    "method": "good-rod",
    "levels": "10-30",
-   "rate": "60%"
+   "rate": "60%",
+   "step": 30
   },
   {
    "dex": 227,
    "name": "Wooper",
    "method": "good-rod",
    "levels": "10-30",
-   "rate": "20%"
+   "rate": "20%",
+   "step": 30
   },
   {
    "dex": 375,
    "name": "Corphish",
    "method": "good-rod",
    "levels": "10-30",
-   "rate": "20%"
+   "rate": "20%",
+   "step": 30
   },
   {
    "dex": 375,
    "name": "Corphish",
    "method": "super-rod",
    "levels": "20-45",
-   "rate": "100%"
+   "rate": "100%",
+   "step": 30
   },
   {
    "dex": 92,

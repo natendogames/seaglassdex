@@ -7,42 +7,48 @@
    "name": "Omanyte",
    "method": "grass",
    "levels": "5",
-   "rate": "30%"
+   "rate": "30%",
+   "step": 10
   },
   {
    "dex": 173,
    "name": "Kabuto",
    "method": "grass",
    "levels": "5",
-   "rate": "30%"
+   "rate": "30%",
+   "step": 10
   },
   {
    "dex": 377,
    "name": "Baltoy",
    "method": "grass",
    "levels": "24-27",
-   "rate": "20%"
+   "rate": "20%",
+   "step": 10
   },
   {
    "dex": 114,
    "name": "Cubone",
    "method": "grass",
    "levels": "5",
-   "rate": "10%"
+   "rate": "10%",
+   "step": 10
   },
   {
    "dex": 115,
    "name": "Marowak",
    "method": "grass",
    "levels": "24-27",
-   "rate": "8%"
+   "rate": "8%",
+   "step": 10
   },
   {
    "dex": 175,
    "name": "Aerodactyl",
    "method": "grass",
    "levels": "24-27",
-   "rate": "2%"
+   "rate": "2%",
+   "step": 10
   }
  ],
  "items": [

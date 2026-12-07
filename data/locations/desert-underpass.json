@@ -7,21 +7,24 @@
    "name": "Ditto",
    "method": "grass",
    "levels": "38-45",
-   "rate": "50%"
+   "rate": "50%",
+   "step": 10
   },
   {
    "dex": 325,
    "name": "Whismur",
    "method": "grass",
    "levels": "35-38",
-   "rate": "34%"
+   "rate": "34%",
+   "step": 10
   },
   {
    "dex": 326,
    "name": "Loudred",
    "method": "grass",
    "levels": "38-44",
-   "rate": "16%"
+   "rate": "16%",
+   "step": 10
   }
  ],
  "items": [],

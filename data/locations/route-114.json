@@ -7,133 +7,152 @@
    "name": "Swablu",
    "method": "grass",
    "levels": "15-16",
-   "rate": "30%"
+   "rate": "30%",
+   "step": 20
   },
   {
    "dex": 301,
    "name": "Lotad",
    "method": "grass",
    "levels": "16",
-   "rate": "20%"
+   "rate": "20%",
+   "step": 20
   },
   {
    "dex": 197,
    "name": "Hoothoot",
    "method": "grass",
    "levels": "15",
-   "rate": "10%"
+   "rate": "10%",
+   "step": 20
   },
   {
    "dex": 270,
    "name": "Stantler",
    "method": "grass",
    "levels": "16-18",
-   "rate": "10%"
+   "rate": "10%",
+   "step": 20
   },
   {
    "dex": 273,
    "name": "Miltank",
    "method": "grass",
    "levels": "16",
-   "rate": "10%"
+   "rate": "10%",
+   "step": 20
   },
   {
    "dex": 302,
    "name": "Lombre",
    "method": "grass",
    "levels": "17",
-   "rate": "10%"
+   "rate": "10%",
+   "step": 20
   },
   {
    "dex": 369,
    "name": "Zangoose",
    "method": "grass",
    "levels": "15",
-   "rate": "4%"
+   "rate": "4%",
+   "step": 20
   },
   {
    "dex": 370,
    "name": "Seviper",
    "method": "grass",
    "levels": "17",
-   "rate": "4%"
+   "rate": "4%",
+   "step": 20
   },
   {
    "dex": 1,
    "name": "Bulbasaur",
    "method": "grass",
    "levels": "15-17",
-   "rate": "2%"
+   "rate": "2%",
+   "step": 20
   },
   {
    "dex": 374,
    "name": "Whiscash",
    "method": "surf",
    "levels": "20-30",
-   "rate": "60%"
+   "rate": "60%",
+   "step": 4
   },
   {
    "dex": 373,
    "name": "Barboach",
    "method": "surf",
    "levels": "10-20",
-   "rate": "30%"
+   "rate": "30%",
+   "step": 4
   },
   {
    "dex": 214,
    "name": "Marill",
    "method": "surf",
    "levels": "5-35",
-   "rate": "9%"
+   "rate": "9%",
+   "step": 4
   },
   {
    "dex": 136,
    "name": "Goldeen",
    "method": "surf",
    "levels": "20-30",
-   "rate": "1%"
+   "rate": "1%",
+   "step": 4
   },
   {
    "dex": 155,
    "name": "Magikarp",
    "method": "old-rod",
    "levels": "5-10",
-   "rate": "70%"
+   "rate": "70%",
+   "step": 30
   },
   {
    "dex": 373,
    "name": "Barboach",
    "method": "old-rod",
    "levels": "5-10",
-   "rate": "30%"
+   "rate": "30%",
+   "step": 30
   },
   {
    "dex": 99,
    "name": "Shellder",
    "method": "good-rod",
    "levels": "10-30",
-   "rate": "60%"
+   "rate": "60%",
+   "step": 30
   },
   {
    "dex": 373,
    "name": "Barboach",
    "method": "good-rod",
    "levels": "10-30",
-   "rate": "40%"
+   "rate": "40%",
+   "step": 30
   },
   {
    "dex": 373,
    "name": "Barboach",
    "method": "super-rod",
    "levels": "20-45",
-   "rate": "100%"
+   "rate": "100%",
+   "step": 30
   },
   {
    "dex": 81,
    "name": "Geodude",
    "method": "rock-smash",
    "levels": "5-20",
-   "rate": "100%"
+   "rate": "100%",
+   "step": 20
   },
   {
    "dex": 61,

@@ -10,7 +10,8 @@
    "rate": "50%",
    "area": "1F",
    "after": "lavaridge-town",
-   "notes": "In the desert (Go-Goggles from Lavaridge Town). Gone once you take a fossil."
+   "notes": "In the desert (Go-Goggles from Lavaridge Town). Gone once you take a fossil.",
+   "step": 10
   },
   {
    "dex": 362,
@@ -20,7 +21,8 @@
    "rate": "50%",
    "area": "1F",
    "after": "lavaridge-town",
-   "notes": "In the desert (Go-Goggles from Lavaridge Town). Gone once you take a fossil."
+   "notes": "In the desert (Go-Goggles from Lavaridge Town). Gone once you take a fossil.",
+   "step": 10
   },
   {
    "dex": 28,
@@ -30,7 +32,8 @@
    "rate": "50%",
    "area": "2F",
    "after": "lavaridge-town",
-   "notes": "Needs the Mach Bike."
+   "notes": "Needs the Mach Bike.",
+   "step": 10
   },
   {
    "dex": 362,
@@ -40,7 +43,8 @@
    "rate": "50%",
    "area": "2F",
    "after": "lavaridge-town",
-   "notes": "Needs the Mach Bike."
+   "notes": "Needs the Mach Bike.",
+   "step": 10
   },
   {
    "dex": 28,
@@ -50,7 +54,8 @@
    "rate": "50%",
    "area": "3F",
    "after": "lavaridge-town",
-   "notes": "Needs Rock Smash and the Mach Bike."
+   "notes": "Needs Rock Smash and the Mach Bike.",
+   "step": 10
   },
   {
    "dex": 362,
@@ -60,7 +65,8 @@
    "rate": "50%",
    "area": "3F",
    "after": "lavaridge-town",
-   "notes": "Needs Rock Smash and the Mach Bike."
+   "notes": "Needs Rock Smash and the Mach Bike.",
+   "step": 10
   },
   {
    "dex": 28,
@@ -70,7 +76,8 @@
    "rate": "50%",
    "area": "4F",
    "after": "lavaridge-town",
-   "notes": "Needs Rock Smash and the Mach Bike."
+   "notes": "Needs Rock Smash and the Mach Bike.",
+   "step": 10
   },
   {
    "dex": 362,
@@ -80,7 +87,8 @@
    "rate": "50%",
    "area": "4F",
    "after": "lavaridge-town",
-   "notes": "Needs Rock Smash and the Mach Bike."
+   "notes": "Needs Rock Smash and the Mach Bike.",
+   "step": 10
   }
  ],
  "items": [],

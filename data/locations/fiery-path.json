@@ -7,63 +7,72 @@
    "name": "Koffing",
    "method": "grass",
    "levels": "15-16",
-   "rate": "25%"
+   "rate": "25%",
+   "step": 10
   },
   {
    "dex": 55,
    "name": "Diglett",
    "method": "grass",
    "levels": "15",
-   "rate": "20%"
+   "rate": "20%",
+   "step": 10
   },
   {
    "dex": 64,
    "name": "Growlithe",
    "method": "grass",
    "levels": "16",
-   "rate": "10%"
+   "rate": "10%",
+   "step": 10
   },
   {
    "dex": 73,
    "name": "Machop",
    "method": "grass",
    "levels": "15",
-   "rate": "10%"
+   "rate": "10%",
+   "step": 10
   },
   {
    "dex": 254,
    "name": "Slugma",
    "method": "grass",
    "levels": "15",
-   "rate": "10%"
+   "rate": "10%",
+   "step": 10
   },
   {
    "dex": 358,
    "name": "Torkoal",
    "method": "grass",
    "levels": "15",
-   "rate": "10%"
+   "rate": "10%",
+   "step": 10
   },
   {
    "dex": 97,
    "name": "Grimer",
    "method": "grass",
    "levels": "14-16",
-   "rate": "8%"
+   "rate": "8%",
+   "step": 10
   },
   {
    "dex": 242,
    "name": "Gligar",
    "method": "grass",
    "levels": "16",
-   "rate": "5%"
+   "rate": "5%",
+   "step": 10
   },
   {
    "dex": 189,
    "name": "Cyndaquil",
    "method": "grass",
    "levels": "14",
-   "rate": "2%"
+   "rate": "2%",
+   "step": 10
   }
  ],
  "items": [

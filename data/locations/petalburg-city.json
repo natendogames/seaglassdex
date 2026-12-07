@@ -8,7 +8,8 @@
    "method": "surf",
    "levels": "10-30",
    "rate": "90%",
-   "area": "Outside"
+   "area": "Outside",
+   "step": 1
   },
   {
    "dex": 7,
@@ -16,7 +17,8 @@
    "method": "surf",
    "levels": "5-35",
    "rate": "10%",
-   "area": "Outside"
+   "area": "Outside",
+   "step": 1
   },
   {
    "dex": 155,
@@ -24,7 +26,8 @@
    "method": "old-rod",
    "levels": "5-10",
    "rate": "70%",
-   "area": "Outside"
+   "area": "Outside",
+   "step": 10
   },
   {
    "dex": 136,
@@ -32,7 +35,8 @@
    "method": "old-rod",
    "levels": "5-10",
    "rate": "30%",
-   "area": "Outside"
+   "area": "Outside",
+   "step": 10
   },
   {
    "dex": 155,
@@ -40,7 +44,8 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "60%",
-   "area": "Outside"
+   "area": "Outside",
+   "step": 10
   },
   {
    "dex": 136,
@@ -48,7 +53,8 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "20%",
-   "area": "Outside"
+   "area": "Outside",
+   "step": 10
   },
   {
    "dex": 375,
@@ -56,7 +62,8 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "20%",
-   "area": "Outside"
+   "area": "Outside",
+   "step": 10
   },
   {
    "dex": 375,
@@ -64,7 +71,8 @@
    "method": "super-rod",
    "levels": "20-45",
    "rate": "100%",
-   "area": "Outside"
+   "area": "Outside",
+   "step": 10
   }
  ],
  "items": [

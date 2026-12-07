@@ -7,154 +7,176 @@
    "name": "Venomoth",
    "method": "grass",
    "levels": "25",
-   "rate": "20%"
+   "rate": "20%",
+   "step": 20
   },
   {
    "dex": 293,
    "name": "Mightyena",
    "method": "grass",
    "levels": "25",
-   "rate": "20%"
+   "rate": "20%",
+   "step": 20
   },
   {
    "dex": 130,
    "name": "Tangela",
    "method": "grass",
    "levels": "27",
-   "rate": "10%"
+   "rate": "10%",
+   "step": 20
   },
   {
    "dex": 132,
    "name": "Kangaskhan",
    "method": "grass",
    "levels": "25",
-   "rate": "10%"
+   "rate": "10%",
+   "step": 20
   },
   {
    "dex": 209,
    "name": "Xatu",
    "method": "grass",
    "levels": "26",
-   "rate": "10%"
+   "rate": "10%",
+   "step": 20
   },
   {
    "dex": 339,
    "name": "Meditite",
    "method": "grass",
    "levels": "25",
-   "rate": "10%"
+   "rate": "10%",
+   "step": 20
   },
   {
    "dex": 395,
    "name": "Absol",
    "method": "grass",
    "levels": "25-27",
-   "rate": "8%"
+   "rate": "8%",
+   "step": 20
   },
   {
    "dex": 153,
    "name": "Pinsir",
    "method": "grass",
    "levels": "27",
-   "rate": "5%"
+   "rate": "5%",
+   "step": 20
   },
   {
    "dex": 248,
    "name": "Heracross",
    "method": "grass",
    "levels": "27",
-   "rate": "5%"
+   "rate": "5%",
+   "step": 20
   },
   {
    "dex": 386,
    "name": "Kecleon",
    "method": "grass",
    "levels": "25",
-   "rate": "2%"
+   "rate": "2%",
+   "step": 20
   },
   {
    "dex": 301,
    "name": "Lotad",
    "method": "surf",
    "levels": "20-30",
-   "rate": "60%"
+   "rate": "60%",
+   "step": 4
   },
   {
    "dex": 316,
    "name": "Masquerain",
    "method": "surf",
    "levels": "10-20",
-   "rate": "30%"
+   "rate": "30%",
+   "step": 4
   },
   {
    "dex": 215,
    "name": "Azumarill",
    "method": "surf",
    "levels": "5-35",
-   "rate": "9%"
+   "rate": "9%",
+   "step": 4
   },
   {
    "dex": 136,
    "name": "Goldeen",
    "method": "surf",
    "levels": "20-30",
-   "rate": "1%"
+   "rate": "1%",
+   "step": 4
   },
   {
    "dex": 155,
    "name": "Magikarp",
    "method": "old-rod",
    "levels": "5-10",
-   "rate": "70%"
+   "rate": "70%",
+   "step": 30
   },
   {
    "dex": 136,
    "name": "Goldeen",
    "method": "old-rod",
    "levels": "5-10",
-   "rate": "30%"
+   "rate": "30%",
+   "step": 30
   },
   {
    "dex": 155,
    "name": "Magikarp",
    "method": "good-rod",
    "levels": "10-30",
-   "rate": "60%"
+   "rate": "60%",
+   "step": 30
   },
   {
    "dex": 108,
    "name": "Krabby",
    "method": "good-rod",
    "levels": "10-30",
-   "rate": "20%"
+   "rate": "20%",
+   "step": 30
   },
   {
    "dex": 373,
    "name": "Barboach",
    "method": "good-rod",
    "levels": "10-30",
-   "rate": "20%"
+   "rate": "20%",
+   "step": 30
   },
   {
    "dex": 108,
    "name": "Krabby",
    "method": "super-rod",
    "levels": "30-35",
-   "rate": "40%"
+   "rate": "40%",
+   "step": 30
   },
   {
    "dex": 109,
    "name": "Kingler",
    "method": "super-rod",
    "levels": "25-30",
-   "rate": "40%"
+   "rate": "40%",
+   "step": 30
   },
   {
    "dex": 373,
    "name": "Barboach",
    "method": "super-rod",
    "levels": "20-45",
-   "rate": "20%"
+   "rate": "20%",
+   "step": 30
   },
   {
    "dex": 386,

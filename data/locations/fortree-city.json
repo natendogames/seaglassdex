@@ -8,7 +8,8 @@
    "method": "surf",
    "levels": "10-30",
    "rate": "60%",
-   "area": "Outside"
+   "area": "Outside",
+   "step": 4
   },
   {
    "dex": 203,
@@ -16,7 +17,8 @@
    "method": "surf",
    "levels": "10-30",
    "rate": "30%",
-   "area": "Outside"
+   "area": "Outside",
+   "step": 4
   },
   {
    "dex": 99,
@@ -24,7 +26,8 @@
    "method": "surf",
    "levels": "10-30",
    "rate": "10%",
-   "area": "Outside"
+   "area": "Outside",
+   "step": 4
   },
   {
    "dex": 155,
@@ -32,7 +35,8 @@
    "method": "old-rod",
    "levels": "5-10",
    "rate": "70%",
-   "area": "Outside"
+   "area": "Outside",
+   "step": 30
   },
   {
    "dex": 136,
@@ -40,7 +44,8 @@
    "method": "old-rod",
    "levels": "5-10",
    "rate": "30%",
-   "area": "Outside"
+   "area": "Outside",
+   "step": 30
   },
   {
    "dex": 352,
@@ -48,7 +53,8 @@
    "method": "good-rod",
    "levels": "5-20",
    "rate": "60%",
-   "area": "Outside"
+   "area": "Outside",
+   "step": 30
   },
   {
    "dex": 171,
@@ -56,7 +62,8 @@
    "method": "good-rod",
    "levels": "5-20",
    "rate": "20%",
-   "area": "Outside"
+   "area": "Outside",
+   "step": 30
   },
   {
    "dex": 173,
@@ -64,7 +71,8 @@
    "method": "good-rod",
    "levels": "5-20",
    "rate": "20%",
-   "area": "Outside"
+   "area": "Outside",
+   "step": 30
   },
   {
    "dex": 171,
@@ -72,7 +80,8 @@
    "method": "super-rod",
    "levels": "5-30",
    "rate": "40%",
-   "area": "Outside"
+   "area": "Outside",
+   "step": 30
   },
   {
    "dex": 173,
@@ -80,7 +89,8 @@
    "method": "super-rod",
    "levels": "5-30",
    "rate": "40%",
-   "area": "Outside"
+   "area": "Outside",
+   "step": 30
   },
   {
    "dex": 352,
@@ -88,7 +98,8 @@
    "method": "super-rod",
    "levels": "5-30",
    "rate": "20%",
-   "area": "Outside"
+   "area": "Outside",
+   "step": 30
   },
   {
    "dex": 343,

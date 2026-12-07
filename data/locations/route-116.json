@@ -7,56 +7,64 @@
    "name": "Pichu",
    "method": "grass",
    "levels": "6",
-   "rate": "20%"
+   "rate": "20%",
+   "step": 20
   },
   {
    "dex": 221,
    "name": "Aipom",
    "method": "grass",
    "levels": "6",
-   "rate": "20%"
+   "rate": "20%",
+   "step": 20
   },
   {
    "dex": 322,
    "name": "Nincada",
    "method": "grass",
    "levels": "6-7",
-   "rate": "14%"
+   "rate": "14%",
+   "step": 20
   },
   {
    "dex": 30,
    "name": "Nidoran♀",
    "method": "grass",
    "levels": "7",
-   "rate": "10%"
+   "rate": "10%",
+   "step": 20
   },
   {
    "dex": 33,
    "name": "Nidoran♂",
    "method": "grass",
    "levels": "6",
-   "rate": "10%"
+   "rate": "10%",
+   "step": 20
   },
   {
    "dex": 70,
    "name": "Abra",
    "method": "grass",
    "levels": "7",
-   "rate": "10%"
+   "rate": "10%",
+   "step": 20
   },
   {
    "dex": 307,
    "name": "Taillow",
    "method": "grass",
    "levels": "7-8",
-   "rate": "10%"
+   "rate": "10%",
+   "step": 20
   },
   {
    "dex": 332,
    "name": "Skitty",
    "method": "grass",
    "levels": "7-8",
-   "rate": "6%"
+   "rate": "6%",
+   "step": 20
   },
   {
    "dex": 28,

@@ -205,7 +205,7 @@ for e in we['encounters']:
                 method = next(ROD[k] for k, v in rates[field]['groups'].items() if idx in v)
             sp = slot['species'].replace('SPECIES_', '')
             key = (area, method, sp, m['name'])
-            agg = loc['_enc'].setdefault(key, {'rate': 0, 'min': 999, 'max': 0})
+            agg = loc['_enc'].setdefault(key, {'rate': 0, 'min': 999, 'max': 0, 'step': data.get('encounter_rate')})
             agg['rate'] += r[idx]; agg['min'] = min(agg['min'], slot['min_level']); agg['max'] = max(agg['max'], slot['max_level'])
 
 # item balls
@@ -532,7 +532,7 @@ for loc in locs.values():
     wild = []
     for (area, method, sp, mapname), a in loc.pop('_enc').items():
         lv = str(a['min']) if a['min'] == a['max'] else f"{a['min']}-{a['max']}"
-        row = {**mon('SPECIES_' + sp), 'method': method, 'levels': lv, 'rate': f"{a['rate']}%", 'area': area, '_map': mapname}
+        row = {**mon('SPECIES_' + sp), 'method': method, 'levels': lv, 'rate': f"{a['rate']}%", **({'step': a['step']} if a.get('step') else {}), 'area': area, '_map': mapname}
         gate = AREA_AFTER.get(mapname) or AREA_AFTER.get((loc['id'], method))
         if gate:
             row['after'] = gate[0]

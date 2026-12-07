@@ -8,7 +8,8 @@
    "method": "grass",
    "levels": "40-50",
    "rate": "100%",
-   "area": "1F"
+   "area": "1F",
+   "step": 10
   },
   {
    "dex": 272,
@@ -16,7 +17,8 @@
    "method": "grass",
    "levels": "40-50",
    "rate": "100%",
-   "area": "B1F"
+   "area": "B1F",
+   "step": 10
   }
  ],
  "items": [

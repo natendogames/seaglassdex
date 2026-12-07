@@ -7,77 +7,88 @@
    "name": "Tentacool",
    "method": "surf",
    "levels": "5-35",
-   "rate": "60%"
+   "rate": "60%",
+   "step": 4
   },
   {
    "dex": 309,
    "name": "Wingull",
    "method": "surf",
    "levels": "10-30",
-   "rate": "35%"
+   "rate": "35%",
+   "step": 4
   },
   {
    "dex": 310,
    "name": "Pelipper",
    "method": "surf",
    "levels": "25-30",
-   "rate": "5%"
+   "rate": "5%",
+   "step": 4
   },
   {
    "dex": 155,
    "name": "Magikarp",
    "method": "old-rod",
    "levels": "5-10",
-   "rate": "70%"
+   "rate": "70%",
+   "step": 10
   },
   {
    "dex": 79,
    "name": "Tentacool",
    "method": "old-rod",
    "levels": "5-10",
-   "rate": "30%"
+   "rate": "30%",
+   "step": 10
   },
   {
    "dex": 155,
    "name": "Magikarp",
    "method": "good-rod",
    "levels": "10-30",
-   "rate": "60%"
+   "rate": "60%",
+   "step": 10
   },
   {
    "dex": 354,
    "name": "Wailmer",
    "method": "good-rod",
    "levels": "10-30",
-   "rate": "20%"
+   "rate": "20%",
+   "step": 10
   },
   {
    "dex": 406,
    "name": "Luvdisc",
    "method": "good-rod",
    "levels": "10-30",
-   "rate": "20%"
+   "rate": "20%",
+   "step": 10
   },
   {
    "dex": 259,
    "name": "Corsola",
    "method": "super-rod",
    "levels": "30-35",
-   "rate": "55%"
+   "rate": "55%",
+   "step": 10
   },
   {
    "dex": 406,
    "name": "Luvdisc",
    "method": "super-rod",
    "levels": "30-35",
-   "rate": "40%"
+   "rate": "40%",
+   "step": 10
   },
   {
    "dex": 354,
    "name": "Wailmer",
    "method": "super-rod",
    "levels": "35-45",
-   "rate": "5%"
+   "rate": "5%",
+   "step": 10
   }
  ],
  "items": [],
