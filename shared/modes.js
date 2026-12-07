@@ -19,7 +19,7 @@ function nuzAllows(loc, dex) {
 // The level cap: the strongest Pokémon of the next key battle you haven't won (story order).
 function nuzCap() {
   const s = cur();
-  const next = state.trainers.find(t => ['Leader', 'Elite Four', 'Champion'].includes(t.class) && !s.checks[trainerKey(t.location, t)]);
+  const next = state.trainers.find(t => MODE_CFG.keyBattle(t) && !s.checks[trainerKey(t.location, t)]);
   if (!next) return null;
   const party = next.party || Object.values(next.byStarter || {})[0] || [];
   return { t: next, cap: Math.max(...party.map(p => p.level)) };
@@ -101,7 +101,7 @@ function renderShiny() {
   const s = cur(); s.shiny ||= [];
   const hunts = s.shiny;
   const chance = n => (1 - Math.pow(1 - 1 / SHINY_ODDS, n)) * 100;
-  view.innerHTML = `<div class="card"><p class="note">Gen 3 shiny odds are 1 in ${SHINY_ODDS.toLocaleString()} for every wild encounter, egg, gift or soft reset. Seaglass has a Shiny Charm (check the Fortree City gifts) and DexNav chaining, which both raise the odds.</p>
+  view.innerHTML = `<div class="card"><p class="note">Gen 3 shiny odds are 1 in ${SHINY_ODDS.toLocaleString()} for every wild encounter, egg, gift or soft reset. ${MODE_CFG.shinyNote}</p>
     <div class="toolbar"><input type="search" id="shnew" style="flex:1" placeholder="Start a hunt for… (type a name)"></div></div>
     ${hunts.map((h, i) => `<div class="card shiny ${h.found ? 'checked' : ''}"><div class="mhead"><b>${esc(mon(h.dex).name)}</b> ${types(h.dex)} ${h.found ? `<span class="tag good">Found after ${h.count.toLocaleString()} · ${esc(h.found)}</span>` : ''}<button class="icon-x" data-shdel="${i}" aria-label="Delete hunt">&times;</button></div>
       <div class="shcount">${h.count.toLocaleString()}</div>
@@ -124,17 +124,17 @@ function livingHow(n) {
   return 'trade';
 }
 function renderLiving() {
-  const s = cur(), hoennOnly = (state.livingScope || 'hoenn') === 'hoenn';
-  const nums = (hoennOnly ? state.dex.filter(p => p.hoenn).sort((a, b) => a.hoenn - b.hoenn) : state.dex).map(p => p.dex), max = nums.length;
+  const s = cur(), scopes = MODE_CFG.livingScopes(), sc = scopes.find(x => x.id === state.livingScope) || scopes.find(x => x.id === MODE_CFG.livingDefault) || scopes[0];
+  const nums = state.dex.filter(sc.pick).sort(sc.sort || ((a, b) => a.dex - b.dex)).map(p => p.dex), max = nums.length;
   const have = nums.filter(n => s.checks[`living:${n}`]).length;
   let html = `<div class="card"><b>${have}/${max}</b> in your boxes ${bar(have, max)}
-    <div class="chips" style="margin-top:8px"><button class="chip ${hoennOnly ? 'on' : ''}" data-lv="hoenn">Seaglass dex 430</button><button class="chip ${!hoennOnly ? 'on' : ''}" data-lv="national">All ${state.dex.length}</button></div>
+    <div class="chips" style="margin-top:8px">${scopes.map(x => `<button class="chip ${x === sc ? 'on' : ''}" data-lv="${x.id}">${esc(x.label)}</button>`).join('')}</div>
     <p class="note">Tap a Pokémon when it's in your PC. Colours: <span class="lv catch">catch</span> <span class="lv evolve">evolve one</span> <span class="lv trade">trade</span> <span class="lv event">event</span>. Evolved ones need a second copy of the line.</p></div>`;
   for (let b = 0; b * 30 < max; b++) {
     html += `<h2>Box ${b + 1}</h2><div class="card boxgrid">`;
     for (const n of nums.slice(b * 30, b * 30 + 30)) {
       const on = s.checks[`living:${n}`];
-      html += `<button class="cell ${on ? 'on' : livingHow(n)}" data-living="${n}" title="${esc(mon(n).name)}">${hoennOnly ? mon(n).hoenn : n}<small>${esc(mon(n).name.slice(0, 7))}</small></button>`;
+      html += `<button class="cell ${on ? 'on' : livingHow(n)}" data-living="${n}" title="${esc(mon(n).name)}">${sc.num ? sc.num(mon(n)) : n}<small>${esc(mon(n).name.slice(0, 7))}</small></button>`;
     }
     html += '</div>';
   }

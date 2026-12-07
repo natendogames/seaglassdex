@@ -1,13 +1,13 @@
 'use strict';
-// Read a Pokémon Emerald battery save (.sav, 128 KB) and tick off what it shows: Pokédex caught flags, items picked
+// Read a battery save (.sav, 128 KB) and tick off what it shows: Pokédex caught flags, items picked
 // up (ground and hidden), trainers beaten, and your party (species, level, moves) into the Battle plan.
-// Layout from the pret/pokeemerald decompilation (include/global.h, include/save.h); flag numbers per checklist row
+// Layout from the pret decompilation of the game (include/global.h, include/save.h; SAVE_CFG in game-config.js); flag numbers per checklist row
 // come from data/save-map.json, written by scripts/build_data.py.
 
 const SAV = {
   SECTOR: 0x1000, DATA: 3968, SLOT: 14, SIGNATURE: 0x08012025,
-  SB2: { name: 0x00, gender: 0x08, tid: 0x0A, hours: 0x0E, minutes: 0x10, owned: 0x28, seen: 0x5C, key: 0xAC },
-  SB1: { partyCount: 0x234, party: 0x238, money: 0x490, flags: 0x1270, flagBytes: 0x12C }
+  SB2: SAVE_CFG.SB2,
+  SB1: SAVE_CFG.SB1
 };
 const SUB_ORDER = ['GAEM', 'GAME', 'GEAM', 'GEMA', 'GMAE', 'GMEA', 'AGEM', 'AGME', 'AEGM', 'AEMG', 'AMGE', 'AMEG',
   'EGAM', 'EGMA', 'EAGM', 'EAMG', 'EMGA', 'EMAG', 'MGAE', 'MGEA', 'MAGE', 'MAEG', 'MEGA', 'MEAG'];
@@ -35,7 +35,7 @@ function pickSlot(buf) {
     }
     return ok && [0, 1, 2, 3, 4].every(id => id in sectors) ? { sectors, counter } : null;
   }).filter(Boolean);
-  if (!slots.length) throw new Error("This doesn't look like a Pokémon Emerald save file.");
+  if (!slots.length) throw new Error(`This doesn't look like a ${SAVE_CFG.name} save file.`);
   return slots.sort((a, b) => b.counter - a.counter)[0];
 }
 function readBlock(buf, slot, ids) {
@@ -63,7 +63,7 @@ function parseSave(buf, map) {
   const flag = n => n >= 0 && n < SAV.SB1.flagBytes * 8 && !!bit(sb1, SAV.SB1.flags, n);
   const checks = [];
   for (const [k, f] of Object.entries(map.flags)) if (Array.isArray(f) ? f.some(flag) : flag(f)) checks.push(k);
-  const count = Math.min(6, sb1.getUint8(SAV.SB1.partyCount));
+  const count = Math.min(6, (SAVE_CFG.partyWide ? sb1.getUint32(SAV.SB1.partyCount, true) : sb1.getUint8(SAV.SB1.partyCount)));
   const party = [];
   for (let i = 0; i < count; i++) { const m = readMon(sb1, SAV.SB1.party + i * 100, map); if (m.dex >= 1 && m.dex <= 386) party.push(m); }
   const key = sb2.getUint32(SAV.SB2.key, true);
@@ -71,7 +71,7 @@ function parseSave(buf, map) {
     name: gen3Text([...new Uint8Array(sb2.buffer, SAV.SB2.name, 8)]), tid: sb2.getUint16(SAV.SB2.tid, true),
     time: `${sb2.getUint16(SAV.SB2.hours, true)}:${String(sb2.getUint8(SAV.SB2.minutes)).padStart(2, '0')}`,
     money: (sb1.getUint32(SAV.SB1.money, true) ^ key) >>> 0, owned, seen, checks, party,
-    badges: map.badges.filter(flag).length, player: sb2.getUint8(SAV.SB2.gender) ? 'May' : 'Brendan'
+    badges: map.badges.filter(flag).length, player: SAV.SB2.gender === undefined ? null : sb2.getUint8(SAV.SB2.gender) ? 'May' : 'Brendan'
   };
 }
 function applySave(r, replace) {
@@ -96,7 +96,7 @@ function renderImport() {
     It ticks off Pokémon you've caught, items you've picked up, trainers you've beaten, and puts your party with levels and moves in the Battle plan.
     Gifts, shop TMs and choices aren't stored in a way the app can read, so tick those yourself.</p>
     <label class="btn">Choose .sav file<input type="file" id="savfile" accept=".sav,.srm,.fla,application/octet-stream" hidden></label>
-    <p class="note">Seaglass saves follow the pokeemerald-expansion layout, which this reader hasn't been tested against: check the result before relying on it. This reads Emerald-family saves only. Ruby, Sapphire, FireRed and LeafGreen saves are laid out differently.</p></div>
+    <p class="note">${SAVE_CFG.note()}</p></div>
     ${r ? `<div class="card"><b>${esc(r.name || 'Trainer')}</b> <span class="note">ID ${String(r.tid).padStart(5, '0')} · ${esc(r.time)} played · ₽${r.money.toLocaleString()} · ${r.badges} badges</span>
       <table class="mini" style="margin-top:8px"><tr><td>Pokédex</td><td>${r.owned.length} caught, ${r.seen.length} seen</td></tr>
       <tr><td>Items picked up</td><td>${r.checks.filter(k => k.includes(':item:')).length}</td></tr>
@@ -115,7 +115,7 @@ function renderImport() {
   const done = replace => { applySave(r, replace); state.saveRead = null; alert('Done. Your checklist is updated.'); location.hash = '#/progress'; };
   if (r) {
     document.getElementById('savmerge').onclick = () => done(false);
-    document.getElementById('savreplace').onclick = () => { if (confirm(`Replace caught Pokémon, items and trainers on your checklist with what's in this save?`)) done(true); };
+    document.getElementById('savreplace').onclick = () => { if (confirm(`Replace caught Pokémon, items and trainers on your ${SAVE_CFG.listName()}checklist with what's in this save?`)) done(true); };
   }
 }
 TOOLS.push({ id: 'import', title: 'Import a save file', desc: 'Read your .sav and tick off caught Pokémon, items and trainers automatically', render: renderImport });
