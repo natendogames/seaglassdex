@@ -65,3 +65,11 @@ GitHub Actions runs these on every push and pull request:
 - `tests/high_value.js`: the ★ "worth catching" flags only name your next key battles (up to the second Gym Leader you haven't beaten), never a legendary or a Pokémon you already have, and only one you can catch by then.
 
 Progress keys are `dex:<number>` for Pokémon and `<location-id>:item:<id>` or `<location-id>:gift:<id>` for checklists, so keep ids stable.
+
+## Shared code
+
+`shared/` holds the code that is the same in the FireRed/LeafGreen, Emerald and Seaglass apps (catch plan, high-value flags, auto team, training picks, map drawing, game progress, world map, Up next). Per-game settings (badges, HMs, story events, shop balls, Safari Zone text) are in `game-config.js`. Don't edit a shared file in only one repo:
+
+1. edit `shared/<file>.js`, run `node scripts/shared.js write`;
+2. in the other two repos on a branch of the same name, run `node scripts/shared.js pull ../<this repo>`;
+3. CI (`node scripts/shared.js check` and, on pull requests, `remote`) fails if the files differ between the repos.

@@ -5,9 +5,6 @@
 // Ball is never part of a plan. Loaded after tools.js (uses catchChance from features.js).
 
 // Balls sold in shops, with the earliest story point you can buy each one
-const SHOP_WHEN = { 'After you earn four badges': () => stageOf('lavaridge-town') + 0.5,
-  'After you meet the Devon employee on Route 116': () => stageOf('rusturf-tunnel') + 0.5 };
-const CATCH_BALLS = ['Poké Ball', 'Great Ball', 'Ultra Ball', 'Net Ball', 'Nest Ball', 'Dive Ball', 'Repeat Ball', 'Timer Ball'];
 function ballShops() {
   if (state.ballShops) return state.ballShops;
   const out = {};
@@ -147,10 +144,7 @@ function renderCatchPlan(locId, dexArg) {
   // Safari Zone: no battling, so only Safari Balls and Pokéblocks
   if (loc?.id === 'safari-zone') {
     const c = catchChance(rate, 1.5, 1, 1), flee = Math.min(100, Math.floor((p.safariFlee || 0) * 100 / 1275) * 5);
-    html += `<h2>Safari Zone plan</h2><div class="card"><table class="mini"><tr><td>Safari Ball, each throw</td><td><b>${fmtPct(c)}</b> (${throwsText(c)})</td></tr>
-      <tr><td>Chance it runs each turn</td><td><b>about ${flee}%</b></td></tr></table>
-      <p class="note"><b>Recommended:</b> ${flee >= 40 && c < 0.3 ? 'it runs often, so throw a Safari Ball every turn and hope.' : 'throw Safari Balls every turn. A Pokéblock of a flavour it likes makes it less likely to run, but never raises the catch odds.'}
-      You get 30 Safari Balls and 500 steps a visit. You can't battle or use your own balls here.</p></div>`;
+    html += safariPlanHtml(p, rate, c, flee);
     view.innerHTML = html;
     return;
   }

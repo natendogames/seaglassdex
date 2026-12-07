@@ -76,7 +76,7 @@ const KANTO_OK = [/A peculiar box made by Silph Co\./, /Pewter Crunchies/];
   const dataFiles = ['data/walkthrough.json', 'data/extras.json', 'data/items.json', 'data/trainers.json', 'data/tms.json', 'data/team-plan.json', 'data/locations.json']
     .concat(J('data/locations.json').locations.map(l => 'data/' + l.file));
   for (const f of dataFiles) scan(f, fs.readFileSync(path.join(ROOT, f), 'utf8'));
-  for (const f of ['app.js', 'features.js', 'tools.js', 'trackers.js', 'modes.js', 'map.js', 'catchplan.js', 'saveimport.js', 'index.html', 'manifest.webmanifest']) {
+  for (const f of ['app.js', 'features.js', 'tools.js', 'trackers.js', 'modes.js', 'map.js', 'shared/catchplan.js', 'game-config.js', 'saveimport.js', 'index.html', 'manifest.webmanifest']) {
     // drop trailing // comments too, so notes about the sister app don't count
     scan(f, fs.readFileSync(path.join(ROOT, f), 'utf8').split('\n').map(l => l.replace(/\s\/\/ .*$/, '')).join('\n'));
   }
