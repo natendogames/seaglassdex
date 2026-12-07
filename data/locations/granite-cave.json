@@ -8,8 +8,8 @@
    "method": "grass",
    "levels": "7-8",
    "rate": "30%",
-   "area": "1F",
-   "step": 10
+   "step": 10,
+   "area": "1F"
   },
   {
    "dex": 328,
@@ -17,8 +17,8 @@
    "method": "grass",
    "levels": "7-8",
    "rate": "30%",
-   "area": "1F",
-   "step": 10
+   "step": 10,
+   "area": "1F"
   },
   {
    "dex": 55,
@@ -26,8 +26,8 @@
    "method": "grass",
    "levels": "9",
    "rate": "10%",
-   "area": "1F",
-   "step": 10
+   "step": 10,
+   "area": "1F"
   },
   {
    "dex": 70,
@@ -35,8 +35,8 @@
    "method": "grass",
    "levels": "8",
    "rate": "10%",
-   "area": "1F",
-   "step": 10
+   "step": 10,
+   "area": "1F"
   },
   {
    "dex": 73,
@@ -44,8 +44,8 @@
    "method": "grass",
    "levels": "6-10",
    "rate": "10%",
-   "area": "1F",
-   "step": 10
+   "step": 10,
+   "area": "1F"
   },
   {
    "dex": 81,
@@ -53,8 +53,8 @@
    "method": "grass",
    "levels": "6-9",
    "rate": "10%",
-   "area": "1F",
-   "step": 10
+   "step": 10,
+   "area": "1F"
   },
   {
    "dex": 336,
@@ -62,8 +62,8 @@
    "method": "grass",
    "levels": "9-11",
    "rate": "40%",
-   "area": "B1F",
-   "step": 10
+   "step": 10,
+   "area": "B1F"
   },
   {
    "dex": 44,
@@ -71,8 +71,8 @@
    "method": "grass",
    "levels": "9-10",
    "rate": "30%",
-   "area": "B1F",
-   "step": 10
+   "step": 10,
+   "area": "B1F"
   },
   {
    "dex": 73,
@@ -80,8 +80,8 @@
    "method": "grass",
    "levels": "9",
    "rate": "10%",
-   "area": "B1F",
-   "step": 10
+   "step": 10,
+   "area": "B1F"
   },
   {
    "dex": 328,
@@ -89,8 +89,8 @@
    "method": "grass",
    "levels": "10-11",
    "rate": "10%",
-   "area": "B1F",
-   "step": 10
+   "step": 10,
+   "area": "B1F"
   },
   {
    "dex": 81,
@@ -98,8 +98,8 @@
    "method": "grass",
    "levels": "10",
    "rate": "8%",
-   "area": "B1F",
-   "step": 10
+   "step": 10,
+   "area": "B1F"
   },
   {
    "dex": 334,
@@ -107,8 +107,8 @@
    "method": "grass",
    "levels": "9-11",
    "rate": "2%",
-   "area": "B1F",
-   "step": 10
+   "step": 10,
+   "area": "B1F"
   },
   {
    "dex": 336,
@@ -116,8 +116,8 @@
    "method": "grass",
    "levels": "10-11",
    "rate": "30%",
-   "area": "B2F",
-   "step": 10
+   "step": 10,
+   "area": "B2F"
   },
   {
    "dex": 44,
@@ -125,8 +125,8 @@
    "method": "grass",
    "levels": "10",
    "rate": "20%",
-   "area": "B2F",
-   "step": 10
+   "step": 10,
+   "area": "B2F"
   },
   {
    "dex": 114,
@@ -134,8 +134,8 @@
    "method": "grass",
    "levels": "12",
    "rate": "10%",
-   "area": "B2F",
-   "step": 10
+   "step": 10,
+   "area": "B2F"
   },
   {
    "dex": 334,
@@ -143,8 +143,8 @@
    "method": "grass",
    "levels": "10-12",
    "rate": "10%",
-   "area": "B2F",
-   "step": 10
+   "step": 10,
+   "area": "B2F"
   },
   {
    "dex": 335,
@@ -152,8 +152,8 @@
    "method": "grass",
    "levels": "11",
    "rate": "10%",
-   "area": "B2F",
-   "step": 10
+   "step": 10,
+   "area": "B2F"
   },
   {
    "dex": 387,
@@ -161,8 +161,8 @@
    "method": "grass",
    "levels": "10",
    "rate": "10%",
-   "area": "B2F",
-   "step": 10
+   "step": 10,
+   "area": "B2F"
   },
   {
    "dex": 101,
@@ -170,8 +170,8 @@
    "method": "grass",
    "levels": "10",
    "rate": "5%",
-   "area": "B2F",
-   "step": 10
+   "step": 10,
+   "area": "B2F"
   },
   {
    "dex": 231,
@@ -179,8 +179,8 @@
    "method": "grass",
    "levels": "11",
    "rate": "5%",
-   "area": "B2F",
-   "step": 10
+   "step": 10,
+   "area": "B2F"
   },
   {
    "dex": 81,
@@ -188,8 +188,8 @@
    "method": "rock-smash",
    "levels": "5-20",
    "rate": "70%",
-   "area": "B2F",
-   "step": 20
+   "step": 20,
+   "area": "B2F"
   },
   {
    "dex": 330,
@@ -197,8 +197,8 @@
    "method": "rock-smash",
    "levels": "10-20",
    "rate": "30%",
-   "area": "B2F",
-   "step": 20
+   "step": 20,
+   "area": "B2F"
   },
   {
    "dex": 104,
@@ -206,8 +206,8 @@
    "method": "grass",
    "levels": "8",
    "rate": "30%",
-   "area": "Steven's Room",
-   "step": 10
+   "step": 10,
+   "area": "Steven's Room"
   },
   {
    "dex": 44,
@@ -215,8 +215,8 @@
    "method": "grass",
    "levels": "7",
    "rate": "20%",
-   "area": "Steven's Room",
-   "step": 10
+   "step": 10,
+   "area": "Steven's Room"
   },
   {
    "dex": 328,
@@ -224,8 +224,8 @@
    "method": "grass",
    "levels": "6-7",
    "rate": "15%",
-   "area": "Steven's Room",
-   "step": 10
+   "step": 10,
+   "area": "Steven's Room"
   },
   {
    "dex": 356,
@@ -233,8 +233,8 @@
    "method": "grass",
    "levels": "9-10",
    "rate": "15%",
-   "area": "Steven's Room",
-   "step": 10
+   "step": 10,
+   "area": "Steven's Room"
   },
   {
    "dex": 70,
@@ -242,8 +242,8 @@
    "method": "grass",
    "levels": "8",
    "rate": "10%",
-   "area": "Steven's Room",
-   "step": 10
+   "step": 10,
+   "area": "Steven's Room"
   },
   {
    "dex": 336,
@@ -251,8 +251,8 @@
    "method": "grass",
    "levels": "7-8",
    "rate": "10%",
-   "area": "Steven's Room",
-   "step": 10
+   "step": 10,
+   "area": "Steven's Room"
   },
   {
    "dex": 184,

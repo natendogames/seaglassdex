@@ -8,10 +8,10 @@
    "method": "surf",
    "levels": "5-35",
    "rate": "99%",
+   "step": 4,
    "area": "Hidden Floor Corridors",
    "after": "seafloor-cavern",
-   "notes": "Below deck: needs Dive.",
-   "step": 4
+   "notes": "Below deck: needs Dive."
   },
   {
    "dex": 80,
@@ -19,10 +19,10 @@
    "method": "surf",
    "levels": "30-35",
    "rate": "1%",
+   "step": 4,
    "area": "Hidden Floor Corridors",
    "after": "seafloor-cavern",
-   "notes": "Below deck: needs Dive.",
-   "step": 4
+   "notes": "Below deck: needs Dive."
   },
   {
    "dex": 155,
@@ -30,10 +30,10 @@
    "method": "old-rod",
    "levels": "5-10",
    "rate": "70%",
+   "step": 20,
    "area": "Hidden Floor Corridors",
    "after": "seafloor-cavern",
-   "notes": "Below deck: needs Dive.",
-   "step": 20
+   "notes": "Below deck: needs Dive."
   },
   {
    "dex": 79,
@@ -41,10 +41,10 @@
    "method": "old-rod",
    "levels": "5-10",
    "rate": "30%",
+   "step": 20,
    "area": "Hidden Floor Corridors",
    "after": "seafloor-cavern",
-   "notes": "Below deck: needs Dive.",
-   "step": 20
+   "notes": "Below deck: needs Dive."
   },
   {
    "dex": 155,
@@ -52,10 +52,10 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "60%",
+   "step": 20,
    "area": "Hidden Floor Corridors",
    "after": "seafloor-cavern",
-   "notes": "Below deck: needs Dive.",
-   "step": 20
+   "notes": "Below deck: needs Dive."
   },
   {
    "dex": 79,
@@ -63,10 +63,10 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "40%",
+   "step": 20,
    "area": "Hidden Floor Corridors",
    "after": "seafloor-cavern",
-   "notes": "Below deck: needs Dive.",
-   "step": 20
+   "notes": "Below deck: needs Dive."
   },
   {
    "dex": 79,
@@ -74,10 +74,10 @@
    "method": "super-rod",
    "levels": "25-35",
    "rate": "80%",
+   "step": 20,
    "area": "Hidden Floor Corridors",
    "after": "seafloor-cavern",
-   "notes": "Below deck: needs Dive.",
-   "step": 20
+   "notes": "Below deck: needs Dive."
   },
   {
    "dex": 80,
@@ -85,10 +85,10 @@
    "method": "super-rod",
    "levels": "20-35",
    "rate": "20%",
+   "step": 20,
    "area": "Hidden Floor Corridors",
    "after": "seafloor-cavern",
-   "notes": "Below deck: needs Dive.",
-   "step": 20
+   "notes": "Below deck: needs Dive."
   },
   {
    "dex": 79,
@@ -96,8 +96,8 @@
    "method": "surf",
    "levels": "5-35",
    "rate": "99%",
-   "area": "Rooms B1F",
-   "step": 4
+   "step": 4,
+   "area": "Rooms B1F"
   },
   {
    "dex": 80,
@@ -105,8 +105,8 @@
    "method": "surf",
    "levels": "30-35",
    "rate": "1%",
-   "area": "Rooms B1F",
-   "step": 4
+   "step": 4,
+   "area": "Rooms B1F"
   },
   {
    "dex": 155,
@@ -114,8 +114,8 @@
    "method": "old-rod",
    "levels": "5-10",
    "rate": "70%",
-   "area": "Rooms B1F",
-   "step": 20
+   "step": 20,
+   "area": "Rooms B1F"
   },
   {
    "dex": 79,
@@ -123,8 +123,8 @@
    "method": "old-rod",
    "levels": "5-10",
    "rate": "30%",
-   "area": "Rooms B1F",
-   "step": 20
+   "step": 20,
+   "area": "Rooms B1F"
   },
   {
    "dex": 155,
@@ -132,8 +132,8 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "60%",
-   "area": "Rooms B1F",
-   "step": 20
+   "step": 20,
+   "area": "Rooms B1F"
   },
   {
    "dex": 79,
@@ -141,8 +141,8 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "40%",
-   "area": "Rooms B1F",
-   "step": 20
+   "step": 20,
+   "area": "Rooms B1F"
   },
   {
    "dex": 79,
@@ -150,8 +150,8 @@
    "method": "super-rod",
    "levels": "25-35",
    "rate": "80%",
-   "area": "Rooms B1F",
-   "step": 20
+   "step": 20,
+   "area": "Rooms B1F"
   },
   {
    "dex": 80,
@@ -159,8 +159,8 @@
    "method": "super-rod",
    "levels": "20-35",
    "rate": "20%",
-   "area": "Rooms B1F",
-   "step": 20
+   "step": 20,
+   "area": "Rooms B1F"
   }
  ],
  "items": [

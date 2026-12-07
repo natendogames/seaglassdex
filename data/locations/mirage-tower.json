@@ -8,10 +8,10 @@
    "method": "grass",
    "levels": "20-24",
    "rate": "50%",
+   "step": 10,
    "area": "1F",
    "after": "lavaridge-town",
-   "notes": "In the desert (Go-Goggles from Lavaridge Town). Gone once you take a fossil.",
-   "step": 10
+   "notes": "In the desert (Go-Goggles from Lavaridge Town). Gone once you take a fossil."
   },
   {
    "dex": 362,
@@ -19,10 +19,10 @@
    "method": "grass",
    "levels": "20-24",
    "rate": "50%",
+   "step": 10,
    "area": "1F",
    "after": "lavaridge-town",
-   "notes": "In the desert (Go-Goggles from Lavaridge Town). Gone once you take a fossil.",
-   "step": 10
+   "notes": "In the desert (Go-Goggles from Lavaridge Town). Gone once you take a fossil."
   },
   {
    "dex": 28,
@@ -30,10 +30,10 @@
    "method": "grass",
    "levels": "20-24",
    "rate": "50%",
+   "step": 10,
    "area": "2F",
    "after": "lavaridge-town",
-   "notes": "Needs the Mach Bike.",
-   "step": 10
+   "notes": "Needs the Mach Bike."
   },
   {
    "dex": 362,
@@ -41,10 +41,10 @@
    "method": "grass",
    "levels": "20-24",
    "rate": "50%",
+   "step": 10,
    "area": "2F",
    "after": "lavaridge-town",
-   "notes": "Needs the Mach Bike.",
-   "step": 10
+   "notes": "Needs the Mach Bike."
   },
   {
    "dex": 28,
@@ -52,10 +52,10 @@
    "method": "grass",
    "levels": "20-24",
    "rate": "50%",
+   "step": 10,
    "area": "3F",
    "after": "lavaridge-town",
-   "notes": "Needs Rock Smash and the Mach Bike.",
-   "step": 10
+   "notes": "Needs Rock Smash and the Mach Bike."
   },
   {
    "dex": 362,
@@ -63,10 +63,10 @@
    "method": "grass",
    "levels": "20-24",
    "rate": "50%",
+   "step": 10,
    "area": "3F",
    "after": "lavaridge-town",
-   "notes": "Needs Rock Smash and the Mach Bike.",
-   "step": 10
+   "notes": "Needs Rock Smash and the Mach Bike."
   },
   {
    "dex": 28,
@@ -74,10 +74,10 @@
    "method": "grass",
    "levels": "20-24",
    "rate": "50%",
+   "step": 10,
    "area": "4F",
    "after": "lavaridge-town",
-   "notes": "Needs Rock Smash and the Mach Bike.",
-   "step": 10
+   "notes": "Needs Rock Smash and the Mach Bike."
   },
   {
    "dex": 362,
@@ -85,10 +85,10 @@
    "method": "grass",
    "levels": "20-24",
    "rate": "50%",
+   "step": 10,
    "area": "4F",
    "after": "lavaridge-town",
-   "notes": "Needs Rock Smash and the Mach Bike.",
-   "step": 10
+   "notes": "Needs Rock Smash and the Mach Bike."
   }
  ],
  "items": [],

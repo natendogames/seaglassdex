@@ -1010,6 +1010,10 @@ def _gate_ok(g):
 GATES = [g for g in GATES if _gate_ok(g)]
 world = reach.World(SRC, 'emerald', maps, map_stage, ABILITIES, OBSTACLES, GATES, TRANSPORTS, TILE_NEEDS)
 world.solve(('LittlerootTown', 5, 8))
+# the same walk with every map open from the start (only rooms with a stated reason wait): each tile's stage is then only what
+# the gates, doors and field moves ask for, which is what locks an exit
+free = reach.World(SRC, 'emerald', maps, lambda n: None if map_stage(n) is None else (MAP_OPEN[n][0] if n in MAP_OPEN and MAP_OPEN[n][1] else 0), ABILITIES, OBSTACLES, GATES, TRANSPORTS, TILE_NEEDS)
+free.solve(('LittlerootTown', 5, 8))
 key_stages = sorted({k[0] for k in keys})
 def first_visit_until(lid):
     """Everything up to the next key battle at or after a place counts as the first visit (Route 104's north end
@@ -1485,7 +1489,11 @@ def _zone_need(lid, st, why):
     if txt.startswith('Come in from'):  # a part you can only walk to from another place: say when that opens
         return 'From ' + txt[len('Come in from '):], f"{txt}: you can only walk to this part from there, which the story gets you to later"
     return txt
-print('map zones, route lines', mapdraw.overlays(world, OUT, _place_maps, _zone_need))
+def _lock_need(lid, st, why):
+    if lid not in locs or st <= first_visit_until(lid) or why[0] not in ('gate', 'ability', 'map'): return None
+    if why[0] == 'map' and not (why[1] in MAP_OPEN and MAP_OPEN[why[1]][1]): return None
+    return describe(locs[lid], st, *why)
+print('map zones, route lines', mapdraw.overlays(world, OUT, _place_maps, _zone_need, free, _lock_need))
 for loc in locs.values():
     loc.setdefault('trainers', [])
     loc['verified'] = True

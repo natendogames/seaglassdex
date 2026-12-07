@@ -8,8 +8,8 @@
    "method": "grass",
    "levels": "30-31",
    "rate": "40%",
-   "area": "1F",
-   "step": 4
+   "step": 4,
+   "area": "1F"
   },
   {
    "dex": 45,
@@ -17,8 +17,8 @@
    "method": "grass",
    "levels": "32-33",
    "rate": "15%",
-   "area": "1F",
-   "step": 4
+   "step": 4,
+   "area": "1F"
   },
   {
    "dex": 71,
@@ -26,8 +26,8 @@
    "method": "grass",
    "levels": "30",
    "rate": "10%",
-   "area": "1F",
-   "step": 4
+   "step": 4,
+   "area": "1F"
   },
   {
    "dex": 74,
@@ -35,8 +35,8 @@
    "method": "grass",
    "levels": "32",
    "rate": "10%",
-   "area": "1F",
-   "step": 4
+   "step": 4,
+   "area": "1F"
   },
   {
    "dex": 240,
@@ -44,8 +44,8 @@
    "method": "grass",
    "levels": "34",
    "rate": "10%",
-   "area": "1F",
-   "step": 4
+   "step": 4,
+   "area": "1F"
   },
   {
    "dex": 107,
@@ -53,8 +53,8 @@
    "method": "grass",
    "levels": "34",
    "rate": "5%",
-   "area": "1F",
-   "step": 4
+   "step": 4,
+   "area": "1F"
   },
   {
    "dex": 379,
@@ -62,8 +62,8 @@
    "method": "grass",
    "levels": "34",
    "rate": "4%",
-   "area": "1F",
-   "step": 4
+   "step": 4,
+   "area": "1F"
   },
   {
    "dex": 381,
@@ -71,8 +71,8 @@
    "method": "grass",
    "levels": "35",
    "rate": "4%",
-   "area": "1F",
-   "step": 4
+   "step": 4,
+   "area": "1F"
   },
   {
    "dex": 241,
@@ -80,8 +80,8 @@
    "method": "grass",
    "levels": "33-36",
    "rate": "2%",
-   "area": "1F",
-   "step": 4
+   "step": 4,
+   "area": "1F"
   },
   {
    "dex": 44,
@@ -89,8 +89,8 @@
    "method": "grass",
    "levels": "30-31",
    "rate": "40%",
-   "area": "Entrance",
-   "step": 4
+   "step": 4,
+   "area": "Entrance"
   },
   {
    "dex": 45,
@@ -98,8 +98,8 @@
    "method": "grass",
    "levels": "32-34",
    "rate": "15%",
-   "area": "Entrance",
-   "step": 4
+   "step": 4,
+   "area": "Entrance"
   },
   {
    "dex": 71,
@@ -107,8 +107,8 @@
    "method": "grass",
    "levels": "33",
    "rate": "10%",
-   "area": "Entrance",
-   "step": 4
+   "step": 4,
+   "area": "Entrance"
   },
   {
    "dex": 74,
@@ -116,8 +116,8 @@
    "method": "grass",
    "levels": "28",
    "rate": "10%",
-   "area": "Entrance",
-   "step": 4
+   "step": 4,
+   "area": "Entrance"
   },
   {
    "dex": 240,
@@ -125,8 +125,8 @@
    "method": "grass",
    "levels": "29",
    "rate": "10%",
-   "area": "Entrance",
-   "step": 4
+   "step": 4,
+   "area": "Entrance"
   },
   {
    "dex": 107,
@@ -134,8 +134,8 @@
    "method": "grass",
    "levels": "35",
    "rate": "5%",
-   "area": "Entrance",
-   "step": 4
+   "step": 4,
+   "area": "Entrance"
   },
   {
    "dex": 379,
@@ -143,8 +143,8 @@
    "method": "grass",
    "levels": "34",
    "rate": "4%",
-   "area": "Entrance",
-   "step": 4
+   "step": 4,
+   "area": "Entrance"
   },
   {
    "dex": 381,
@@ -152,8 +152,8 @@
    "method": "grass",
    "levels": "35",
    "rate": "4%",
-   "area": "Entrance",
-   "step": 4
+   "step": 4,
+   "area": "Entrance"
   },
   {
    "dex": 241,
@@ -161,8 +161,8 @@
    "method": "grass",
    "levels": "33-36",
    "rate": "2%",
-   "area": "Entrance",
-   "step": 4
+   "step": 4,
+   "area": "Entrance"
   }
  ],
  "items": [],

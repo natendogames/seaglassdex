@@ -8,8 +8,8 @@
    "method": "grass",
    "levels": "26-28",
    "rate": "30%",
-   "area": "Low Tide Entrance Room",
-   "step": 10
+   "step": 10,
+   "area": "Low Tide Entrance Room"
   },
   {
    "dex": 44,
@@ -17,8 +17,8 @@
    "method": "grass",
    "levels": "26-32",
    "rate": "25%",
-   "area": "Low Tide Entrance Room",
-   "step": 10
+   "step": 10,
+   "area": "Low Tide Entrance Room"
   },
   {
    "dex": 67,
@@ -26,8 +26,8 @@
    "method": "grass",
    "levels": "28-30",
    "rate": "20%",
-   "area": "Low Tide Entrance Room",
-   "step": 10
+   "step": 10,
+   "area": "Low Tide Entrance Room"
   },
   {
    "dex": 99,
@@ -35,8 +35,8 @@
    "method": "grass",
    "levels": "32",
    "rate": "13%",
-   "area": "Low Tide Entrance Room",
-   "step": 10
+   "step": 10,
+   "area": "Low Tide Entrance Room"
   },
   {
    "dex": 262,
@@ -44,8 +44,8 @@
    "method": "grass",
    "levels": "30",
    "rate": "10%",
-   "area": "Low Tide Entrance Room",
-   "step": 10
+   "step": 10,
+   "area": "Low Tide Entrance Room"
   },
   {
    "dex": 257,
@@ -53,8 +53,8 @@
    "method": "grass",
    "levels": "32",
    "rate": "2%",
-   "area": "Low Tide Entrance Room",
-   "step": 10
+   "step": 10,
+   "area": "Low Tide Entrance Room"
   },
   {
    "dex": 79,
@@ -62,8 +62,8 @@
    "method": "surf",
    "levels": "5-35",
    "rate": "60%",
-   "area": "Low Tide Entrance Room",
-   "step": 4
+   "step": 4,
+   "area": "Low Tide Entrance Room"
   },
   {
    "dex": 44,
@@ -71,8 +71,8 @@
    "method": "surf",
    "levels": "5-35",
    "rate": "30%",
-   "area": "Low Tide Entrance Room",
-   "step": 4
+   "step": 4,
+   "area": "Low Tide Entrance Room"
   },
   {
    "dex": 399,
@@ -80,8 +80,8 @@
    "method": "surf",
    "levels": "25-35",
    "rate": "10%",
-   "area": "Low Tide Entrance Room",
-   "step": 4
+   "step": 4,
+   "area": "Low Tide Entrance Room"
   },
   {
    "dex": 155,
@@ -89,8 +89,8 @@
    "method": "old-rod",
    "levels": "5-10",
    "rate": "70%",
-   "area": "Low Tide Entrance Room",
-   "step": 10
+   "step": 10,
+   "area": "Low Tide Entrance Room"
   },
   {
    "dex": 79,
@@ -98,8 +98,8 @@
    "method": "old-rod",
    "levels": "5-10",
    "rate": "30%",
-   "area": "Low Tide Entrance Room",
-   "step": 10
+   "step": 10,
+   "area": "Low Tide Entrance Room"
   },
   {
    "dex": 155,
@@ -107,8 +107,8 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "60%",
-   "area": "Low Tide Entrance Room",
-   "step": 10
+   "step": 10,
+   "area": "Low Tide Entrance Room"
   },
   {
    "dex": 79,
@@ -116,8 +116,8 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "20%",
-   "area": "Low Tide Entrance Room",
-   "step": 10
+   "step": 10,
+   "area": "Low Tide Entrance Room"
   },
   {
    "dex": 354,
@@ -125,8 +125,8 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "20%",
-   "area": "Low Tide Entrance Room",
-   "step": 10
+   "step": 10,
+   "area": "Low Tide Entrance Room"
   },
   {
    "dex": 354,
@@ -134,8 +134,8 @@
    "method": "super-rod",
    "levels": "20-45",
    "rate": "100%",
-   "area": "Low Tide Entrance Room",
-   "step": 10
+   "step": 10,
+   "area": "Low Tide Entrance Room"
   },
   {
    "dex": 399,
@@ -143,8 +143,8 @@
    "method": "grass",
    "levels": "26-30",
    "rate": "40%",
-   "area": "Low Tide Ice Room",
-   "step": 10
+   "step": 10,
+   "area": "Low Tide Ice Room"
   },
   {
    "dex": 44,
@@ -152,8 +152,8 @@
    "method": "grass",
    "levels": "26-28",
    "rate": "30%",
-   "area": "Low Tide Ice Room",
-   "step": 10
+   "step": 10,
+   "area": "Low Tide Ice Room"
   },
   {
    "dex": 396,
@@ -161,8 +161,8 @@
    "method": "grass",
    "levels": "26-30",
    "rate": "19%",
-   "area": "Low Tide Ice Room",
-   "step": 10
+   "step": 10,
+   "area": "Low Tide Ice Room"
   },
   {
    "dex": 397,
@@ -170,8 +170,8 @@
    "method": "grass",
    "levels": "32",
    "rate": "5%",
-   "area": "Low Tide Ice Room",
-   "step": 10
+   "step": 10,
+   "area": "Low Tide Ice Room"
   },
   {
    "dex": 45,
@@ -179,8 +179,8 @@
    "method": "grass",
    "levels": "30",
    "rate": "4%",
-   "area": "Low Tide Ice Room",
-   "step": 10
+   "step": 10,
+   "area": "Low Tide Ice Room"
   },
   {
    "dex": 398,
@@ -188,8 +188,8 @@
    "method": "grass",
    "levels": "30-32",
    "rate": "2%",
-   "area": "Low Tide Ice Room",
-   "step": 10
+   "step": 10,
+   "area": "Low Tide Ice Room"
   },
   {
    "dex": 399,
@@ -197,8 +197,8 @@
    "method": "grass",
    "levels": "26-28",
    "rate": "30%",
-   "area": "Low Tide Inner Room",
-   "step": 10
+   "step": 10,
+   "area": "Low Tide Inner Room"
   },
   {
    "dex": 44,
@@ -206,8 +206,8 @@
    "method": "grass",
    "levels": "26-32",
    "rate": "25%",
-   "area": "Low Tide Inner Room",
-   "step": 10
+   "step": 10,
+   "area": "Low Tide Inner Room"
   },
   {
    "dex": 67,
@@ -215,8 +215,8 @@
    "method": "grass",
    "levels": "28-30",
    "rate": "20%",
-   "area": "Low Tide Inner Room",
-   "step": 10
+   "step": 10,
+   "area": "Low Tide Inner Room"
   },
   {
    "dex": 99,
@@ -224,8 +224,8 @@
    "method": "grass",
    "levels": "32",
    "rate": "13%",
-   "area": "Low Tide Inner Room",
-   "step": 10
+   "step": 10,
+   "area": "Low Tide Inner Room"
   },
   {
    "dex": 262,
@@ -233,8 +233,8 @@
    "method": "grass",
    "levels": "30",
    "rate": "10%",
-   "area": "Low Tide Inner Room",
-   "step": 10
+   "step": 10,
+   "area": "Low Tide Inner Room"
   },
   {
    "dex": 257,
@@ -242,8 +242,8 @@
    "method": "grass",
    "levels": "32",
    "rate": "2%",
-   "area": "Low Tide Inner Room",
-   "step": 10
+   "step": 10,
+   "area": "Low Tide Inner Room"
   },
   {
    "dex": 79,
@@ -251,8 +251,8 @@
    "method": "surf",
    "levels": "5-35",
    "rate": "60%",
-   "area": "Low Tide Inner Room",
-   "step": 4
+   "step": 4,
+   "area": "Low Tide Inner Room"
   },
   {
    "dex": 44,
@@ -260,8 +260,8 @@
    "method": "surf",
    "levels": "5-35",
    "rate": "30%",
-   "area": "Low Tide Inner Room",
-   "step": 4
+   "step": 4,
+   "area": "Low Tide Inner Room"
   },
   {
    "dex": 399,
@@ -269,8 +269,8 @@
    "method": "surf",
    "levels": "25-35",
    "rate": "10%",
-   "area": "Low Tide Inner Room",
-   "step": 4
+   "step": 4,
+   "area": "Low Tide Inner Room"
   },
   {
    "dex": 155,
@@ -278,8 +278,8 @@
    "method": "old-rod",
    "levels": "5-10",
    "rate": "70%",
-   "area": "Low Tide Inner Room",
-   "step": 10
+   "step": 10,
+   "area": "Low Tide Inner Room"
   },
   {
    "dex": 79,
@@ -287,8 +287,8 @@
    "method": "old-rod",
    "levels": "5-10",
    "rate": "30%",
-   "area": "Low Tide Inner Room",
-   "step": 10
+   "step": 10,
+   "area": "Low Tide Inner Room"
   },
   {
    "dex": 155,
@@ -296,8 +296,8 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "60%",
-   "area": "Low Tide Inner Room",
-   "step": 10
+   "step": 10,
+   "area": "Low Tide Inner Room"
   },
   {
    "dex": 79,
@@ -305,8 +305,8 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "20%",
-   "area": "Low Tide Inner Room",
-   "step": 10
+   "step": 10,
+   "area": "Low Tide Inner Room"
   },
   {
    "dex": 354,
@@ -314,8 +314,8 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "20%",
-   "area": "Low Tide Inner Room",
-   "step": 10
+   "step": 10,
+   "area": "Low Tide Inner Room"
   },
   {
    "dex": 354,
@@ -323,8 +323,8 @@
    "method": "super-rod",
    "levels": "20-45",
    "rate": "100%",
-   "area": "Low Tide Inner Room",
-   "step": 10
+   "step": 10,
+   "area": "Low Tide Inner Room"
   },
   {
    "dex": 399,
@@ -332,8 +332,8 @@
    "method": "grass",
    "levels": "26-28",
    "rate": "30%",
-   "area": "Low Tide Lower Room",
-   "step": 10
+   "step": 10,
+   "area": "Low Tide Lower Room"
   },
   {
    "dex": 44,
@@ -341,8 +341,8 @@
    "method": "grass",
    "levels": "26-32",
    "rate": "25%",
-   "area": "Low Tide Lower Room",
-   "step": 10
+   "step": 10,
+   "area": "Low Tide Lower Room"
   },
   {
    "dex": 67,
@@ -350,8 +350,8 @@
    "method": "grass",
    "levels": "28-30",
    "rate": "20%",
-   "area": "Low Tide Lower Room",
-   "step": 10
+   "step": 10,
+   "area": "Low Tide Lower Room"
   },
   {
    "dex": 99,
@@ -359,8 +359,8 @@
    "method": "grass",
    "levels": "32",
    "rate": "13%",
-   "area": "Low Tide Lower Room",
-   "step": 10
+   "step": 10,
+   "area": "Low Tide Lower Room"
   },
   {
    "dex": 262,
@@ -368,8 +368,8 @@
    "method": "grass",
    "levels": "30",
    "rate": "10%",
-   "area": "Low Tide Lower Room",
-   "step": 10
+   "step": 10,
+   "area": "Low Tide Lower Room"
   },
   {
    "dex": 257,
@@ -377,8 +377,8 @@
    "method": "grass",
    "levels": "32",
    "rate": "2%",
-   "area": "Low Tide Lower Room",
-   "step": 10
+   "step": 10,
+   "area": "Low Tide Lower Room"
   },
   {
    "dex": 399,
@@ -386,8 +386,8 @@
    "method": "grass",
    "levels": "26-28",
    "rate": "30%",
-   "area": "Low Tide Stairs Room",
-   "step": 10
+   "step": 10,
+   "area": "Low Tide Stairs Room"
   },
   {
    "dex": 44,
@@ -395,8 +395,8 @@
    "method": "grass",
    "levels": "26-32",
    "rate": "25%",
-   "area": "Low Tide Stairs Room",
-   "step": 10
+   "step": 10,
+   "area": "Low Tide Stairs Room"
   },
   {
    "dex": 67,
@@ -404,8 +404,8 @@
    "method": "grass",
    "levels": "28-30",
    "rate": "20%",
-   "area": "Low Tide Stairs Room",
-   "step": 10
+   "step": 10,
+   "area": "Low Tide Stairs Room"
   },
   {
    "dex": 99,
@@ -413,8 +413,8 @@
    "method": "grass",
    "levels": "32",
    "rate": "13%",
-   "area": "Low Tide Stairs Room",
-   "step": 10
+   "step": 10,
+   "area": "Low Tide Stairs Room"
   },
   {
    "dex": 262,
@@ -422,8 +422,8 @@
    "method": "grass",
    "levels": "30",
    "rate": "10%",
-   "area": "Low Tide Stairs Room",
-   "step": 10
+   "step": 10,
+   "area": "Low Tide Stairs Room"
   },
   {
    "dex": 257,
@@ -431,8 +431,8 @@
    "method": "grass",
    "levels": "32",
    "rate": "2%",
-   "area": "Low Tide Stairs Room",
-   "step": 10
+   "step": 10,
+   "area": "Low Tide Stairs Room"
   },
   {
    "dex": 276,
