@@ -7,133 +7,152 @@
    "name": "Sunflora",
    "method": "grass",
    "levels": "26",
-   "rate": "20%"
+   "rate": "20%",
+   "step": 20
   },
   {
    "dex": 387,
    "name": "Shuppet",
    "method": "grass",
    "levels": "26",
-   "rate": "20%"
+   "rate": "20%",
+   "step": 20
   },
   {
    "dex": 48,
    "name": "Gloom",
    "method": "grass",
    "levels": "26",
-   "rate": "10%"
+   "rate": "10%",
+   "step": 20
   },
   {
    "dex": 77,
    "name": "Weepinbell",
    "method": "grass",
    "levels": "28",
-   "rate": "10%"
+   "rate": "10%",
+   "step": 20
   },
   {
    "dex": 154,
    "name": "Tauros",
    "method": "grass",
    "levels": "28",
-   "rate": "10%"
+   "rate": "10%",
+   "step": 20
   },
   {
    "dex": 273,
    "name": "Miltank",
    "method": "grass",
    "levels": "26",
-   "rate": "10%"
+   "rate": "10%",
+   "step": 20
   },
   {
    "dex": 128,
    "name": "Chansey",
    "method": "grass",
    "levels": "28",
-   "rate": "5%"
+   "rate": "5%",
+   "step": 20
   },
   {
    "dex": 146,
    "name": "Jynx",
    "method": "grass",
    "levels": "28",
-   "rate": "5%"
+   "rate": "5%",
+   "step": 20
   },
   {
    "dex": 198,
    "name": "Noctowl",
    "method": "grass",
    "levels": "26-28",
-   "rate": "5%"
+   "rate": "5%",
+   "step": 20
   },
   {
    "dex": 219,
    "name": "Skiploom",
    "method": "grass",
    "levels": "25-27",
-   "rate": "5%"
+   "rate": "5%",
+   "step": 20
   },
   {
    "dex": 79,
    "name": "Tentacool",
    "method": "surf",
    "levels": "5-35",
-   "rate": "60%"
+   "rate": "60%",
+   "step": 4
   },
   {
    "dex": 309,
    "name": "Wingull",
    "method": "surf",
    "levels": "10-30",
-   "rate": "35%"
+   "rate": "35%",
+   "step": 4
   },
   {
    "dex": 310,
    "name": "Pelipper",
    "method": "surf",
    "levels": "25-30",
-   "rate": "5%"
+   "rate": "5%",
+   "step": 4
   },
   {
    "dex": 155,
    "name": "Magikarp",
    "method": "old-rod",
    "levels": "5-10",
-   "rate": "70%"
+   "rate": "70%",
+   "step": 30
   },
   {
    "dex": 79,
    "name": "Tentacool",
    "method": "old-rod",
    "levels": "5-10",
-   "rate": "30%"
+   "rate": "30%",
+   "step": 30
   },
   {
    "dex": 155,
    "name": "Magikarp",
    "method": "good-rod",
    "levels": "10-30",
-   "rate": "60%"
+   "rate": "60%",
+   "step": 30
   },
   {
    "dex": 79,
    "name": "Tentacool",
    "method": "good-rod",
    "levels": "10-30",
-   "rate": "20%"
+   "rate": "20%",
+   "step": 30
   },
   {
    "dex": 354,
    "name": "Wailmer",
    "method": "good-rod",
    "levels": "10-30",
-   "rate": "20%"
+   "rate": "20%",
+   "step": 30
   },
   {
    "dex": 354,
    "name": "Wailmer",
    "method": "super-rod",
    "levels": "20-45",
-   "rate": "100%"
+   "rate": "100%",
+   "step": 30
   },
   {
    "dex": 106,

@@ -10,7 +10,8 @@
    "rate": "99%",
    "area": "Hidden Floor Corridors",
    "after": "seafloor-cavern",
-   "notes": "Below deck: needs Dive."
+   "notes": "Below deck: needs Dive.",
+   "step": 4
   },
   {
    "dex": 80,
@@ -20,7 +21,8 @@
    "rate": "1%",
    "area": "Hidden Floor Corridors",
    "after": "seafloor-cavern",
-   "notes": "Below deck: needs Dive."
+   "notes": "Below deck: needs Dive.",
+   "step": 4
   },
   {
    "dex": 155,
@@ -30,7 +32,8 @@
    "rate": "70%",
    "area": "Hidden Floor Corridors",
    "after": "seafloor-cavern",
-   "notes": "Below deck: needs Dive."
+   "notes": "Below deck: needs Dive.",
+   "step": 20
   },
   {
    "dex": 79,
@@ -40,7 +43,8 @@
    "rate": "30%",
    "area": "Hidden Floor Corridors",
    "after": "seafloor-cavern",
-   "notes": "Below deck: needs Dive."
+   "notes": "Below deck: needs Dive.",
+   "step": 20
   },
   {
    "dex": 155,
@@ -50,7 +54,8 @@
    "rate": "60%",
    "area": "Hidden Floor Corridors",
    "after": "seafloor-cavern",
-   "notes": "Below deck: needs Dive."
+   "notes": "Below deck: needs Dive.",
+   "step": 20
   },
   {
    "dex": 79,
@@ -60,7 +65,8 @@
    "rate": "40%",
    "area": "Hidden Floor Corridors",
    "after": "seafloor-cavern",
-   "notes": "Below deck: needs Dive."
+   "notes": "Below deck: needs Dive.",
+   "step": 20
   },
   {
    "dex": 79,
@@ -70,7 +76,8 @@
    "rate": "80%",
    "area": "Hidden Floor Corridors",
    "after": "seafloor-cavern",
-   "notes": "Below deck: needs Dive."
+   "notes": "Below deck: needs Dive.",
+   "step": 20
   },
   {
    "dex": 80,
@@ -80,7 +87,8 @@
    "rate": "20%",
    "area": "Hidden Floor Corridors",
    "after": "seafloor-cavern",
-   "notes": "Below deck: needs Dive."
+   "notes": "Below deck: needs Dive.",
+   "step": 20
   },
   {
    "dex": 79,
@@ -88,7 +96,8 @@
    "method": "surf",
    "levels": "5-35",
    "rate": "99%",
-   "area": "Rooms B1F"
+   "area": "Rooms B1F",
+   "step": 4
   },
   {
    "dex": 80,
@@ -96,7 +105,8 @@
    "method": "surf",
    "levels": "30-35",
    "rate": "1%",
-   "area": "Rooms B1F"
+   "area": "Rooms B1F",
+   "step": 4
   },
   {
    "dex": 155,
@@ -104,7 +114,8 @@
    "method": "old-rod",
    "levels": "5-10",
    "rate": "70%",
-   "area": "Rooms B1F"
+   "area": "Rooms B1F",
+   "step": 20
   },
   {
    "dex": 79,
@@ -112,7 +123,8 @@
    "method": "old-rod",
    "levels": "5-10",
    "rate": "30%",
-   "area": "Rooms B1F"
+   "area": "Rooms B1F",
+   "step": 20
   },
   {
    "dex": 155,
@@ -120,7 +132,8 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "60%",
-   "area": "Rooms B1F"
+   "area": "Rooms B1F",
+   "step": 20
   },
   {
    "dex": 79,
@@ -128,7 +141,8 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "40%",
-   "area": "Rooms B1F"
+   "area": "Rooms B1F",
+   "step": 20
   },
   {
    "dex": 79,
@@ -136,7 +150,8 @@
    "method": "super-rod",
    "levels": "25-35",
    "rate": "80%",
-   "area": "Rooms B1F"
+   "area": "Rooms B1F",
+   "step": 20
   },
   {
    "dex": 80,
@@ -144,7 +159,8 @@
    "method": "super-rod",
    "levels": "20-35",
    "rate": "20%",
-   "area": "Rooms B1F"
+   "area": "Rooms B1F",
+   "step": 20
   }
  ],
  "items": [

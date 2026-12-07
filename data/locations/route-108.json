@@ -7,70 +7,80 @@
    "name": "Tentacool",
    "method": "surf",
    "levels": "5-35",
-   "rate": "60%"
+   "rate": "60%",
+   "step": 4
   },
   {
    "dex": 138,
    "name": "Staryu",
    "method": "surf",
    "levels": "10-30",
-   "rate": "34%"
+   "rate": "34%",
+   "step": 4
   },
   {
    "dex": 309,
    "name": "Wingull",
    "method": "surf",
    "levels": "15-25",
-   "rate": "5%"
+   "rate": "5%",
+   "step": 4
   },
   {
    "dex": 310,
    "name": "Pelipper",
    "method": "surf",
    "levels": "25-30",
-   "rate": "1%"
+   "rate": "1%",
+   "step": 4
   },
   {
    "dex": 155,
    "name": "Magikarp",
    "method": "old-rod",
    "levels": "5-10",
-   "rate": "70%"
+   "rate": "70%",
+   "step": 30
   },
   {
    "dex": 79,
    "name": "Tentacool",
    "method": "old-rod",
    "levels": "5-10",
-   "rate": "30%"
+   "rate": "30%",
+   "step": 30
   },
   {
    "dex": 155,
    "name": "Magikarp",
    "method": "good-rod",
    "levels": "10-30",
-   "rate": "60%"
+   "rate": "60%",
+   "step": 30
   },
   {
    "dex": 79,
    "name": "Tentacool",
    "method": "good-rod",
    "levels": "10-30",
-   "rate": "20%"
+   "rate": "20%",
+   "step": 30
   },
   {
    "dex": 354,
    "name": "Wailmer",
    "method": "good-rod",
    "levels": "10-30",
-   "rate": "20%"
+   "rate": "20%",
+   "step": 30
   },
   {
    "dex": 354,
    "name": "Wailmer",
    "method": "super-rod",
    "levels": "20-45",
-   "rate": "100%"
+   "rate": "100%",
+   "step": 30
   }
  ],
  "items": [

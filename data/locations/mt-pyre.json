@@ -8,7 +8,8 @@
    "method": "grass",
    "levels": "23-29",
    "rate": "55%",
-   "area": "1F"
+   "area": "1F",
+   "step": 10
   },
   {
    "dex": 101,
@@ -16,7 +17,8 @@
    "method": "grass",
    "levels": "28",
    "rate": "20%",
-   "area": "1F"
+   "area": "1F",
+   "step": 10
   },
   {
    "dex": 231,
@@ -24,7 +26,8 @@
    "method": "grass",
    "levels": "26",
    "rate": "10%",
-   "area": "1F"
+   "area": "1F",
+   "step": 10
   },
   {
    "dex": 389,
@@ -32,7 +35,8 @@
    "method": "grass",
    "levels": "24-29",
    "rate": "8%",
-   "area": "1F"
+   "area": "1F",
+   "step": 10
   },
   {
    "dex": 102,
@@ -40,7 +44,8 @@
    "method": "grass",
    "levels": "22",
    "rate": "5%",
-   "area": "1F"
+   "area": "1F",
+   "step": 10
   },
   {
    "dex": 324,
@@ -48,7 +53,8 @@
    "method": "grass",
    "levels": "24-29",
    "rate": "2%",
-   "area": "1F"
+   "area": "1F",
+   "step": 10
   },
   {
    "dex": 387,
@@ -56,7 +62,8 @@
    "method": "grass",
    "levels": "23-29",
    "rate": "55%",
-   "area": "2F"
+   "area": "2F",
+   "step": 10
   },
   {
    "dex": 101,
@@ -64,7 +71,8 @@
    "method": "grass",
    "levels": "28",
    "rate": "20%",
-   "area": "2F"
+   "area": "2F",
+   "step": 10
   },
   {
    "dex": 231,
@@ -72,7 +80,8 @@
    "method": "grass",
    "levels": "26",
    "rate": "10%",
-   "area": "2F"
+   "area": "2F",
+   "step": 10
   },
   {
    "dex": 389,
@@ -80,7 +89,8 @@
    "method": "grass",
    "levels": "24-29",
    "rate": "8%",
-   "area": "2F"
+   "area": "2F",
+   "step": 10
   },
   {
    "dex": 102,
@@ -88,7 +98,8 @@
    "method": "grass",
    "levels": "22",
    "rate": "5%",
-   "area": "2F"
+   "area": "2F",
+   "step": 10
   },
   {
    "dex": 324,
@@ -96,7 +107,8 @@
    "method": "grass",
    "levels": "24-29",
    "rate": "2%",
-   "area": "2F"
+   "area": "2F",
+   "step": 10
   },
   {
    "dex": 387,
@@ -104,7 +116,8 @@
    "method": "grass",
    "levels": "23-29",
    "rate": "55%",
-   "area": "3F"
+   "area": "3F",
+   "step": 10
   },
   {
    "dex": 101,
@@ -112,7 +125,8 @@
    "method": "grass",
    "levels": "28",
    "rate": "20%",
-   "area": "3F"
+   "area": "3F",
+   "step": 10
   },
   {
    "dex": 231,
@@ -120,7 +134,8 @@
    "method": "grass",
    "levels": "26",
    "rate": "10%",
-   "area": "3F"
+   "area": "3F",
+   "step": 10
   },
   {
    "dex": 389,
@@ -128,7 +143,8 @@
    "method": "grass",
    "levels": "24-29",
    "rate": "8%",
-   "area": "3F"
+   "area": "3F",
+   "step": 10
   },
   {
    "dex": 102,
@@ -136,7 +152,8 @@
    "method": "grass",
    "levels": "22",
    "rate": "5%",
-   "area": "3F"
+   "area": "3F",
+   "step": 10
   },
   {
    "dex": 324,
@@ -144,7 +161,8 @@
    "method": "grass",
    "levels": "24-29",
    "rate": "2%",
-   "area": "3F"
+   "area": "3F",
+   "step": 10
   },
   {
    "dex": 387,
@@ -152,7 +170,8 @@
    "method": "grass",
    "levels": "23-29",
    "rate": "55%",
-   "area": "4F"
+   "area": "4F",
+   "step": 10
   },
   {
    "dex": 101,
@@ -160,7 +179,8 @@
    "method": "grass",
    "levels": "28",
    "rate": "20%",
-   "area": "4F"
+   "area": "4F",
+   "step": 10
   },
   {
    "dex": 231,
@@ -168,7 +188,8 @@
    "method": "grass",
    "levels": "26",
    "rate": "10%",
-   "area": "4F"
+   "area": "4F",
+   "step": 10
   },
   {
    "dex": 389,
@@ -176,7 +197,8 @@
    "method": "grass",
    "levels": "27",
    "rate": "8%",
-   "area": "4F"
+   "area": "4F",
+   "step": 10
   },
   {
    "dex": 102,
@@ -184,7 +206,8 @@
    "method": "grass",
    "levels": "22",
    "rate": "5%",
-   "area": "4F"
+   "area": "4F",
+   "step": 10
   },
   {
    "dex": 324,
@@ -192,7 +215,8 @@
    "method": "grass",
    "levels": "25-29",
    "rate": "2%",
-   "area": "4F"
+   "area": "4F",
+   "step": 10
   },
   {
    "dex": 387,
@@ -200,7 +224,8 @@
    "method": "grass",
    "levels": "23-29",
    "rate": "55%",
-   "area": "5F"
+   "area": "5F",
+   "step": 10
   },
   {
    "dex": 101,
@@ -208,7 +233,8 @@
    "method": "grass",
    "levels": "28",
    "rate": "20%",
-   "area": "5F"
+   "area": "5F",
+   "step": 10
   },
   {
    "dex": 231,
@@ -216,7 +242,8 @@
    "method": "grass",
    "levels": "26",
    "rate": "10%",
-   "area": "5F"
+   "area": "5F",
+   "step": 10
   },
   {
    "dex": 389,
@@ -224,7 +251,8 @@
    "method": "grass",
    "levels": "27",
    "rate": "8%",
-   "area": "5F"
+   "area": "5F",
+   "step": 10
   },
   {
    "dex": 102,
@@ -232,7 +260,8 @@
    "method": "grass",
    "levels": "22",
    "rate": "5%",
-   "area": "5F"
+   "area": "5F",
+   "step": 10
   },
   {
    "dex": 324,
@@ -240,7 +269,8 @@
    "method": "grass",
    "levels": "25-29",
    "rate": "2%",
-   "area": "5F"
+   "area": "5F",
+   "step": 10
   },
   {
    "dex": 387,
@@ -248,7 +278,8 @@
    "method": "grass",
    "levels": "23-29",
    "rate": "55%",
-   "area": "6F"
+   "area": "6F",
+   "step": 10
   },
   {
    "dex": 101,
@@ -256,7 +287,8 @@
    "method": "grass",
    "levels": "28",
    "rate": "20%",
-   "area": "6F"
+   "area": "6F",
+   "step": 10
   },
   {
    "dex": 231,
@@ -264,7 +296,8 @@
    "method": "grass",
    "levels": "26",
    "rate": "10%",
-   "area": "6F"
+   "area": "6F",
+   "step": 10
   },
   {
    "dex": 389,
@@ -272,7 +305,8 @@
    "method": "grass",
    "levels": "27",
    "rate": "8%",
-   "area": "6F"
+   "area": "6F",
+   "step": 10
   },
   {
    "dex": 102,
@@ -280,7 +314,8 @@
    "method": "grass",
    "levels": "22",
    "rate": "5%",
-   "area": "6F"
+   "area": "6F",
+   "step": 10
   },
   {
    "dex": 324,
@@ -288,7 +323,8 @@
    "method": "grass",
    "levels": "25-29",
    "rate": "2%",
-   "area": "6F"
+   "area": "6F",
+   "step": 10
   },
   {
    "dex": 39,
@@ -296,7 +332,8 @@
    "method": "grass",
    "levels": "25-29",
    "rate": "30%",
-   "area": "Exterior"
+   "area": "Exterior",
+   "step": 10
   },
   {
    "dex": 233,
@@ -304,7 +341,8 @@
    "method": "grass",
    "levels": "27",
    "rate": "20%",
-   "area": "Exterior"
+   "area": "Exterior",
+   "step": 10
   },
   {
    "dex": 387,
@@ -312,7 +350,8 @@
    "method": "grass",
    "levels": "27",
    "rate": "20%",
-   "area": "Exterior"
+   "area": "Exterior",
+   "step": 10
   },
   {
    "dex": 266,
@@ -320,7 +359,8 @@
    "method": "grass",
    "levels": "28",
    "rate": "10%",
-   "area": "Exterior"
+   "area": "Exterior",
+   "step": 10
   },
   {
    "dex": 323,
@@ -328,7 +368,8 @@
    "method": "grass",
    "levels": "29",
    "rate": "10%",
-   "area": "Exterior"
+   "area": "Exterior",
+   "step": 10
   },
   {
    "dex": 394,
@@ -336,7 +377,8 @@
    "method": "grass",
    "levels": "26-28",
    "rate": "10%",
-   "area": "Exterior"
+   "area": "Exterior",
+   "step": 10
   },
   {
    "dex": 249,
@@ -344,7 +386,8 @@
    "method": "grass",
    "levels": "29",
    "rate": "20%",
-   "area": "Summit"
+   "area": "Summit",
+   "step": 10
   },
   {
    "dex": 395,
@@ -352,7 +395,8 @@
    "method": "grass",
    "levels": "28",
    "rate": "20%",
-   "area": "Summit"
+   "area": "Summit",
+   "step": 10
   },
   {
    "dex": 229,
@@ -360,7 +404,8 @@
    "method": "grass",
    "levels": "24-25",
    "rate": "15%",
-   "area": "Summit"
+   "area": "Summit",
+   "step": 10
   },
   {
    "dex": 71,
@@ -368,7 +413,8 @@
    "method": "grass",
    "levels": "27",
    "rate": "10%",
-   "area": "Summit"
+   "area": "Summit",
+   "step": 10
   },
   {
    "dex": 141,
@@ -376,7 +422,8 @@
    "method": "grass",
    "levels": "26",
    "rate": "10%",
-   "area": "Summit"
+   "area": "Summit",
+   "step": 10
   },
   {
    "dex": 158,
@@ -384,7 +431,8 @@
    "method": "grass",
    "levels": "30",
    "rate": "10%",
-   "area": "Summit"
+   "area": "Summit",
+   "step": 10
   },
   {
    "dex": 394,
@@ -392,7 +440,8 @@
    "method": "grass",
    "levels": "26-30",
    "rate": "10%",
-   "area": "Summit"
+   "area": "Summit",
+   "step": 10
   },
   {
    "dex": 230,
@@ -400,7 +449,8 @@
    "method": "grass",
    "levels": "28",
    "rate": "5%",
-   "area": "Summit"
+   "area": "Summit",
+   "step": 10
   },
   {
    "dex": 180,

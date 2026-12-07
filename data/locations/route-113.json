@@ -7,63 +7,72 @@
    "name": "Sandshrew",
    "method": "grass",
    "levels": "15",
-   "rate": "20%"
+   "rate": "20%",
+   "step": 20
   },
   {
    "dex": 84,
    "name": "Ponyta",
    "method": "grass",
    "levels": "14",
-   "rate": "20%"
+   "rate": "20%",
+   "step": 20
   },
   {
    "dex": 361,
    "name": "Spinda",
    "method": "grass",
    "levels": "15",
-   "rate": "20%"
+   "rate": "20%",
+   "step": 20
   },
   {
    "dex": 251,
    "name": "Teddiursa",
    "method": "grass",
    "levels": "14",
-   "rate": "10%"
+   "rate": "10%",
+   "step": 20
   },
   {
    "dex": 254,
    "name": "Slugma",
    "method": "grass",
    "levels": "15",
-   "rate": "10%"
+   "rate": "10%",
+   "step": 20
   },
   {
    "dex": 51,
    "name": "Paras",
    "method": "grass",
    "levels": "16",
-   "rate": "5%"
+   "rate": "5%",
+   "step": 20
   },
   {
    "dex": 265,
    "name": "Skarmory",
    "method": "grass",
    "levels": "16",
-   "rate": "5%"
+   "rate": "5%",
+   "step": 20
   },
   {
    "dex": 305,
    "name": "Nuzleaf",
    "method": "grass",
    "levels": "16",
-   "rate": "5%"
+   "rate": "5%",
+   "step": 20
   },
   {
    "dex": 389,
    "name": "Duskull",
    "method": "grass",
    "levels": "16",
-   "rate": "5%"
+   "rate": "5%",
+   "step": 20
   },
   {
    "dex": 114,

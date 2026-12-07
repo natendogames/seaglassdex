@@ -9,7 +9,8 @@
    "levels": "19-20",
    "rate": "25%",
    "after": "lavaridge-town",
-   "notes": "The desert needs the Go-Goggles from your rival in Lavaridge Town."
+   "notes": "The desert needs the Go-Goggles from your rival in Lavaridge Town.",
+   "step": 10
   },
   {
    "dex": 362,
@@ -18,7 +19,8 @@
    "levels": "20",
    "rate": "20%",
    "after": "lavaridge-town",
-   "notes": "The desert needs the Go-Goggles from your rival in Lavaridge Town."
+   "notes": "The desert needs the Go-Goggles from your rival in Lavaridge Town.",
+   "step": 10
   },
   {
    "dex": 377,
@@ -27,7 +29,8 @@
    "levels": "19-21",
    "rate": "20%",
    "after": "lavaridge-town",
-   "notes": "The desert needs the Go-Goggles from your rival in Lavaridge Town."
+   "notes": "The desert needs the Go-Goggles from your rival in Lavaridge Town.",
+   "step": 10
   },
   {
    "dex": 242,
@@ -36,7 +39,8 @@
    "levels": "21",
    "rate": "10%",
    "after": "lavaridge-town",
-   "notes": "The desert needs the Go-Goggles from your rival in Lavaridge Town."
+   "notes": "The desert needs the Go-Goggles from your rival in Lavaridge Town.",
+   "step": 10
   },
   {
    "dex": 268,
@@ -45,7 +49,8 @@
    "levels": "21",
    "rate": "10%",
    "after": "lavaridge-town",
-   "notes": "The desert needs the Go-Goggles from your rival in Lavaridge Town."
+   "notes": "The desert needs the Go-Goggles from your rival in Lavaridge Town.",
+   "step": 10
   },
   {
    "dex": 365,
@@ -54,7 +59,8 @@
    "levels": "20-22",
    "rate": "10%",
    "after": "lavaridge-town",
-   "notes": "The desert needs the Go-Goggles from your rival in Lavaridge Town."
+   "notes": "The desert needs the Go-Goggles from your rival in Lavaridge Town.",
+   "step": 10
   },
   {
    "dex": 124,
@@ -63,63 +69,72 @@
    "levels": "19",
    "rate": "5%",
    "after": "lavaridge-town",
-   "notes": "The desert needs the Go-Goggles from your rival in Lavaridge Town."
+   "notes": "The desert needs the Go-Goggles from your rival in Lavaridge Town.",
+   "step": 10
   },
   {
    "dex": 214,
    "name": "Marill",
    "method": "surf",
    "levels": "5-35",
-   "rate": "99%"
+   "rate": "99%",
+   "step": 4
   },
   {
    "dex": 136,
    "name": "Goldeen",
    "method": "surf",
    "levels": "20-30",
-   "rate": "1%"
+   "rate": "1%",
+   "step": 4
   },
   {
    "dex": 155,
    "name": "Magikarp",
    "method": "old-rod",
    "levels": "5-10",
-   "rate": "70%"
+   "rate": "70%",
+   "step": 30
   },
   {
    "dex": 136,
    "name": "Goldeen",
    "method": "old-rod",
    "levels": "5-10",
-   "rate": "30%"
+   "rate": "30%",
+   "step": 30
   },
   {
    "dex": 260,
    "name": "Remoraid",
    "method": "good-rod",
    "levels": "10-30",
-   "rate": "60%"
+   "rate": "60%",
+   "step": 30
   },
   {
    "dex": 373,
    "name": "Barboach",
    "method": "good-rod",
    "levels": "10-30",
-   "rate": "40%"
+   "rate": "40%",
+   "step": 30
   },
   {
    "dex": 373,
    "name": "Barboach",
    "method": "super-rod",
    "levels": "20-45",
-   "rate": "100%"
+   "rate": "100%",
+   "step": 30
   },
   {
    "dex": 81,
    "name": "Geodude",
    "method": "rock-smash",
    "levels": "5-20",
-   "rate": "100%"
+   "rate": "100%",
+   "step": 20
   }
  ],
  "items": [

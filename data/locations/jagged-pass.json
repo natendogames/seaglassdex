@@ -7,63 +7,72 @@
    "name": "Numel",
    "method": "grass",
    "levels": "21",
-   "rate": "20%"
+   "rate": "20%",
+   "step": 20
   },
   {
    "dex": 359,
    "name": "Spoink",
    "method": "grass",
    "levels": "21",
-   "rate": "20%"
+   "rate": "20%",
+   "step": 20
   },
   {
    "dex": 61,
    "name": "Mankey",
    "method": "grass",
    "levels": "20",
-   "rate": "10%"
+   "rate": "10%",
+   "step": 20
   },
   {
    "dex": 73,
    "name": "Machop",
    "method": "grass",
    "levels": "21",
-   "rate": "10%"
+   "rate": "10%",
+   "step": 20
   },
   {
    "dex": 106,
    "name": "Drowzee",
    "method": "grass",
    "levels": "20",
-   "rate": "10%"
+   "rate": "10%",
+   "step": 20
   },
   {
    "dex": 229,
    "name": "Murkrow",
    "method": "grass",
    "levels": "20",
-   "rate": "10%"
+   "rate": "10%",
+   "step": 20
   },
   {
    "dex": 140,
    "name": "Mime Jr.",
    "method": "grass",
    "levels": "22",
-   "rate": "9%"
+   "rate": "9%",
+   "step": 20
   },
   {
    "dex": 268,
    "name": "Phanpy",
    "method": "grass",
    "levels": "21-22",
-   "rate": "9%"
+   "rate": "9%",
+   "step": 20
   },
   {
    "dex": 4,
    "name": "Charmander",
    "method": "grass",
    "levels": "18",
-   "rate": "2%"
+   "rate": "2%",
+   "step": 20
   }
  ],
  "items": [

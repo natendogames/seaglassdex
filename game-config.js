@@ -74,3 +74,6 @@ const MAP_CFG = { host: { 'ss-tidal': 'slateport-city', 'marine-cave': 'route-12
 const MODE_CFG = { livingDefault: 'hoenn', keyBattle: t => ['Leader', 'Elite Four', 'Champion'].includes(t.class),
   shinyNote: `Seaglass has a Shiny Charm (check the Fortree City gifts) and DexNav chaining, which both raise the odds.`,
   livingScopes: () => [{ id: 'hoenn', label: 'Seaglass dex 430', pick: p => p.hoenn, sort: (a, b) => a.hoenn - b.hoenn, num: p => p.hoenn }, { id: 'national', label: `All ${state.dex.length}`, pick: () => true }] };
+
+// Wild encounters: the game's encounter-rate byte divided by this is the chance of a battle on each step in grass or water (Gen 3: rate×16/1600 in FireRed/LeafGreen, rate×16/2880 in Emerald)
+const STEP_DIV = 180;

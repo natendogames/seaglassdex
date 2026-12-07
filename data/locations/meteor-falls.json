@@ -8,7 +8,8 @@
    "method": "grass",
    "levels": "15-17",
    "rate": "20%",
-   "area": "1F 1R"
+   "area": "1F 1R",
+   "step": 10
   },
   {
    "dex": 33,
@@ -16,7 +17,8 @@
    "method": "grass",
    "levels": "15-17",
    "rate": "20%",
-   "area": "1F 1R"
+   "area": "1F 1R",
+   "step": 10
   },
   {
    "dex": 44,
@@ -24,7 +26,8 @@
    "method": "grass",
    "levels": "16",
    "rate": "20%",
-   "area": "1F 1R"
+   "area": "1F 1R",
+   "step": 10
   },
   {
    "dex": 31,
@@ -32,7 +35,8 @@
    "method": "grass",
    "levels": "16-18",
    "rate": "10%",
-   "area": "1F 1R"
+   "area": "1F 1R",
+   "step": 10
   },
   {
    "dex": 34,
@@ -40,7 +44,8 @@
    "method": "grass",
    "levels": "16-18",
    "rate": "10%",
-   "area": "1F 1R"
+   "area": "1F 1R",
+   "step": 10
   },
   {
    "dex": 372,
@@ -48,7 +53,8 @@
    "method": "grass",
    "levels": "17-20",
    "rate": "10%",
-   "area": "1F 1R"
+   "area": "1F 1R",
+   "step": 10
   },
   {
    "dex": 371,
@@ -56,7 +62,8 @@
    "method": "grass",
    "levels": "19-20",
    "rate": "8%",
-   "area": "1F 1R"
+   "area": "1F 1R",
+   "step": 10
   },
   {
    "dex": 407,
@@ -64,7 +71,8 @@
    "method": "grass",
    "levels": "19-20",
    "rate": "2%",
-   "area": "1F 1R"
+   "area": "1F 1R",
+   "step": 10
   },
   {
    "dex": 44,
@@ -72,7 +80,8 @@
    "method": "surf",
    "levels": "5-35",
    "rate": "90%",
-   "area": "1F 1R"
+   "area": "1F 1R",
+   "step": 4
   },
   {
    "dex": 373,
@@ -80,7 +89,8 @@
    "method": "surf",
    "levels": "5-35",
    "rate": "10%",
-   "area": "1F 1R"
+   "area": "1F 1R",
+   "step": 4
   },
   {
    "dex": 155,
@@ -88,7 +98,8 @@
    "method": "old-rod",
    "levels": "5-10",
    "rate": "70%",
-   "area": "1F 1R"
+   "area": "1F 1R",
+   "step": 30
   },
   {
    "dex": 136,
@@ -96,7 +107,8 @@
    "method": "old-rod",
    "levels": "5-10",
    "rate": "30%",
-   "area": "1F 1R"
+   "area": "1F 1R",
+   "step": 30
   },
   {
    "dex": 155,
@@ -104,7 +116,8 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "60%",
-   "area": "1F 1R"
+   "area": "1F 1R",
+   "step": 30
   },
   {
    "dex": 181,
@@ -112,7 +125,8 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "20%",
-   "area": "1F 1R"
+   "area": "1F 1R",
+   "step": 30
   },
   {
    "dex": 373,
@@ -120,7 +134,8 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "20%",
-   "area": "1F 1R"
+   "area": "1F 1R",
+   "step": 30
   },
   {
    "dex": 181,
@@ -128,7 +143,8 @@
    "method": "super-rod",
    "levels": "25-35",
    "rate": "80%",
-   "area": "1F 1R"
+   "area": "1F 1R",
+   "step": 30
   },
   {
    "dex": 373,
@@ -136,7 +152,8 @@
    "method": "super-rod",
    "levels": "20-45",
    "rate": "20%",
-   "area": "1F 1R"
+   "area": "1F 1R",
+   "step": 30
   },
   {
    "dex": 45,
@@ -146,7 +163,8 @@
    "rate": "63%",
    "area": "1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall."
+   "notes": "Needs Waterfall.",
+   "step": 10
   },
   {
    "dex": 37,
@@ -156,7 +174,8 @@
    "rate": "15%",
    "area": "1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall."
+   "notes": "Needs Waterfall.",
+   "step": 10
   },
   {
    "dex": 371,
@@ -166,7 +185,8 @@
    "rate": "10%",
    "area": "1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall."
+   "notes": "Needs Waterfall.",
+   "step": 10
   },
   {
    "dex": 372,
@@ -176,7 +196,8 @@
    "rate": "10%",
    "area": "1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall."
+   "notes": "Needs Waterfall.",
+   "step": 10
   },
   {
    "dex": 407,
@@ -186,7 +207,8 @@
    "rate": "2%",
    "area": "1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall."
+   "notes": "Needs Waterfall.",
+   "step": 10
   },
   {
    "dex": 45,
@@ -196,7 +218,8 @@
    "rate": "90%",
    "area": "1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall."
+   "notes": "Needs Waterfall.",
+   "step": 4
   },
   {
    "dex": 372,
@@ -206,7 +229,8 @@
    "rate": "10%",
    "area": "1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall."
+   "notes": "Needs Waterfall.",
+   "step": 4
   },
   {
    "dex": 155,
@@ -216,7 +240,8 @@
    "rate": "70%",
    "area": "1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall."
+   "notes": "Needs Waterfall.",
+   "step": 30
   },
   {
    "dex": 136,
@@ -226,7 +251,8 @@
    "rate": "30%",
    "area": "1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall."
+   "notes": "Needs Waterfall.",
+   "step": 30
   },
   {
    "dex": 155,
@@ -236,7 +262,8 @@
    "rate": "60%",
    "area": "1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall."
+   "notes": "Needs Waterfall.",
+   "step": 30
   },
   {
    "dex": 181,
@@ -246,7 +273,8 @@
    "rate": "20%",
    "area": "1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall."
+   "notes": "Needs Waterfall.",
+   "step": 30
   },
   {
    "dex": 373,
@@ -256,7 +284,8 @@
    "rate": "20%",
    "area": "1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall."
+   "notes": "Needs Waterfall.",
+   "step": 30
   },
   {
    "dex": 181,
@@ -266,7 +295,8 @@
    "rate": "80%",
    "area": "1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall."
+   "notes": "Needs Waterfall.",
+   "step": 30
   },
   {
    "dex": 374,
@@ -276,7 +306,8 @@
    "rate": "20%",
    "area": "1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall."
+   "notes": "Needs Waterfall.",
+   "step": 30
   },
   {
    "dex": 45,
@@ -286,7 +317,8 @@
    "rate": "63%",
    "area": "B1F 1R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall."
+   "notes": "Needs Waterfall.",
+   "step": 10
   },
   {
    "dex": 37,
@@ -296,7 +328,8 @@
    "rate": "15%",
    "area": "B1F 1R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall."
+   "notes": "Needs Waterfall.",
+   "step": 10
   },
   {
    "dex": 371,
@@ -306,7 +339,8 @@
    "rate": "10%",
    "area": "B1F 1R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall."
+   "notes": "Needs Waterfall.",
+   "step": 10
   },
   {
    "dex": 372,
@@ -316,7 +350,8 @@
    "rate": "10%",
    "area": "B1F 1R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall."
+   "notes": "Needs Waterfall.",
+   "step": 10
   },
   {
    "dex": 407,
@@ -326,7 +361,8 @@
    "rate": "2%",
    "area": "B1F 1R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall."
+   "notes": "Needs Waterfall.",
+   "step": 10
   },
   {
    "dex": 45,
@@ -336,7 +372,8 @@
    "rate": "90%",
    "area": "B1F 1R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall."
+   "notes": "Needs Waterfall.",
+   "step": 4
   },
   {
    "dex": 372,
@@ -346,7 +383,8 @@
    "rate": "10%",
    "area": "B1F 1R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall."
+   "notes": "Needs Waterfall.",
+   "step": 4
   },
   {
    "dex": 155,
@@ -356,7 +394,8 @@
    "rate": "70%",
    "area": "B1F 1R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall."
+   "notes": "Needs Waterfall.",
+   "step": 30
   },
   {
    "dex": 136,
@@ -366,7 +405,8 @@
    "rate": "30%",
    "area": "B1F 1R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall."
+   "notes": "Needs Waterfall.",
+   "step": 30
   },
   {
    "dex": 155,
@@ -376,7 +416,8 @@
    "rate": "60%",
    "area": "B1F 1R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall."
+   "notes": "Needs Waterfall.",
+   "step": 30
   },
   {
    "dex": 181,
@@ -386,7 +427,8 @@
    "rate": "20%",
    "area": "B1F 1R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall."
+   "notes": "Needs Waterfall.",
+   "step": 30
   },
   {
    "dex": 373,
@@ -396,7 +438,8 @@
    "rate": "20%",
    "area": "B1F 1R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall."
+   "notes": "Needs Waterfall.",
+   "step": 30
   },
   {
    "dex": 181,
@@ -406,7 +449,8 @@
    "rate": "80%",
    "area": "B1F 1R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall."
+   "notes": "Needs Waterfall.",
+   "step": 30
   },
   {
    "dex": 374,
@@ -416,7 +460,8 @@
    "rate": "20%",
    "area": "B1F 1R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall."
+   "notes": "Needs Waterfall.",
+   "step": 30
   },
   {
    "dex": 45,
@@ -426,7 +471,8 @@
    "rate": "40%",
    "area": "B1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall."
+   "notes": "Needs Waterfall.",
+   "step": 10
   },
   {
    "dex": 407,
@@ -436,7 +482,8 @@
    "rate": "25%",
    "area": "B1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall."
+   "notes": "Needs Waterfall.",
+   "step": 10
   },
   {
    "dex": 37,
@@ -446,7 +493,8 @@
    "rate": "15%",
    "area": "B1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall."
+   "notes": "Needs Waterfall.",
+   "step": 10
   },
   {
    "dex": 371,
@@ -456,7 +504,8 @@
    "rate": "10%",
    "area": "B1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall."
+   "notes": "Needs Waterfall.",
+   "step": 10
   },
   {
    "dex": 372,
@@ -466,7 +515,8 @@
    "rate": "10%",
    "area": "B1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall."
+   "notes": "Needs Waterfall.",
+   "step": 10
   },
   {
    "dex": 45,
@@ -476,7 +526,8 @@
    "rate": "90%",
    "area": "B1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall."
+   "notes": "Needs Waterfall.",
+   "step": 4
   },
   {
    "dex": 372,
@@ -486,7 +537,8 @@
    "rate": "10%",
    "area": "B1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall."
+   "notes": "Needs Waterfall.",
+   "step": 4
   },
   {
    "dex": 155,
@@ -496,7 +548,8 @@
    "rate": "70%",
    "area": "B1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall."
+   "notes": "Needs Waterfall.",
+   "step": 30
   },
   {
    "dex": 136,
@@ -506,7 +559,8 @@
    "rate": "30%",
    "area": "B1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall."
+   "notes": "Needs Waterfall.",
+   "step": 30
   },
   {
    "dex": 155,
@@ -516,7 +570,8 @@
    "rate": "60%",
    "area": "B1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall."
+   "notes": "Needs Waterfall.",
+   "step": 30
   },
   {
    "dex": 181,
@@ -526,7 +581,8 @@
    "rate": "20%",
    "area": "B1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall."
+   "notes": "Needs Waterfall.",
+   "step": 30
   },
   {
    "dex": 373,
@@ -536,7 +592,8 @@
    "rate": "20%",
    "area": "B1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall."
+   "notes": "Needs Waterfall.",
+   "step": 30
   },
   {
    "dex": 181,
@@ -546,7 +603,8 @@
    "rate": "80%",
    "area": "B1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall."
+   "notes": "Needs Waterfall.",
+   "step": 30
   },
   {
    "dex": 374,
@@ -556,7 +614,8 @@
    "rate": "20%",
    "area": "B1F 2R",
    "after": "ever-grande-city",
-   "notes": "Needs Waterfall."
+   "notes": "Needs Waterfall.",
+   "step": 30
   },
   {
    "dex": 45,
@@ -566,7 +625,8 @@
    "rate": "63%",
    "area": "Stevens Cave",
    "after": "pokemon-league",
-   "notes": "Needs the Hall of Fame: the cave opens then."
+   "notes": "Needs the Hall of Fame: the cave opens then.",
+   "step": 10
   },
   {
    "dex": 372,
@@ -576,7 +636,8 @@
    "rate": "35%",
    "area": "Stevens Cave",
    "after": "pokemon-league",
-   "notes": "Needs the Hall of Fame: the cave opens then."
+   "notes": "Needs the Hall of Fame: the cave opens then.",
+   "step": 10
   },
   {
    "dex": 407,
@@ -586,7 +647,8 @@
    "rate": "2%",
    "area": "Stevens Cave",
    "after": "pokemon-league",
-   "notes": "Needs the Hall of Fame: the cave opens then."
+   "notes": "Needs the Hall of Fame: the cave opens then.",
+   "step": 10
   }
  ],
  "items": [

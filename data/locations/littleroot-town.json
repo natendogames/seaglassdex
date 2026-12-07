@@ -10,7 +10,8 @@
    "rate": "20%",
    "area": "Outside",
    "after": "rustboro-city",
-   "notes": "Needs Cut (HM01 from the Cutter's House in Rustboro City, used with the Stone Badge)."
+   "notes": "Needs Cut (HM01 from the Cutter's House in Rustboro City, used with the Stone Badge).",
+   "step": 10
   },
   {
    "dex": 208,
@@ -20,7 +21,8 @@
    "rate": "20%",
    "area": "Outside",
    "after": "rustboro-city",
-   "notes": "Needs Cut (HM01 from the Cutter's House in Rustboro City, used with the Stone Badge)."
+   "notes": "Needs Cut (HM01 from the Cutter's House in Rustboro City, used with the Stone Badge).",
+   "step": 10
   },
   {
    "dex": 210,
@@ -30,7 +32,8 @@
    "rate": "20%",
    "area": "Outside",
    "after": "rustboro-city",
-   "notes": "Needs Cut (HM01 from the Cutter's House in Rustboro City, used with the Stone Badge)."
+   "notes": "Needs Cut (HM01 from the Cutter's House in Rustboro City, used with the Stone Badge).",
+   "step": 10
   },
   {
    "dex": 159,
@@ -40,7 +43,8 @@
    "rate": "10%",
    "area": "Outside",
    "after": "rustboro-city",
-   "notes": "Needs Cut (HM01 from the Cutter's House in Rustboro City, used with the Stone Badge)."
+   "notes": "Needs Cut (HM01 from the Cutter's House in Rustboro City, used with the Stone Badge).",
+   "step": 10
   },
   {
    "dex": 225,
@@ -50,7 +54,8 @@
    "rate": "10%",
    "area": "Outside",
    "after": "rustboro-city",
-   "notes": "Needs Cut (HM01 from the Cutter's House in Rustboro City, used with the Stone Badge)."
+   "notes": "Needs Cut (HM01 from the Cutter's House in Rustboro City, used with the Stone Badge).",
+   "step": 10
   },
   {
    "dex": 268,
@@ -60,7 +65,8 @@
    "rate": "10%",
    "area": "Outside",
    "after": "rustboro-city",
-   "notes": "Needs Cut (HM01 from the Cutter's House in Rustboro City, used with the Stone Badge)."
+   "notes": "Needs Cut (HM01 from the Cutter's House in Rustboro City, used with the Stone Badge).",
+   "step": 10
   },
   {
    "dex": 19,
@@ -70,7 +76,8 @@
    "rate": "4%",
    "area": "Outside",
    "after": "rustboro-city",
-   "notes": "Needs Cut (HM01 from the Cutter's House in Rustboro City, used with the Stone Badge)."
+   "notes": "Needs Cut (HM01 from the Cutter's House in Rustboro City, used with the Stone Badge).",
+   "step": 10
   },
   {
    "dex": 21,
@@ -80,7 +87,8 @@
    "rate": "4%",
    "area": "Outside",
    "after": "rustboro-city",
-   "notes": "Needs Cut (HM01 from the Cutter's House in Rustboro City, used with the Stone Badge)."
+   "notes": "Needs Cut (HM01 from the Cutter's House in Rustboro City, used with the Stone Badge).",
+   "step": 10
   },
   {
    "dex": 423,
@@ -90,7 +98,8 @@
    "rate": "2%",
    "area": "Outside",
    "after": "rustboro-city",
-   "notes": "Needs Cut (HM01 from the Cutter's House in Rustboro City, used with the Stone Badge)."
+   "notes": "Needs Cut (HM01 from the Cutter's House in Rustboro City, used with the Stone Badge).",
+   "step": 10
   },
   {
    "dex": 189,

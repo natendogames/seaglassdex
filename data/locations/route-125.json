@@ -7,63 +7,72 @@
    "name": "Seel",
    "method": "surf",
    "levels": "5-35",
-   "rate": "60%"
+   "rate": "60%",
+   "step": 4
   },
   {
    "dex": 96,
    "name": "Dewgong",
    "method": "surf",
    "levels": "25-35",
-   "rate": "40%"
+   "rate": "40%",
+   "step": 4
   },
   {
    "dex": 155,
    "name": "Magikarp",
    "method": "old-rod",
    "levels": "5-10",
-   "rate": "70%"
+   "rate": "70%",
+   "step": 30
   },
   {
    "dex": 79,
    "name": "Tentacool",
    "method": "old-rod",
    "levels": "5-10",
-   "rate": "30%"
+   "rate": "30%",
+   "step": 30
   },
   {
    "dex": 155,
    "name": "Magikarp",
    "method": "good-rod",
    "levels": "10-30",
-   "rate": "60%"
+   "rate": "60%",
+   "step": 30
   },
   {
    "dex": 79,
    "name": "Tentacool",
    "method": "good-rod",
    "levels": "10-30",
-   "rate": "20%"
+   "rate": "20%",
+   "step": 30
   },
   {
    "dex": 354,
    "name": "Wailmer",
    "method": "good-rod",
    "levels": "10-30",
-   "rate": "20%"
+   "rate": "20%",
+   "step": 30
   },
   {
    "dex": 354,
    "name": "Wailmer",
    "method": "super-rod",
    "levels": "25-45",
-   "rate": "60%"
+   "rate": "60%",
+   "step": 30
   },
   {
    "dex": 353,
    "name": "Sharpedo",
    "method": "super-rod",
    "levels": "30-35",
-   "rate": "40%"
+   "rate": "40%",
+   "step": 30
   }
  ],
  "items": [

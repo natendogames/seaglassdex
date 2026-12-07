@@ -7,35 +7,40 @@
    "name": "Whismur",
    "method": "grass",
    "levels": "6-7",
-   "rate": "50%"
+   "rate": "50%",
+   "step": 10
   },
   {
    "dex": 339,
    "name": "Meditite",
    "method": "grass",
    "levels": "5-8",
-   "rate": "20%"
+   "rate": "20%",
+   "step": 10
   },
   {
    "dex": 244,
    "name": "Snubbull",
    "method": "grass",
    "levels": "5-8",
-   "rate": "10%"
+   "rate": "10%",
+   "step": 10
   },
   {
    "dex": 256,
    "name": "Swinub",
    "method": "grass",
    "levels": "7",
-   "rate": "10%"
+   "rate": "10%",
+   "step": 10
   },
   {
    "dex": 396,
    "name": "Snorunt",
    "method": "grass",
    "levels": "6",
-   "rate": "10%"
+   "rate": "10%",
+   "step": 10
   }
  ],
  "items": [

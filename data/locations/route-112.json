@@ -7,56 +7,64 @@
    "name": "Numel",
    "method": "grass",
    "levels": "15",
-   "rate": "40%"
+   "rate": "40%",
+   "step": 20
   },
   {
    "dex": 216,
    "name": "Bonsly",
    "method": "grass",
    "levels": "14-16",
-   "rate": "15%"
+   "rate": "15%",
+   "step": 20
   },
   {
    "dex": 37,
    "name": "Clefairy",
    "method": "grass",
    "levels": "15",
-   "rate": "10%"
+   "rate": "10%",
+   "step": 20
   },
   {
    "dex": 42,
    "name": "Jigglypuff",
    "method": "grass",
    "levels": "14",
-   "rate": "10%"
+   "rate": "10%",
+   "step": 20
   },
   {
    "dex": 238,
    "name": "Pineco",
    "method": "grass",
    "levels": "14",
-   "rate": "10%"
+   "rate": "10%",
+   "step": 20
   },
   {
    "dex": 266,
    "name": "Houndour",
    "method": "grass",
    "levels": "16",
-   "rate": "9%"
+   "rate": "9%",
+   "step": 20
   },
   {
    "dex": 229,
    "name": "Murkrow",
    "method": "grass",
    "levels": "16",
-   "rate": "4%"
+   "rate": "4%",
+   "step": 20
   },
   {
    "dex": 176,
    "name": "Munchlax",
    "method": "grass",
    "levels": "16",
-   "rate": "2%"
+   "rate": "2%",
+   "step": 20
   },
   {
    "dex": 249,

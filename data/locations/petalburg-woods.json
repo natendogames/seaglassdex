@@ -7,70 +7,80 @@
    "name": "Wurmple",
    "method": "grass",
    "levels": "5-6",
-   "rate": "25%"
+   "rate": "25%",
+   "step": 20
   },
   {
    "dex": 199,
    "name": "Ledyba",
    "method": "grass",
    "levels": "5",
-   "rate": "20%"
+   "rate": "20%",
+   "step": 20
   },
   {
    "dex": 201,
    "name": "Spinarak",
    "method": "grass",
    "levels": "6",
-   "rate": "10%"
+   "rate": "10%",
+   "step": 20
   },
   {
    "dex": 297,
    "name": "Silcoon",
    "method": "grass",
    "levels": "5",
-   "rate": "10%"
+   "rate": "10%",
+   "step": 20
   },
   {
    "dex": 299,
    "name": "Cascoon",
    "method": "grass",
    "levels": "5",
-   "rate": "10%"
+   "rate": "10%",
+   "step": 20
   },
   {
    "dex": 317,
    "name": "Shroomish",
    "method": "grass",
    "levels": "5",
-   "rate": "10%"
+   "rate": "10%",
+   "step": 20
   },
   {
    "dex": 10,
    "name": "Caterpie",
    "method": "grass",
    "levels": "6",
-   "rate": "5%"
+   "rate": "5%",
+   "step": 20
   },
   {
    "dex": 13,
    "name": "Weedle",
    "method": "grass",
    "levels": "5",
-   "rate": "4%"
+   "rate": "4%",
+   "step": 20
   },
   {
    "dex": 319,
    "name": "Slakoth",
    "method": "grass",
    "levels": "5",
-   "rate": "4%"
+   "rate": "4%",
+   "step": 20
   },
   {
    "dex": 25,
    "name": "Pichu",
    "method": "grass",
    "levels": "6",
-   "rate": "2%"
+   "rate": "2%",
+   "step": 20
   },
   {
    "dex": 25,

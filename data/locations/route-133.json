@@ -7,84 +7,96 @@
    "name": "Tentacool",
    "method": "surf",
    "levels": "5-35",
-   "rate": "60%"
+   "rate": "60%",
+   "step": 4
   },
   {
    "dex": 246,
    "name": "Qwilfish",
    "method": "surf",
    "levels": "10-30",
-   "rate": "30%"
+   "rate": "30%",
+   "step": 4
   },
   {
    "dex": 157,
    "name": "Lapras",
    "method": "surf",
    "levels": "25-30",
-   "rate": "5%"
+   "rate": "5%",
+   "step": 4
   },
   {
    "dex": 309,
    "name": "Wingull",
    "method": "surf",
    "levels": "15-25",
-   "rate": "5%"
+   "rate": "5%",
+   "step": 4
   },
   {
    "dex": 155,
    "name": "Magikarp",
    "method": "old-rod",
    "levels": "5-10",
-   "rate": "70%"
+   "rate": "70%",
+   "step": 30
   },
   {
    "dex": 79,
    "name": "Tentacool",
    "method": "old-rod",
    "levels": "5-10",
-   "rate": "30%"
+   "rate": "30%",
+   "step": 30
   },
   {
    "dex": 155,
    "name": "Magikarp",
    "method": "good-rod",
    "levels": "10-30",
-   "rate": "60%"
+   "rate": "60%",
+   "step": 30
   },
   {
    "dex": 79,
    "name": "Tentacool",
    "method": "good-rod",
    "levels": "10-30",
-   "rate": "20%"
+   "rate": "20%",
+   "step": 30
   },
   {
    "dex": 354,
    "name": "Wailmer",
    "method": "good-rod",
    "levels": "10-30",
-   "rate": "20%"
+   "rate": "20%",
+   "step": 30
   },
   {
    "dex": 354,
    "name": "Wailmer",
    "method": "super-rod",
    "levels": "30-45",
-   "rate": "45%"
+   "rate": "45%",
+   "step": 30
   },
   {
    "dex": 353,
    "name": "Sharpedo",
    "method": "super-rod",
    "levels": "30-35",
-   "rate": "40%"
+   "rate": "40%",
+   "step": 30
   },
   {
    "dex": 135,
    "name": "Kingdra",
    "method": "super-rod",
    "levels": "25-30",
-   "rate": "15%"
+   "rate": "15%",
+   "step": 30
   }
  ],
  "items": [
