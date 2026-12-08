@@ -38,7 +38,7 @@
   },
   {
    "id": "route-104",
-   "name": "Route 104",
+   "name": "Route 104 (south)",
    "region": "Hoenn: Badge 1",
    "file": "locations/route-104.json"
   },
@@ -49,6 +49,12 @@
    "file": "locations/petalburg-woods.json"
   },
   {
+   "id": "route-104-north",
+   "name": "Route 104 (north)",
+   "region": "Hoenn: Badge 1",
+   "file": "locations/route-104-north.json"
+  },
+  {
    "id": "rustboro-city",
    "name": "Rustboro City",
    "region": "Hoenn: Badge 1",
@@ -56,7 +62,7 @@
   },
   {
    "id": "route-116",
-   "name": "Route 116",
+   "name": "Route 116 (west)",
    "region": "Hoenn: Badges 2–3",
    "file": "locations/route-116.json"
   },
@@ -65,6 +71,12 @@
    "name": "Rusturf Tunnel",
    "region": "Hoenn: Badges 2–3",
    "file": "locations/rusturf-tunnel.json"
+  },
+  {
+   "id": "route-116-east",
+   "name": "Route 116 (east)",
+   "region": "Hoenn: Badges 2–3",
+   "file": "locations/route-116-east.json"
   },
   {
    "id": "dewford-town",
@@ -128,9 +140,15 @@
   },
   {
    "id": "route-112",
-   "name": "Route 112",
+   "name": "Route 112 (north)",
    "region": "Hoenn: Badge 4",
    "file": "locations/route-112.json"
+  },
+  {
+   "id": "route-112-south",
+   "name": "Route 112 (south)",
+   "region": "Hoenn: Badge 4",
+   "file": "locations/route-112-south.json"
   },
   {
    "id": "fiery-path",
@@ -516,5 +534,27 @@
    "region": "Event islands",
    "file": "locations/navel-rock.json"
   }
- ]
+ ],
+ "moved": {
+  "route-104:item:outside-pp-up": "route-104-north:item:outside-pp-up",
+  "route-104:item:outside-x-accuracy": "route-104-north:item:outside-x-accuracy",
+  "route-104:item:outside-potion": "route-104-north:item:outside-potion",
+  "route-104:item:hidden-outside-super-potion": "route-104-north:item:hidden-outside-super-potion",
+  "route-104:item:hidden-outside-pok-ball": "route-104-north:item:hidden-outside-pok-ball",
+  "route-104:gift:item-pretty-petal-flower-shop-wailmer-pail": "route-104-north:gift:item-pretty-petal-flower-shop-wailmer-pail",
+  "route-104:gift:item-outside-chesto-berry": "route-104-north:gift:item-outside-chesto-berry",
+  "route-104:gift:item-outside-white-herb": "route-104-north:gift:item-outside-white-herb",
+  "route-104:gift:item-outside-tm09": "route-104-north:gift:item-outside-tm09",
+  "route-104:trainer:winston": "route-104-north:trainer:winston",
+  "route-104:trainer:haley": "route-104-north:trainer:haley",
+  "route-104:trainer:gina-and-mia": "route-104-north:trainer:gina-and-mia",
+  "route-104:trainer:ivan": "route-104-north:trainer:ivan",
+  "route-112:item:outside-nugget": "route-112-south:item:outside-nugget",
+  "route-112:trainer:larry": "route-112-south:trainer:larry",
+  "route-112:trainer:carol": "route-112-south:trainer:carol",
+  "route-112:trainer:trent": "route-112-south:trainer:trent",
+  "route-112:trainer:brice": "route-112-south:trainer:brice",
+  "route-116:item:outside-hp-up": "route-116-east:item:outside-hp-up",
+  "route-116:item:hidden-outside-black-glasses": "route-116-east:item:hidden-outside-black-glasses"
+ }
 }

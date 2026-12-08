@@ -33,7 +33,6 @@
  ],
  "route-104": [
   "South part: the beach and Mr. Briney's cottage. Go north into {loc:petalburg-woods}.",
-  "North part, after the woods: the Pretty Petal Flower Shop gives you the {gift:item-pretty-petal-flower-shop-wailmer-pail}, and the florist outside a {gift:item-outside-white-herb}. A boy gives you {gift:item-outside-tm09}.",
   "Once Mr. Stone gives you the letter in {loc:rustboro-city}, Mr. Briney sails you from his cottage to {loc:dewford-town}."
  ],
  "petalburg-woods": [
@@ -343,5 +342,15 @@
  "navel-rock": [
   "Needs the MysticTicket event item. {mon:280} and {mon:281}."
  ],
- "_checked": {}
+ "_checked": {},
+ "route-104-north": [
+  "You come out of {loc:petalburg-woods} onto the north part of Route 104. {loc:rustboro-city} is a short walk on.",
+  "The Pretty Petal Flower Shop gives you the {gift:item-pretty-petal-flower-shop-wailmer-pail}, and the florist outside a {gift:item-outside-white-herb}. A boy gives you {gift:item-outside-tm09}."
+ ],
+ "route-112-south": [
+  "The other half of Route 112, joined to the first only through {loc:fiery-path}."
+ ],
+ "route-116-east": [
+  "The other half of Route 116, joined to the first only through {loc:rusturf-tunnel}."
+ ]
 }

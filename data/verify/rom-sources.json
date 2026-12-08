@@ -113,10 +113,10 @@
 "route-101": {
 "mon-outside-starter-pok-mon-treecko-torchic-or-mudkip": "data/maps/Route101/scripts.inc:83"
 },
-"route-104": {
-"item-outside-chesto-berry": "Route104: Route104_EventScript_ExpertF",
-"item-outside-tm09": "Route104: Route104_EventScript_Boy2",
-"item-outside-white-herb": "Route104: Route104_EventScript_WhiteHerbFlorist",
+"route-104-north": {
+"item-outside-chesto-berry": "Route104__North: Route104_EventScript_ExpertF",
+"item-outside-tm09": "Route104__North: Route104_EventScript_Boy2",
+"item-outside-white-herb": "Route104__North: Route104_EventScript_WhiteHerbFlorist",
 "item-pretty-petal-flower-shop-wailmer-pail": "Route104_PrettyPetalFlowerShop: Route104_PrettyPetalFlowerShop_EventScript_GiveWailmerPail"
 },
 "route-109": {

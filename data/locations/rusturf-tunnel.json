@@ -64,7 +64,7 @@
    "later": true,
    "need": "Rock Smash (HM06 from the Rock Smash Guy in Mauville City, used with the Dynamo Badge)",
    "after": "mauville-city",
-   "stage": 17.5,
+   "stage": 19.5,
    "map": true,
    "mo": [
     0,
@@ -80,7 +80,7 @@
    "later": true,
    "need": "Rock Smash (HM06 from the Rock Smash Guy in Mauville City, used with the Dynamo Badge)",
    "after": "mauville-city",
-   "stage": 17.5,
+   "stage": 19.5,
    "map": true,
    "mo": [
     0,
@@ -98,7 +98,7 @@
    "later": true,
    "need": "Rock Smash, to break the rock in the tunnel so Wanda and her boyfriend meet",
    "after": "mauville-city",
-   "stage": 17.5,
+   "stage": 19.5,
    "forced": "scene"
   },
   {

@@ -1,0 +1,68 @@
+{
+ "id": "route-116-east",
+ "name": "Route 116 (east)",
+ "encounters": [
+  {
+   "dex": 28,
+   "name": "Sandshrew",
+   "method": "dexnav",
+   "levels": "5-8",
+   "rate": "33%"
+  },
+  {
+   "dex": 216,
+   "name": "Bonsly",
+   "method": "dexnav",
+   "levels": "5-8",
+   "rate": "33%"
+  },
+  {
+   "dex": 386,
+   "name": "Kecleon",
+   "method": "dexnav",
+   "levels": "5-8",
+   "rate": "33%"
+  }
+ ],
+ "items": [
+  {
+   "id": "outside-hp-up",
+   "name": "HP Up",
+   "hidden": false,
+   "where": "Outside",
+   "later": true,
+   "need": "Rock Smash (HM06 from the Rock Smash Guy in Mauville City, used with the Dynamo Badge)",
+   "after": "mauville-city",
+   "stage": 19.5,
+   "map": true,
+   "mo": [
+    0,
+    1
+   ],
+   "lbl": "2"
+  },
+  {
+   "id": "hidden-outside-black-glasses",
+   "name": "Black Glasses",
+   "hidden": true,
+   "where": "Outside",
+   "later": true,
+   "need": "Rock Smash (HM06 from the Rock Smash Guy in Mauville City, used with the Dynamo Badge)",
+   "after": "mauville-city",
+   "stage": 19.5,
+   "map": true,
+   "mo": [
+    0,
+    0
+   ],
+   "lbl": "1"
+  }
+ ],
+ "gifts": [],
+ "trainers": [],
+ "mapCount": 1,
+ "verified": true,
+ "sources": [
+  "https://mrwalkthroughs.com/pokemon-emerald-seaglass/"
+ ]
+}

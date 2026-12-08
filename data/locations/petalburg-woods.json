@@ -113,7 +113,7 @@
    "later": true,
    "need": "Cut (HM01 from the Cutter's House in Rustboro City, used with the Stone Badge)",
    "after": "rustboro-city",
-   "stage": 8.5,
+   "stage": 9.5,
    "map": true,
    "mo": [
     0,
@@ -129,7 +129,7 @@
    "later": true,
    "need": "Cut (HM01 from the Cutter's House in Rustboro City, used with the Stone Badge)",
    "after": "rustboro-city",
-   "stage": 8.5,
+   "stage": 9.5,
    "map": true,
    "mo": [
     0,
@@ -181,7 +181,7 @@
    "later": true,
    "need": "Cut (HM01 from the Cutter's House in Rustboro City, used with the Stone Badge)",
    "after": "rustboro-city",
-   "stage": 8.5,
+   "stage": 9.5,
    "map": true,
    "mo": [
     0,
@@ -197,7 +197,7 @@
    "later": true,
    "need": "Cut (HM01 from the Cutter's House in Rustboro City, used with the Stone Badge)",
    "after": "rustboro-city",
-   "stage": 8.5,
+   "stage": 9.5,
    "map": true,
    "mo": [
     0,
@@ -240,7 +240,7 @@
    "later": true,
    "need": "Cut (HM01 from the Cutter's House in Rustboro City, used with the Stone Badge)",
    "after": "rustboro-city",
-   "stage": 8.5,
+   "stage": 9.5,
    "map": true,
    "mo": [
     0,

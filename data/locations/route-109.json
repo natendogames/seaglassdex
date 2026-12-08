@@ -8,8 +8,8 @@
    "method": "surf",
    "levels": "5-35",
    "rate": "60%",
-   "area": "Outside",
-   "step": 4
+   "step": 4,
+   "area": "Outside"
   },
   {
    "dex": 309,
@@ -17,8 +17,8 @@
    "method": "surf",
    "levels": "10-30",
    "rate": "30%",
-   "area": "Outside",
-   "step": 4
+   "step": 4,
+   "area": "Outside"
   },
   {
    "dex": 138,
@@ -26,8 +26,8 @@
    "method": "surf",
    "levels": "15-25",
    "rate": "5%",
-   "area": "Outside",
-   "step": 4
+   "step": 4,
+   "area": "Outside"
   },
   {
    "dex": 139,
@@ -35,8 +35,8 @@
    "method": "surf",
    "levels": "25-30",
    "rate": "5%",
-   "area": "Outside",
-   "step": 4
+   "step": 4,
+   "area": "Outside"
   },
   {
    "dex": 155,
@@ -44,8 +44,8 @@
    "method": "old-rod",
    "levels": "5-10",
    "rate": "70%",
-   "area": "Outside",
-   "step": 30
+   "step": 30,
+   "area": "Outside"
   },
   {
    "dex": 79,
@@ -53,8 +53,8 @@
    "method": "old-rod",
    "levels": "5-10",
    "rate": "30%",
-   "area": "Outside",
-   "step": 30
+   "step": 30,
+   "area": "Outside"
   },
   {
    "dex": 59,
@@ -62,8 +62,8 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "60%",
-   "area": "Outside",
-   "step": 30
+   "step": 30,
+   "area": "Outside"
   },
   {
    "dex": 79,
@@ -71,8 +71,8 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "20%",
-   "area": "Outside",
-   "step": 30
+   "step": 30,
+   "area": "Outside"
   },
   {
    "dex": 354,
@@ -80,8 +80,8 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "20%",
-   "area": "Outside",
-   "step": 30
+   "step": 30,
+   "area": "Outside"
   },
   {
    "dex": 354,
@@ -89,8 +89,8 @@
    "method": "super-rod",
    "levels": "20-45",
    "rate": "100%",
-   "area": "Outside",
-   "step": 30
+   "step": 30,
+   "area": "Outside"
   }
  ],
  "items": [
@@ -102,7 +102,7 @@
    "later": true,
    "need": "Surf (HM03 from Wally's father after you beat Norman in Petalburg City)",
    "after": "lavaridge-town",
-   "stage": 30.5,
+   "stage": 33.5,
    "map": true,
    "mo": [
     0,
@@ -190,7 +190,7 @@
    "later": true,
    "need": "Surf (HM03 from Wally's father after you beat Norman in Petalburg City)",
    "after": "lavaridge-town",
-   "stage": 30.5,
+   "stage": 33.5,
    "map": true,
    "mo": [
     0,

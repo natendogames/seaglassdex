@@ -8,9 +8,9 @@
    "method": "grass",
    "levels": "19-20",
    "rate": "25%",
+   "step": 10,
    "after": "lavaridge-town",
-   "notes": "The desert needs the Go-Goggles from your rival in Lavaridge Town.",
-   "step": 10
+   "notes": "The desert needs the Go-Goggles from your rival in Lavaridge Town."
   },
   {
    "dex": 362,
@@ -18,9 +18,9 @@
    "method": "grass",
    "levels": "20",
    "rate": "20%",
+   "step": 10,
    "after": "lavaridge-town",
-   "notes": "The desert needs the Go-Goggles from your rival in Lavaridge Town.",
-   "step": 10
+   "notes": "The desert needs the Go-Goggles from your rival in Lavaridge Town."
   },
   {
    "dex": 377,
@@ -28,9 +28,9 @@
    "method": "grass",
    "levels": "19-21",
    "rate": "20%",
+   "step": 10,
    "after": "lavaridge-town",
-   "notes": "The desert needs the Go-Goggles from your rival in Lavaridge Town.",
-   "step": 10
+   "notes": "The desert needs the Go-Goggles from your rival in Lavaridge Town."
   },
   {
    "dex": 242,
@@ -38,9 +38,9 @@
    "method": "grass",
    "levels": "21",
    "rate": "10%",
+   "step": 10,
    "after": "lavaridge-town",
-   "notes": "The desert needs the Go-Goggles from your rival in Lavaridge Town.",
-   "step": 10
+   "notes": "The desert needs the Go-Goggles from your rival in Lavaridge Town."
   },
   {
    "dex": 268,
@@ -48,9 +48,9 @@
    "method": "grass",
    "levels": "21",
    "rate": "10%",
+   "step": 10,
    "after": "lavaridge-town",
-   "notes": "The desert needs the Go-Goggles from your rival in Lavaridge Town.",
-   "step": 10
+   "notes": "The desert needs the Go-Goggles from your rival in Lavaridge Town."
   },
   {
    "dex": 365,
@@ -58,9 +58,9 @@
    "method": "grass",
    "levels": "20-22",
    "rate": "10%",
+   "step": 10,
    "after": "lavaridge-town",
-   "notes": "The desert needs the Go-Goggles from your rival in Lavaridge Town.",
-   "step": 10
+   "notes": "The desert needs the Go-Goggles from your rival in Lavaridge Town."
   },
   {
    "dex": 124,
@@ -68,9 +68,9 @@
    "method": "grass",
    "levels": "19",
    "rate": "5%",
+   "step": 10,
    "after": "lavaridge-town",
-   "notes": "The desert needs the Go-Goggles from your rival in Lavaridge Town.",
-   "step": 10
+   "notes": "The desert needs the Go-Goggles from your rival in Lavaridge Town."
   },
   {
    "dex": 214,
@@ -146,7 +146,7 @@
    "later": true,
    "need": "the Go-Goggles from your rival in Lavaridge Town",
    "after": "lavaridge-town",
-   "stage": 30.5,
+   "stage": 33.5,
    "map": true,
    "mo": [
     0,
@@ -162,7 +162,7 @@
    "later": true,
    "need": "the Go-Goggles from your rival in Lavaridge Town",
    "after": "lavaridge-town",
-   "stage": 30.5,
+   "stage": 33.5,
    "map": true,
    "mo": [
     0,
@@ -178,7 +178,7 @@
    "later": true,
    "need": "Surf (HM03 from Wally's father after you beat Norman in Petalburg City)",
    "after": "lavaridge-town",
-   "stage": 30.5,
+   "stage": 33.5,
    "map": true,
    "mo": [
     0,
@@ -218,7 +218,7 @@
    "later": true,
    "need": "the Go-Goggles from your rival in Lavaridge Town",
    "after": "lavaridge-town",
-   "stage": 30.5,
+   "stage": 33.5,
    "map": true,
    "mo": [
     0,
@@ -234,7 +234,7 @@
    "later": true,
    "need": "the Go-Goggles from your rival in Lavaridge Town",
    "after": "lavaridge-town",
-   "stage": 30.5,
+   "stage": 33.5,
    "map": true,
    "mo": [
     0,
@@ -250,7 +250,7 @@
    "later": true,
    "need": "the Go-Goggles from your rival in Lavaridge Town",
    "after": "lavaridge-town",
-   "stage": 30.5,
+   "stage": 33.5,
    "map": true,
    "mo": [
     0,

@@ -185,7 +185,7 @@
    "later": true,
    "need": "Waterfall (HM07 from the Scuba Safari in Pacifidlog Town; usable outside battle once you have all 8 badges)",
    "after": "sky-pillar",
-   "stage": 64.5,
+   "stage": 67.5,
    "map": true,
    "mo": [
     0,

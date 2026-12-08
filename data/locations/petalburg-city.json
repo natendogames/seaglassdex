@@ -8,8 +8,8 @@
    "method": "surf",
    "levels": "10-30",
    "rate": "90%",
-   "area": "Outside",
-   "step": 1
+   "step": 1,
+   "area": "Outside"
   },
   {
    "dex": 7,
@@ -17,8 +17,8 @@
    "method": "surf",
    "levels": "5-35",
    "rate": "10%",
-   "area": "Outside",
-   "step": 1
+   "step": 1,
+   "area": "Outside"
   },
   {
    "dex": 155,
@@ -26,8 +26,8 @@
    "method": "old-rod",
    "levels": "5-10",
    "rate": "70%",
-   "area": "Outside",
-   "step": 10
+   "step": 10,
+   "area": "Outside"
   },
   {
    "dex": 136,
@@ -35,8 +35,8 @@
    "method": "old-rod",
    "levels": "5-10",
    "rate": "30%",
-   "area": "Outside",
-   "step": 10
+   "step": 10,
+   "area": "Outside"
   },
   {
    "dex": 155,
@@ -44,8 +44,8 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "60%",
-   "area": "Outside",
-   "step": 10
+   "step": 10,
+   "area": "Outside"
   },
   {
    "dex": 136,
@@ -53,8 +53,8 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "20%",
-   "area": "Outside",
-   "step": 10
+   "step": 10,
+   "area": "Outside"
   },
   {
    "dex": 375,
@@ -62,8 +62,8 @@
    "method": "good-rod",
    "levels": "10-30",
    "rate": "20%",
-   "area": "Outside",
-   "step": 10
+   "step": 10,
+   "area": "Outside"
   },
   {
    "dex": 375,
@@ -71,8 +71,8 @@
    "method": "super-rod",
    "levels": "20-45",
    "rate": "100%",
-   "area": "Outside",
-   "step": 10
+   "step": 10,
+   "area": "Outside"
   }
  ],
  "items": [
@@ -84,7 +84,7 @@
    "later": true,
    "need": "Surf (HM03 from Wally's father after you beat Norman in Petalburg City)",
    "after": "lavaridge-town",
-   "stage": 30.5,
+   "stage": 33.5,
    "map": true,
    "mo": [
     0,
@@ -100,7 +100,7 @@
    "later": true,
    "need": "Surf (HM03 from Wally's father after you beat Norman in Petalburg City)",
    "after": "lavaridge-town",
-   "stage": 30.5,
+   "stage": 33.5,
    "map": true,
    "mo": [
     0,
@@ -116,7 +116,7 @@
    "later": true,
    "need": "Surf (HM03 from Wally's father after you beat Norman in Petalburg City)",
    "after": "lavaridge-town",
-   "stage": 30.5,
+   "stage": 33.5,
    "map": true,
    "mo": [
     0,
@@ -147,7 +147,7 @@
    "later": true,
    "need": "four badges: your father won't battle you before then",
    "after": "lavaridge-town",
-   "stage": 30,
+   "stage": 33,
    "map": true,
    "mo": [
     0,
@@ -163,7 +163,7 @@
    "later": true,
    "need": "four badges: your father won't battle you before then",
    "after": "lavaridge-town",
-   "stage": 30,
+   "stage": 33,
    "map": true,
    "mo": [
     0,
@@ -179,7 +179,7 @@
    "later": true,
    "need": "After you beat Norman (Wally's father thanks you for Wally)",
    "after": "lavaridge-town",
-   "stage": 30.5,
+   "stage": 33.5,
    "forced": "scene"
   }
  ],

@@ -4,5 +4,5 @@
   ["rustboro-city", "PokéNav"], ["granite-cave", "TM47"], ["lavaridge-town", "Go-Goggles"], ["route-110", "Itemfinder"], ["route-119", "HM02"],
   ["route-120", "Devon Scope"], ["mt-pyre", "Magma Emblem"], ["mossdeep-city", "HM08"], ["mossdeep-city", "Old Sea Map"], ["slateport-city", "Red Scarf"],
   ["route-123", "Spelon Berry"], ["pacifidlog-town", "HM07"], ["route-110", "Rare Candy"]],
- "onCard": [["sootopolis-city", "Master Ball"], ["granite-cave", "HM05"], ["rustboro-city", "HM01"], ["mauville-city", "HM06"], ["route-104", "Wailmer Pail"],
+ "onCard": [["sootopolis-city", "Master Ball"], ["granite-cave", "HM05"], ["rustboro-city", "HM01"], ["mauville-city", "HM06"], ["route-104-north", "Wailmer Pail"],
   ["dewford-town", "Old Rod"], ["mt-chimney", "Meteorite"]]}

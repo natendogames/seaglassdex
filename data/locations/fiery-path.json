@@ -84,7 +84,7 @@
    "later": true,
    "need": "Strength (HM04 from Rusturf Tunnel, used with the Heat Badge)",
    "after": "lavaridge-town",
-   "stage": 30.5,
+   "stage": 33.5,
    "map": true,
    "mo": [
     0,
@@ -100,7 +100,7 @@
    "later": true,
    "need": "Strength (HM04 from Rusturf Tunnel, used with the Heat Badge)",
    "after": "lavaridge-town",
-   "stage": 30.5,
+   "stage": 33.5,
    "map": true,
    "mo": [
     0,
