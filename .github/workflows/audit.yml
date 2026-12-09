@@ -48,6 +48,7 @@ jobs:
       - run: node tests/map_special.js
       - run: node tests/progress.js
       - run: node tests/upnext.js
+      - run: node tests/goals.js
       - run: node tests/rom_sources.js
       - run: node tests/hard_mode.js
       - uses: actions/upload-artifact@v4
